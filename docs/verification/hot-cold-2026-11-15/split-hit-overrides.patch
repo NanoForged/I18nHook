@@ -1,0 +1,24 @@
+--- baseline/I18nHook.java
++++ split-hit-overrides/I18nHook.java
+@@ -22,11 +22,19 @@
+     private I18nHook() {}
+ 
+     public static String lookup(String classFingerprint, String key, int ordinal) {
+-        Index<ClassTable> snapshot = current;
+-        ClassTable table = snapshot.get(classFingerprint);
++        ClassTable table = current.get(classFingerprint);
+         if (table == null) return key;
++        return lookupTranslated(table, key, ordinal);
++    }
++
++    private static String lookupTranslated(ClassTable table, String key, int ordinal) {
+         Entry entry = table.entries.get(key);
+         if (entry == null) return key;
++        if (entry.ordinals.length == 0) return entry.fallback == null ? key : entry.fallback;
++        return lookupOverride(entry, key, ordinal);
++    }
++
++    private static String lookupOverride(Entry entry, String key, int ordinal) {
+         int[] ordinals = entry.ordinals;
+         if (ordinals.length <= 4) {
+             for (int i = 0; i < ordinals.length; i++) {

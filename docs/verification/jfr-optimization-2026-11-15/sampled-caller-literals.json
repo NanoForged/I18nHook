@@ -1,0 +1,424 @@
+[
+  {
+    "caller": "com.fs.starfarer.CopyProtection::method_601(Lcom/fs/starfarer/MersenneTwister;)Ljava/lang/String;",
+    "samples": 4,
+    "methodLiteralCandidates": [
+      {
+        "key": "-",
+        "occurrencesInMethod": 1
+      }
+    ],
+    "exactBciToKeyMapping": false
+  },
+  {
+    "caller": "com.fs.graphics.font.BitmapFontRenderer::drawTextWrapped(FF)V",
+    "samples": 4,
+    "methodLiteralCandidates": [
+      {
+        "key": "",
+        "occurrencesInMethod": 7
+      },
+      {
+        "key": "。",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "，",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "！",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "？",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "；",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "：",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "）",
+        "occurrencesInMethod": 2
+      },
+      {
+        "key": "］",
+        "occurrencesInMethod": 2
+      },
+      {
+        "key": "}",
+        "occurrencesInMethod": 2
+      },
+      {
+        "key": ",.?!)]}",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "[",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "{",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "(",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "[{(",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": ")]}",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "...",
+        "occurrencesInMethod": 1
+      }
+    ],
+    "exactBciToKeyMapping": false
+  },
+  {
+    "caller": "com.fs.starfarer.combat.entities.Ship::method_3066(F)V",
+    "samples": 2,
+    "methodLiteralCandidates": [
+      {
+        "key": "Ship.advance()",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Advancing weapon groups",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Advance group",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Selection & AF status",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Shield Malfunction!",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "peakTimeWarningSeconds",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "cr_playership_critical",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Your flagship is in danger of suffering critical malfunctions due to low combat readiness.",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "cr_allied_critical",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": " (",
+        "occurrencesInMethod": 3
+      },
+      {
+        "key": "-class)",
+        "occurrencesInMethod": 3
+      },
+      {
+        "key": " reports danger of critical malfunctions due to low combat readiness.",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "cr_playership_malfunction",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Your flagship is in danger of suffering malfunctions due to low combat readiness.",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "cr_allied_malfunction",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": " reports danger of malfunctions due to low combat readiness.",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "cr_playership_warning",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Your flagship's combat readiness will start decreasing soon due to extended deployment.",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "cr_allied_warning",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": " reports combat readiness will start decreasing soon.",
+        "occurrencesInMethod": 1
+      }
+    ],
+    "exactBciToKeyMapping": false
+  },
+  {
+    "caller": "com.fs.starfarer.combat.entities.ship.ShipStats::method_3475(Lcom/fs/starfarer/combat/entities/Ship;Lcom/fs/starfarer/combat/systems/Weapon;)F",
+    "samples": 2,
+    "methodLiteralCandidates": [
+      {
+        "key": "fixed_range",
+        "occurrencesInMethod": 1
+      }
+    ],
+    "exactBciToKeyMapping": false
+  },
+  {
+    "caller": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+    "samples": 1,
+    "methodLiteralCandidates": [
+      {
+        "key": "]",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Loading rules.csv",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "id",
+        "occurrencesInMethod": 2
+      },
+      {
+        "key": "data/campaign/rules.csv",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "#",
+        "occurrencesInMethod": 4
+      },
+      {
+        "key": "trigger",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Loading rule: ",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "conditions",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "\\r",
+        "occurrencesInMethod": 3
+      },
+      {
+        "key": "",
+        "occurrencesInMethod": 10
+      },
+      {
+        "key": "\\n",
+        "occurrencesInMethod": 4
+      },
+      {
+        "key": " ",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "rule [",
+        "occurrencesInMethod": 2
+      },
+      {
+        "key": "] has = ('assignment') operator in its conditions, this is most likely an error",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "entity.",
+        "occurrencesInMethod": 6
+      },
+      {
+        "key": "text",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "\\s+$",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "\nOR\n",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "options",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": ":",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "$",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Option id starts with $ for rule [",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "], this is likely a typo",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "script",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "] has == ('equals') operator in its script, this is most likely an error",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "Duplicate rule id: ",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "tag:",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "$market.mc:",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "WARNING: variable [",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "] only used once; rule id: [",
+        "occurrencesInMethod": 1
+      }
+    ],
+    "exactBciToKeyMapping": false
+  },
+  {
+    "caller": "com.fs.starfarer.combat.ai.FighterAI::advance(F)V",
+    "samples": 1,
+    "methodLiteralCandidates": [
+      {
+        "key": "FighterAI.advance()",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "target_escort_target",
+        "occurrencesInMethod": 1
+      }
+    ],
+    "exactBciToKeyMapping": false
+  },
+  {
+    "caller": "com.fs.starfarer.rpg.Person::isDefault()Z",
+    "samples": 1,
+    "methodLiteralCandidates": [
+      {
+        "key": "misc",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "default_portrait",
+        "occurrencesInMethod": 1
+      }
+    ],
+    "exactBciToKeyMapping": false
+  },
+  {
+    "caller": "com.fs.starfarer.renderers.ShipTargetReticle::method_6658()V",
+    "samples": 1,
+    "methodLiteralCandidates": [
+      {
+        "key": "",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": " ",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "FRIENDLY",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "ALLIED",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "NEUTRAL",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "NEUTRALIZED",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "HOSTILE",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "DISABLED",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "cr: ",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "%",
+        "occurrencesInMethod": 2
+      },
+      {
+        "key": "  ",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "  0%",
+        "occurrencesInMethod": 1
+      },
+      {
+        "key": "  fighters: ",
+        "occurrencesInMethod": 1
+      }
+    ],
+    "exactBciToKeyMapping": false
+  },
+  {
+    "caller": "com.fs.starfarer.combat.entities.ship.BeamWeapon::method_3573(ZLjava/lang/Object;F)V",
+    "samples": 1,
+    "methodLiteralCandidates": [
+      {
+        "key": "Advancing beam weapon",
+        "occurrencesInMethod": 1
+      }
+    ],
+    "exactBciToKeyMapping": false
+  },
+  {
+    "caller": "com.fs.starfarer.combat.ai.ThreatEvalAI::method_2042(F)Lcom/fs/starfarer/combat/ai/ThreatEvalAI$ManeuverScore;",
+    "samples": 1,
+    "methodLiteralCandidates": [
+      {
+        "key": "ThreatEvaluationAndResponse",
+        "occurrencesInMethod": 1
+      }
+    ],
+    "exactBciToKeyMapping": false
+  }
+]

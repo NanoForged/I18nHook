@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.nanoforged.i18nhook.RuntimeTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-15T07:11:11.285Z" hostname="DESKTOP-8964TAN" time="0.202">
+  <properties/>
+  <testcase name="readsTypescriptPackWhenProvided()" classname="io.github.nanoforged.i18nhook.RuntimeTest" time="0.025"/>
+  <testcase name="rejectsDuplicateClassAndOrdinals()" classname="io.github.nanoforged.i18nhook.RuntimeTest" time="0.007"/>
+  <testcase name="warmedLookupsAllocateNoBytes()" classname="io.github.nanoforged.i18nhook.RuntimeTest" time="0.146"/>
+  <testcase name="failedLoadPreservesSnapshotAndDoesNotCloseStream()" classname="io.github.nanoforged.i18nhook.RuntimeTest" time="0.003"/>
+  <testcase name="fallbackEmptyAndBothOverrideStrategies()" classname="io.github.nanoforged.i18nhook.RuntimeTest" time="0.003"/>
+  <testcase name="concurrentLoadPublishesOnlyCompleteTables()" classname="io.github.nanoforged.i18nhook.RuntimeTest" time="0.017"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,4 @@
+26180:
+Stopped recording "layoutGame", 20.0 MB written to:
+
+E:\Project\NanoForged\I18nHook\benchmarks\build\table-layout-2026-11-15-01\game-check\flat-table\game.jfr

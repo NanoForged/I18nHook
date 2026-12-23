@@ -1,0 +1,21 @@
+event	thread	category	samples	truncatedStacks	emptyStacks
+jdk.ExecutionSample	Attach Listener	none	1	0	0
+jdk.ExecutionSample	JFR Periodic Tasks	none	1	0	0
+jdk.ExecutionSample	Java2D Disposer	none	1	0	0
+jdk.ExecutionSample	Thread-4	none	306	12	0
+jdk.ExecutionSample	Thread-5	none	32	0	0
+jdk.ExecutionSample	Thread-6	none	62	0	0
+jdk.ExecutionSample	main	load	1	0	0
+jdk.ExecutionSample	main	lookup	18	0	0
+jdk.ExecutionSample	main	none	1981	0	0
+jdk.ExecutionSample	pool-2-thread-1	none	538	0	0
+jdk.ExecutionSample	pool-2-thread-2	none	575	0	0
+jdk.NativeMethodSample	AWT-Windows	none	6147	0	0
+jdk.NativeMethodSample	Attach Listener	none	1	0	0
+jdk.NativeMethodSample	JFR Periodic Tasks	none	385	0	0
+jdk.NativeMethodSample	Thread-4	none	18	1	0
+jdk.NativeMethodSample	Thread-5	none	9	0	0
+jdk.NativeMethodSample	Thread-6	none	122	0	0
+jdk.NativeMethodSample	main	none	522	0	0
+jdk.NativeMethodSample	pool-2-thread-1	none	3	0	0
+jdk.NativeMethodSample	pool-2-thread-2	none	6	0	0

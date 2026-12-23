@@ -1,0 +1,39 @@
+def onJitPack = providers.environmentVariable('JITPACK').getOrElse('false') == 'true'
+def releaseGroup = providers.gradleProperty('publicationGroup')
+if (!releaseGroup.isPresent() && onJitPack) {
+    releaseGroup = providers.environmentVariable('GROUP').zip(providers.environmentVariable('ARTIFACT')) { g, a -> "${g}.${a}" }
+}
+def releaseVersion = providers.gradleProperty('publicationVersion')
+if (!releaseVersion.isPresent() && onJitPack) releaseVersion = providers.environmentVariable('VERSION')
+
+configure([project(':tools'), project(':runtime')]) {
+    apply plugin: 'maven-publish'
+    if (releaseGroup.isPresent()) group = releaseGroup.get()
+    if (releaseVersion.isPresent()) version = releaseVersion.get()
+    tasks.withType(JavaCompile).configureEach { options.release = 17 }
+    plugins.withId('com.gradleup.shadow') {
+        publishing {
+        publications {
+            // Both archives are self-contained. Do not leak the unshaded
+            // MessagePack dependency or a second Runtime through the POM.
+            shaded(MavenPublication) {
+                artifactId = onJitPack ? project.name : "i18nhook-${project.name}"
+                artifact tasks.named('shadowJar')
+                artifact tasks.named('sourcesJar')
+                pom {
+                    name = "I18nHook ${project.name}"
+                    description = "Java 17 I18nHook ${project.name}; self-contained executable/runtime and original sources"
+                }
+            }
+        }
+        if (providers.gradleProperty('verificationRepository').isPresent()) {
+            repositories {
+                maven {
+                    name = 'verification'
+                    url = uri(providers.gradleProperty('verificationRepository').get())
+                }
+            }
+        }
+        }
+    }
+}

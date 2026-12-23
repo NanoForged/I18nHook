@@ -1,0 +1,13 @@
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import 'mdui/mdui.css';
+import 'mdui/components/button.js';
+import 'mdui/components/linear-progress.js';
+import 'mdui/components/tooltip.js';
+import '@fontsource/roboto/400.css';
+import '@fontsource/roboto/500.css';
+import '@fontsource/noto-sans-sc/400.css';
+import '@fontsource/noto-sans-sc/500.css';
+import './styles.css';
+import { App } from './App';
+createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></React.StrictMode>);

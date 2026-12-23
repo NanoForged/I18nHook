@@ -1,0 +1,9 @@
+{
+  "deterministic": true,
+  "idempotent": true,
+  "jvmVerification": true,
+  "originalOutput": "Hello, Ada!\nAccept\nAccept\n",
+  "output": "E:\\Project\\NanoForged\\I18nHook\\artifacts\\integration-1794726940519",
+  "packBytes": 149,
+  "translatedOutput": "你好，Ada！\n接受\n\n"
+}

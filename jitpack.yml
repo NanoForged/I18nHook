@@ -1,0 +1,4 @@
+jdk:
+  - openjdk17
+install:
+  - bash ./gradlew --no-daemon :tools:build :runtime:build publishToMavenLocal

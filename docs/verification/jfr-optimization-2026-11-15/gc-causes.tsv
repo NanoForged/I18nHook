@@ -1,0 +1,10 @@
+collector	cause	events	sumOfPausesNanos
+G1New	G1 Evacuation Pause	42	140516382
+G1New	G1 Humongous Allocation	41	202851072
+G1New	G1 Preventive Collection	1	3841840
+G1New	GCLocker Initiated GC	3	4532587
+G1New	Metadata GC Threshold	2	6677338
+G1Old	G1 Evacuation Pause	3	17100628
+G1Old	G1 Humongous Allocation	41	76413366
+G1Old	GCLocker Initiated GC	3	8292108
+G1Old	Metadata GC Threshold	2	2870623

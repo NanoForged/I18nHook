@@ -1,0 +1,1730 @@
+{
+  "date": "2026-11-15",
+  "unit": "ns/op",
+  "lowerIsBetter": true,
+  "experimentManifest": {
+    "date": "2026-11-15",
+    "javaHome": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot",
+    "canonicalRuntimeSource": "E:\\Project\\NanoForged\\I18nHook\\runtime\\src\\main\\java\\io\\github\\nanoforged\\i18nhook\\I18nHook.java",
+    "canonicalRuntimeSourceSha256": "c7ac4ce0d396ce9c98aee811fbf949924f0d6ea44b58ed54fc12cdd4a0294493",
+    "project": "E:\\Project\\NanoForged\\SectorDevGradle\\build\\hook-game-2026-11-15\\i18n-project-47e9ba5ce3a0",
+    "projectManifestSha256": "19042135603a4f991459fb275f347aaba9d09ee55f4cc2c75283e0158f7b74eb",
+    "libraries": [
+      {
+        "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+        "sha256": "261e78e32227d298f25c328aecd532a789d487d8073f97ba9b6aa6dbe41a2be3"
+      },
+      {
+        "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar",
+        "sha256": "dc0eaf2bbf0036a70b60798c785d6e03a9daf06b68b8edb0f1ba9eb3421baeb3"
+      },
+      {
+        "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar",
+        "sha256": "6a5604b5b804e0daca1145df1077609321687734a8b49387e49f10557c186c77"
+      },
+      {
+        "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar",
+        "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+      },
+      {
+        "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+        "sha256": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+      }
+    ],
+    "variants": {
+      "baseline": {
+        "sourceSha256": "2610fec41cbab772f570144a17cff1deaf2fe41f7576c9644cfa7cfb768949cb",
+        "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\classes",
+        "mainClassSha256": "7d8a2d5c2e4fa2f68cba86477790bd3730ab2e75902e0588a2af4eb7c2bba638"
+      },
+      "split-hit": {
+        "sourceSha256": "101bd0b756d2a6929bd695e0a6861138d09b209e467254da1a528295ce7f88d2",
+        "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\classes",
+        "mainClassSha256": "91ca1819fd43f481550eb1d61edd70fcf451927d55f823e295d6af9c22bc4b42"
+      },
+      "split-hit-overrides": {
+        "sourceSha256": "99f3217300fe9b4b3ddf2447945eaf968c2ad50f966eed08d1c5879fa61e4650",
+        "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\classes",
+        "mainClassSha256": "51f6948841a08f054e96b62c257baaebeaaf9ecdfae699cff4c88a8841e194f8"
+      },
+      "split-hit-noinline": {
+        "sourceSha256": "101bd0b756d2a6929bd695e0a6861138d09b209e467254da1a528295ce7f88d2",
+        "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-noinline\\classes",
+        "mainClassSha256": "91ca1819fd43f481550eb1d61edd70fcf451927d55f823e295d6af9c22bc4b42",
+        "jvmArgs": [
+          "-XX:CompileCommand=dontinline,io.github.nanoforged.i18nhook.I18nHook::lookupTranslated"
+        ],
+        "purpose": "Diagnostic control; identical bytecode to split-hit"
+      }
+    },
+    "queryCount": 4096,
+    "screen": {
+      "forks": 1,
+      "warmupIterations": 2,
+      "measurementIterations": 3,
+      "iterationSeconds": 1
+    },
+    "confirm": {
+      "independentRounds": 3,
+      "forksPerRound": 1,
+      "warmupIterations": 3,
+      "measurementIterations": 5,
+      "iterationSeconds": 1,
+      "workloads": [
+        "smokeClassMiss",
+        "smokeMixed99",
+        "fullDefault",
+        "fullMixed",
+        "fullSmall",
+        "fullLarge"
+      ]
+    },
+    "corpus": {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\corpus.tsv",
+      "sha256": "749c0482b12bf771cdafcc814b88c8dfad2ce28cb52423e408a4d052dce82c20",
+      "perClassKeys": 15079,
+      "gameProjectId": "e352e0673cefbe7fc7382e61a17513d710cdfdb3b6deb7700a0041328b7f9808",
+      "overrides": "Synthetic counts 0,2,8 assigned cyclically; not a real translated pack"
+    },
+    "prepareCommands": [
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+          "--release",
+          "17",
+          "-g",
+          "-cp",
+          "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+          "-d",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\classes",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\src\\io\\github\\nanoforged\\i18nhook\\I18nHook.java"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\compile.log",
+        "elapsedSeconds": 0.6670482158660889
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javap.exe",
+          "-c",
+          "-p",
+          "-classpath",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\classes",
+          "io.github.nanoforged.i18nhook.I18nHook"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\bytecode.txt",
+        "elapsedSeconds": 0.2568478584289551
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+          "--release",
+          "17",
+          "-g",
+          "-cp",
+          "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+          "-d",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\classes",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\src\\io\\github\\nanoforged\\i18nhook\\I18nHook.java"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\compile.log",
+        "elapsedSeconds": 0.5562665462493896
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javap.exe",
+          "-c",
+          "-p",
+          "-classpath",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\classes",
+          "io.github.nanoforged.i18nhook.I18nHook"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\bytecode.txt",
+        "elapsedSeconds": 0.25679898262023926
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+          "--release",
+          "17",
+          "-g",
+          "-cp",
+          "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+          "-d",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\classes",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\src\\io\\github\\nanoforged\\i18nhook\\I18nHook.java"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\compile.log",
+        "elapsedSeconds": 0.5865914821624756
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javap.exe",
+          "-c",
+          "-p",
+          "-classpath",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\classes",
+          "io.github.nanoforged.i18nhook.I18nHook"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\bytecode.txt",
+        "elapsedSeconds": 0.2741560935974121
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+          "--release",
+          "17",
+          "-g",
+          "-cp",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\classes;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+          "-processorpath",
+          "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar",
+          "-s",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\generated",
+          "-d",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\benchmark-classes",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\experiments\\hot-cold\\HookWorkload.java",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\experiments\\hot-cold\\HotColdJitProbe.java",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\experiments\\hot-cold\\HotColdLookupBenchmark.java"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\compile-benchmarks.log",
+        "elapsedSeconds": 1.134385347366333
+      }
+    ]
+  },
+  "rawFiles": [
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\screen\\round0-baseline.json",
+      "sha256": "c9cba2d569e4a66346a158dde25fe6bbd81e1c8935e9736eea8cbdba1c31f4be"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\screen\\round0-split-hit-noinline.json",
+      "sha256": "c66589404b6a83c8090720c4c519d4c53cf58da72f076492f8656939469e83e9"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\screen\\round0-split-hit-overrides.json",
+      "sha256": "6f06e66728e2432531750b2ebc4fa3413c54845d8a2b49cd11fb71e9042cfadf"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\screen\\round0-split-hit.json",
+      "sha256": "7c018e117329bf1229e8908d20982ce47d4861ab32d56f469c9829c8dac7f877"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round0-baseline.json",
+      "sha256": "6266e48e7ff904133993ce46ca268d32c46affcfdf713555581015b2925a44fc"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round0-split-hit-noinline.json",
+      "sha256": "fbb7277a17a831fa132da588159e81309239deefd3e632425cc3713f32311861"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round0-split-hit-overrides.json",
+      "sha256": "7445672cc149ccf2ef86b2cd1dc0ef3e639a49d4f24e6dbea10458a340ba977b"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round0-split-hit.json",
+      "sha256": "c11336a7a37e3f6a5338452ce1c173a47f59aceda7e47d6c5c4654bf7114b233"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round1-baseline.json",
+      "sha256": "5d510185b33d2aecc43b65ae3b54091e7c7dfa1db4053d26684fa38200a253d5"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round1-split-hit-noinline.json",
+      "sha256": "c4d1155b4bb5945904a60d1a5c3d9c92450ff9ce7b94989d1c98d50cfea7e657"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round1-split-hit-overrides.json",
+      "sha256": "b43751add7131999e1d8c63d03be98d90037d3511dfe158ca151ea8eccece8c3"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round1-split-hit.json",
+      "sha256": "47e874f28a47ff181e265a4c543fecac70d88a6627cf092d075affd15d49ca36"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round2-baseline.json",
+      "sha256": "6049fee87acf61efdcb76ccf304ff7de4ba3997b2e64d2f78362a33ce4217e89"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round2-split-hit-noinline.json",
+      "sha256": "c60c6bf5d07526a7c886aa2b8721adcfae84970c9166f2b3c59e85ab88fd9aa5"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round2-split-hit-overrides.json",
+      "sha256": "2d9250cda6f968771603b0c7c05cb02938f5a9d77505c0a00fe6692e2df4c75c"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\confirm\\round2-split-hit.json",
+      "sha256": "4cfe74900681f9bf7d19a0a83bbe2d4045ce4b754eb3326d32d47f95be06003e"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\control\\round0-baseline.json",
+      "sha256": "4ecee4bbe6b27a6ebb618ea28b3ade733191f9a86d9276741e7b411323833899"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\probe\\probe.jfr",
+      "bytes": 1092388,
+      "sha256": "b8c0e6e8a1a7f31385bc5c4457fab2df0c947a5ba567e61f4231db9387843b6e"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\probe\\hotspot.xml",
+      "bytes": 13105547,
+      "sha256": "14812f69ce224015e53ed6e8edba4aa103a80ab3e1971ec8d1c8671439efeb63"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\probe\\probe.jfr",
+      "bytes": 1020683,
+      "sha256": "96985c59d1b4c38c94f5c0e1d4700f8194c2a6c3a85063fd57797b1d89e950c5"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\probe\\hotspot.xml",
+      "bytes": 12738761,
+      "sha256": "175fe84c5e0ed895d86321d92aad1bdcca0aecd01a1e5d9e02f7a8ea9f02bfd0"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\probe\\probe.jfr",
+      "bytes": 1039316,
+      "sha256": "102e63df71014e85999a667b1cf90674e1ba58115344913aaef8e814a69f6595"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\probe\\hotspot.xml",
+      "bytes": 12614995,
+      "sha256": "587943b17998c77c4baac44e14ac0466ffe5a200da780ea3475c64f7fc40ead6"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-noinline\\probe\\probe.jfr",
+      "bytes": 1052093,
+      "sha256": "b888fc417fd63ff9490eb7ec9da5887237d0c441fb08c554fc87a33112089370"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-noinline\\probe\\hotspot.xml",
+      "bytes": 12808429,
+      "sha256": "75a7705e34dffd2993feebdcb933988cbf463c5663fa40d160b22e751a1511a4"
+    }
+  ],
+  "screen": {
+    "smokeClassMiss": {
+      "baseline": 7.086679710445165,
+      "split-hit-noinline": 6.93235349568516,
+      "split-hit-overrides": 7.995217254178947,
+      "split-hit": 7.062960701250252
+    },
+    "smokeMixed99": {
+      "baseline": 7.993218968391736,
+      "split-hit-noinline": 7.42954564668664,
+      "split-hit-overrides": 7.3280687046510105,
+      "split-hit": 7.871391964309307
+    },
+    "fullDefault": {
+      "baseline": 62.26032491234799,
+      "split-hit-noinline": 60.80423061041699,
+      "split-hit-overrides": 56.90014204562567,
+      "split-hit": 55.61923652561466
+    },
+    "fullMixed": {
+      "baseline": 63.17004739193714,
+      "split-hit-noinline": 66.96530176262229,
+      "split-hit-overrides": 69.852920061355,
+      "split-hit": 60.28123244947102
+    },
+    "fullSmall": {
+      "baseline": 67.50758956934972,
+      "split-hit-noinline": 65.7210507370191,
+      "split-hit-overrides": 60.686472201009906,
+      "split-hit": 61.61497463335929
+    },
+    "fullLarge": {
+      "baseline": 76.62186453437344,
+      "split-hit-noinline": 74.9773035289691,
+      "split-hit-overrides": 65.0670259906587,
+      "split-hit": 65.88110720713023
+    },
+    "fullOrdinalMiss": {
+      "baseline": 77.23587859490333,
+      "split-hit-noinline": 70.31832659670944,
+      "split-hit-overrides": 60.79888797670926,
+      "split-hit": 67.41377739268422
+    },
+    "fullKeyMiss": {
+      "baseline": 35.22491295973599,
+      "split-hit-noinline": 36.81701472692359,
+      "split-hit-overrides": 45.871441495874826,
+      "split-hit": 35.39746695491911
+    },
+    "collisionMixed": {
+      "baseline": 68.3417648161036,
+      "split-hit-noinline": 70.15632000971972,
+      "split-hit-overrides": 66.46408530666797,
+      "split-hit": 75.21982170877754
+    },
+    "emptyReset": {
+      "baseline": 2.6227913042899025,
+      "split-hit-noinline": 2.903922562314461,
+      "split-hit-overrides": 2.6850749447065057,
+      "split-hit": 2.7020646470969005
+    }
+  },
+  "confirmation": {
+    "fullDefault": {
+      "baseline": {
+        "meanNsPerOp": 76.87317813339187,
+        "forkMeansNsPerOp": [
+          76.26901148550398,
+          76.08295193626022,
+          78.26757097841144
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 3.00868263998493,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.0,
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          0.0004421397329973078,
+          0.0004428407516441392,
+          0.0004564339900379434
+        ]
+      },
+      "split-hit": {
+        "meanNsPerOp": 76.8794603722837,
+        "forkMeansNsPerOp": [
+          84.05310494571255,
+          71.76067874375231,
+          74.82459742738624
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 15.895139407399022,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.0000817221174456,
+        "meanTimeReductionPercent": -0.008172211744561508,
+        "allocationProfilerBytesPerOp": [
+          0.000489090559331526,
+          0.0004176427020623873,
+          0.0004342701810328236
+        ]
+      },
+      "split-hit-overrides": {
+        "meanNsPerOp": 73.77760785823202,
+        "forkMeansNsPerOp": [
+          67.06074716007079,
+          72.5265755086919,
+          81.74550090593334
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 18.43697314956102,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.9597314648577641,
+        "meanTimeReductionPercent": 4.026853514223594,
+        "allocationProfilerBytesPerOp": [
+          0.00039039197848737047,
+          0.00042213579493703636,
+          0.00047437189632745444
+        ]
+      },
+      "split-hit-noinline": {
+        "meanNsPerOp": 78.48418305082379,
+        "forkMeansNsPerOp": [
+          71.56884954107372,
+          71.61953629478822,
+          92.26416331660941
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 29.64530170335356,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.020956658181043,
+        "meanTimeReductionPercent": -2.0956658181042975,
+        "allocationProfilerBytesPerOp": [
+          0.0004160648906037902,
+          0.0004168392350832685,
+          0.0005367536938548484
+        ]
+      }
+    },
+    "fullLarge": {
+      "baseline": {
+        "meanNsPerOp": 83.59341454018569,
+        "forkMeansNsPerOp": [
+          82.27476138632248,
+          86.09885184990652,
+          82.40663038432805
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 5.392501376360762,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.0,
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          0.0004789390473510188,
+          0.0005012216760616097,
+          0.0004795374266521195
+        ]
+      },
+      "split-hit": {
+        "meanNsPerOp": 79.27770280471357,
+        "forkMeansNsPerOp": [
+          75.5497338345536,
+          86.37592705800355,
+          75.90744752158356
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 15.277059242525324,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.9483725870128509,
+        "meanTimeReductionPercent": 5.162741298714913,
+        "allocationProfilerBytesPerOp": [
+          0.0004397414830875214,
+          0.0005028655340386706,
+          0.00044169373197429785
+        ]
+      },
+      "split-hit-overrides": {
+        "meanNsPerOp": 79.81665355093931,
+        "forkMeansNsPerOp": [
+          77.8186504171567,
+          82.39168367018738,
+          79.23962656547386
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 5.814091486179894,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.9548198741489284,
+        "meanTimeReductionPercent": 4.518012585107156,
+        "allocationProfilerBytesPerOp": [
+          0.0004530467872599017,
+          0.00047914582336298336,
+          0.0004612179016267286
+        ]
+      },
+      "split-hit-noinline": {
+        "meanNsPerOp": 84.0548241362472,
+        "forkMeansNsPerOp": [
+          91.678827672014,
+          83.45148297481349,
+          77.03416176191415
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 18.235935544332296,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.0055196883462596,
+        "meanTimeReductionPercent": -0.5519688346259599,
+        "allocationProfilerBytesPerOp": [
+          0.0005324003779767657,
+          0.0004856937264167074,
+          0.00044826677193912157
+        ]
+      }
+    },
+    "fullMixed": {
+      "baseline": {
+        "meanNsPerOp": 80.0015809354899,
+        "forkMeansNsPerOp": [
+          74.5920684666244,
+          75.33884499423377,
+          90.07382934561153
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 21.6885367326448,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.0,
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          0.0004341547552848369,
+          0.00043813841879944605,
+          0.0005242281937773675
+        ]
+      },
+      "split-hit": {
+        "meanNsPerOp": 78.02450279337792,
+        "forkMeansNsPerOp": [
+          73.5129690894026,
+          83.44828973537724,
+          77.11224955535393
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 12.495435807187995,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.9752870115941057,
+        "meanTimeReductionPercent": 2.471298840589431,
+        "allocationProfilerBytesPerOp": [
+          0.00042701297668034977,
+          0.0004851586473748707,
+          0.00044883069230546935
+        ]
+      },
+      "split-hit-overrides": {
+        "meanNsPerOp": 73.78020591993332,
+        "forkMeansNsPerOp": [
+          70.46300027366199,
+          76.9545412045073,
+          73.9230762816307
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 8.068797014880206,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.9222343490865106,
+        "meanTimeReductionPercent": 7.7765650913489415,
+        "allocationProfilerBytesPerOp": [
+          0.0004090039422717947,
+          0.0004482217807338298,
+          0.00042976990037195737
+        ]
+      },
+      "split-hit-noinline": {
+        "meanNsPerOp": 74.56800426983345,
+        "forkMeansNsPerOp": [
+          75.2954308763802,
+          75.33432837282113,
+          73.07425356029901
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 3.2139084421508692,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.9320816338612374,
+        "meanTimeReductionPercent": 6.7918366138762565,
+        "allocationProfilerBytesPerOp": [
+          0.00043786662812455267,
+          0.00043852994800165434,
+          0.00042489728358968893
+        ]
+      }
+    },
+    "fullSmall": {
+      "baseline": {
+        "meanNsPerOp": 85.83664228945182,
+        "forkMeansNsPerOp": [
+          79.92955322306709,
+          88.71087473683238,
+          88.86949890845598
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 12.709603642514942,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.0,
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          0.0004641717161167007,
+          0.0005162481070001419,
+          0.0005173312362217012
+        ]
+      },
+      "split-hit": {
+        "meanNsPerOp": 77.22597121880204,
+        "forkMeansNsPerOp": [
+          77.66612182957365,
+          78.86729490478585,
+          75.14449692204664
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 4.719930701347295,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.8996853693133345,
+        "meanTimeReductionPercent": 10.031463068666547,
+        "allocationProfilerBytesPerOp": [
+          0.0004519696980047518,
+          0.0004591407905668569,
+          0.0004367606399024278
+        ]
+      },
+      "split-hit-overrides": {
+        "meanNsPerOp": 78.4393030659212,
+        "forkMeansNsPerOp": [
+          76.19936618675754,
+          76.98915035271023,
+          82.12939265829581
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 7.9989661163792265,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.9138207293968248,
+        "meanTimeReductionPercent": 8.61792706031752,
+        "allocationProfilerBytesPerOp": [
+          0.0004429538076681126,
+          0.00044798390738563467,
+          0.0004773408639039226
+        ]
+      },
+      "split-hit-noinline": {
+        "meanNsPerOp": 85.45453007803167,
+        "forkMeansNsPerOp": [
+          90.52549820685367,
+          89.33642329837217,
+          76.50166872886916
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 19.317069111391937,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.9955483788597925,
+        "meanTimeReductionPercent": 0.44516211402074735,
+        "allocationProfilerBytesPerOp": [
+          0.0005264095438145492,
+          0.0005199121863003534,
+          0.0004446410804567507
+        ]
+      }
+    },
+    "smokeClassMiss": {
+      "baseline": {
+        "meanNsPerOp": 9.282150969502396,
+        "forkMeansNsPerOp": [
+          8.941964443359868,
+          9.132210672606082,
+          9.772277792541237
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 1.0805760164977698,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.0,
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          5.205426047713489e-05,
+          5.308706961358524e-05,
+          5.680462314406739e-05
+        ]
+      },
+      "split-hit": {
+        "meanNsPerOp": 8.411577170217114,
+        "forkMeansNsPerOp": [
+          8.364186396770696,
+          9.079287672724819,
+          7.7912574411558255
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 1.6030675611275265,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.9062099073646125,
+        "meanTimeReductionPercent": 9.379009263538752,
+        "allocationProfilerBytesPerOp": [
+          4.86850540991842e-05,
+          5.284455541306073e-05,
+          4.5290090705718376e-05
+        ]
+      },
+      "split-hit-overrides": {
+        "meanNsPerOp": 9.176041847566625,
+        "forkMeansNsPerOp": [
+          8.582687721461886,
+          9.851098505092931,
+          9.094339316145055
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 1.5852282177828643,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.988568477038953,
+        "meanTimeReductionPercent": 1.1431522961046992,
+        "allocationProfilerBytesPerOp": [
+          4.9955917259112556e-05,
+          5.728551411980568e-05,
+          5.2892354537917316e-05
+        ]
+      },
+      "split-hit-noinline": {
+        "meanNsPerOp": 8.562344436400517,
+        "forkMeansNsPerOp": [
+          8.417344210012487,
+          8.547152635485451,
+          8.722536463703612
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 0.3804760905572298,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.9224526151894223,
+        "meanTimeReductionPercent": 7.754738481057766,
+        "allocationProfilerBytesPerOp": [
+          4.8941531901745804e-05,
+          4.963830306677266e-05,
+          5.076888432090004e-05
+        ]
+      }
+    },
+    "smokeMixed99": {
+      "baseline": {
+        "meanNsPerOp": 9.388931149976631,
+        "forkMeansNsPerOp": [
+          8.796524314737784,
+          9.876693137617847,
+          9.493575997574261
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 1.3604007248712422,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.0,
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          5.113935201730365e-05,
+          5.748304710166025e-05,
+          5.527920071554271e-05
+        ]
+      },
+      "split-hit": {
+        "meanNsPerOp": 9.893512206109525,
+        "forkMeansNsPerOp": [
+          9.03095402230025,
+          11.390980545321018,
+          9.258602050707308
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 3.2339279813530903,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.053742119105235,
+        "meanTimeReductionPercent": -5.3742119105234964,
+        "allocationProfilerBytesPerOp": [
+          5.245862799196279e-05,
+          6.630638298332546e-05,
+          5.3891079074346114e-05
+        ]
+      },
+      "split-hit-overrides": {
+        "meanNsPerOp": 10.133863601844746,
+        "forkMeansNsPerOp": [
+          9.29216771377843,
+          11.965502629295468,
+          9.14392046246034
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 3.9447531636846076,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 1.0793415608197285,
+        "meanTimeReductionPercent": -7.934156081972854,
+        "allocationProfilerBytesPerOp": [
+          5.41221263691317e-05,
+          6.949224155841028e-05,
+          5.3213955512807e-05
+        ]
+      },
+      "split-hit-noinline": {
+        "meanNsPerOp": 8.929524212312975,
+        "forkMeansNsPerOp": [
+          8.91018520117982,
+          9.294661225190497,
+          8.583726210568607
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 0.8840098085711862,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "relativeMeanNsToBaseline": 0.951069303808368,
+        "meanTimeReductionPercent": 4.893069619163204,
+        "allocationProfilerBytesPerOp": [
+          5.1861975661514704e-05,
+          5.4107910051449904e-05,
+          4.9894085617916017e-05
+        ]
+      }
+    }
+  },
+  "jitProbes": {
+    "baseline": {
+      "latestC2LookupMethods": {
+        "lookup": {
+          "method": "lookup",
+          "compileId": 2136,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 6528,
+          "instructionSectionBytes": 3520,
+          "vmUptimeSeconds": 3.767
+        }
+      },
+      "allOwnNmethods": [
+        {
+          "method": "lookup",
+          "compileId": 1609,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 3024,
+          "instructionSectionBytes": 1760,
+          "vmUptimeSeconds": 0.628
+        },
+        {
+          "method": "lookup",
+          "compileId": 1669,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 2952,
+          "instructionSectionBytes": 1600,
+          "vmUptimeSeconds": 0.646
+        },
+        {
+          "method": "array",
+          "compileId": 2025,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1416,
+          "instructionSectionBytes": 544,
+          "vmUptimeSeconds": 3.717
+        },
+        {
+          "method": "count",
+          "compileId": 2050,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1280,
+          "instructionSectionBytes": 512,
+          "vmUptimeSeconds": 3.72
+        },
+        {
+          "method": "array",
+          "compileId": 2086,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1560,
+          "instructionSectionBytes": 416,
+          "vmUptimeSeconds": 3.733
+        },
+        {
+          "method": "count",
+          "compileId": 2092,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1464,
+          "instructionSectionBytes": 352,
+          "vmUptimeSeconds": 3.736
+        },
+        {
+          "method": "load",
+          "compileId": 2124,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 31368,
+          "instructionSectionBytes": 16512,
+          "vmUptimeSeconds": 3.75
+        },
+        {
+          "method": "lookup",
+          "compileId": 2130,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 3200,
+          "instructionSectionBytes": 1888,
+          "vmUptimeSeconds": 3.751
+        },
+        {
+          "method": "lookup",
+          "compileId": 2136,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 6528,
+          "instructionSectionBytes": 3520,
+          "vmUptimeSeconds": 3.767
+        },
+        {
+          "method": "load",
+          "compileId": 2167,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 27608,
+          "instructionSectionBytes": 13792,
+          "vmUptimeSeconds": 9.789
+        },
+        {
+          "method": "load",
+          "compileId": 2178,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 28432,
+          "instructionSectionBytes": 16192,
+          "vmUptimeSeconds": 9.912
+        },
+        {
+          "method": "load",
+          "compileId": 2198,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 51112,
+          "instructionSectionBytes": 32032,
+          "vmUptimeSeconds": 10.091
+        },
+        {
+          "method": "load",
+          "compileId": 2218,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 62760,
+          "instructionSectionBytes": 39232,
+          "vmUptimeSeconds": 10.328
+        }
+      ],
+      "lookupInlining": [
+        {
+          "compiler": "c1",
+          "succeeded": false,
+          "reason": "callee is too large",
+          "count": 42
+        },
+        {
+          "compiler": "c2",
+          "succeeded": true,
+          "reason": "inline (hot)",
+          "count": 2
+        },
+        {
+          "compiler": "c2",
+          "succeeded": false,
+          "reason": "already compiled into a big method",
+          "count": 18
+        }
+      ],
+      "constantCallerC2LookupDecisions": [
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        }
+      ],
+      "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+      "correctness": {
+        "assertions": 540724,
+        "reloads": 16,
+        "resetChecks": true,
+        "queryAllocationBytes": 0,
+        "failures": 0
+      }
+    },
+    "split-hit": {
+      "latestC2LookupMethods": {
+        "lookup": {
+          "method": "lookup",
+          "compileId": 2143,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 6432,
+          "instructionSectionBytes": 3488,
+          "vmUptimeSeconds": 3.864
+        },
+        "lookupTranslated": {
+          "method": "lookupTranslated",
+          "compileId": 2139,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 125,
+          "nmethodTotalBytes": 4016,
+          "instructionSectionBytes": 1984,
+          "vmUptimeSeconds": 3.831
+        }
+      },
+      "allOwnNmethods": [
+        {
+          "method": "lookup",
+          "compileId": 1612,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 1376,
+          "instructionSectionBytes": 608,
+          "vmUptimeSeconds": 0.696
+        },
+        {
+          "method": "lookup",
+          "compileId": 1669,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 2944,
+          "instructionSectionBytes": 1600,
+          "vmUptimeSeconds": 0.713
+        },
+        {
+          "method": "array",
+          "compileId": 2037,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1416,
+          "instructionSectionBytes": 544,
+          "vmUptimeSeconds": 3.783
+        },
+        {
+          "method": "count",
+          "compileId": 2047,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1280,
+          "instructionSectionBytes": 512,
+          "vmUptimeSeconds": 3.783
+        },
+        {
+          "method": "array",
+          "compileId": 2086,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1560,
+          "instructionSectionBytes": 416,
+          "vmUptimeSeconds": 3.797
+        },
+        {
+          "method": "count",
+          "compileId": 2092,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1464,
+          "instructionSectionBytes": 352,
+          "vmUptimeSeconds": 3.799
+        },
+        {
+          "method": "lookup",
+          "compileId": 2130,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 1376,
+          "instructionSectionBytes": 608,
+          "vmUptimeSeconds": 3.817
+        },
+        {
+          "method": "load",
+          "compileId": 2126,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 31368,
+          "instructionSectionBytes": 16512,
+          "vmUptimeSeconds": 3.818
+        },
+        {
+          "method": "lookupTranslated",
+          "compileId": 2134,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 125,
+          "nmethodTotalBytes": 2640,
+          "instructionSectionBytes": 1472,
+          "vmUptimeSeconds": 3.818
+        },
+        {
+          "method": "lookupTranslated",
+          "compileId": 2139,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 125,
+          "nmethodTotalBytes": 4016,
+          "instructionSectionBytes": 1984,
+          "vmUptimeSeconds": 3.831
+        },
+        {
+          "method": "lookup",
+          "compileId": 2143,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 6432,
+          "instructionSectionBytes": 3488,
+          "vmUptimeSeconds": 3.864
+        },
+        {
+          "method": "load",
+          "compileId": 2170,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 27608,
+          "instructionSectionBytes": 13792,
+          "vmUptimeSeconds": 9.844
+        },
+        {
+          "method": "load",
+          "compileId": 2176,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 29640,
+          "instructionSectionBytes": 16992,
+          "vmUptimeSeconds": 9.987
+        },
+        {
+          "method": "load",
+          "compileId": 2203,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 62768,
+          "instructionSectionBytes": 39232,
+          "vmUptimeSeconds": 10.155
+        }
+      ],
+      "lookupInlining": [
+        {
+          "compiler": "c2",
+          "succeeded": true,
+          "reason": "inline (hot)",
+          "count": 3
+        },
+        {
+          "compiler": "c1",
+          "succeeded": true,
+          "reason": "inline",
+          "count": 34
+        },
+        {
+          "compiler": "c2",
+          "succeeded": false,
+          "reason": "already compiled into a big method",
+          "count": 18
+        }
+      ],
+      "constantCallerC2LookupDecisions": [
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        }
+      ],
+      "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+      "correctness": {
+        "assertions": 540724,
+        "reloads": 16,
+        "resetChecks": true,
+        "queryAllocationBytes": 0,
+        "failures": 0
+      }
+    },
+    "split-hit-overrides": {
+      "latestC2LookupMethods": {
+        "lookup": {
+          "method": "lookup",
+          "compileId": 2145,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 6432,
+          "instructionSectionBytes": 3520,
+          "vmUptimeSeconds": 3.713
+        },
+        "lookupOverride": {
+          "method": "lookupOverride",
+          "compileId": 2141,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 99,
+          "nmethodTotalBytes": 2136,
+          "instructionSectionBytes": 800,
+          "vmUptimeSeconds": 3.681
+        },
+        "lookupTranslated": {
+          "method": "lookupTranslated",
+          "compileId": 2140,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 49,
+          "nmethodTotalBytes": 4016,
+          "instructionSectionBytes": 1984,
+          "vmUptimeSeconds": 3.684
+        }
+      },
+      "allOwnNmethods": [
+        {
+          "method": "lookup",
+          "compileId": 1618,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 1376,
+          "instructionSectionBytes": 608,
+          "vmUptimeSeconds": 0.546
+        },
+        {
+          "method": "lookup",
+          "compileId": 1674,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 2944,
+          "instructionSectionBytes": 1600,
+          "vmUptimeSeconds": 0.562
+        },
+        {
+          "method": "array",
+          "compileId": 2046,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1416,
+          "instructionSectionBytes": 544,
+          "vmUptimeSeconds": 3.641
+        },
+        {
+          "method": "count",
+          "compileId": 2060,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1280,
+          "instructionSectionBytes": 512,
+          "vmUptimeSeconds": 3.642
+        },
+        {
+          "method": "array",
+          "compileId": 2086,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1560,
+          "instructionSectionBytes": 416,
+          "vmUptimeSeconds": 3.656
+        },
+        {
+          "method": "count",
+          "compileId": 2103,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1464,
+          "instructionSectionBytes": 352,
+          "vmUptimeSeconds": 3.658
+        },
+        {
+          "method": "lookup",
+          "compileId": 2131,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 1376,
+          "instructionSectionBytes": 608,
+          "vmUptimeSeconds": 3.671
+        },
+        {
+          "method": "load",
+          "compileId": 2127,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 31368,
+          "instructionSectionBytes": 16512,
+          "vmUptimeSeconds": 3.671
+        },
+        {
+          "method": "lookupTranslated",
+          "compileId": 2134,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 49,
+          "nmethodTotalBytes": 1656,
+          "instructionSectionBytes": 800,
+          "vmUptimeSeconds": 3.672
+        },
+        {
+          "method": "lookupOverride",
+          "compileId": 2136,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 99,
+          "nmethodTotalBytes": 2080,
+          "instructionSectionBytes": 1088,
+          "vmUptimeSeconds": 3.672
+        },
+        {
+          "method": "lookupOverride",
+          "compileId": 2141,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 99,
+          "nmethodTotalBytes": 2136,
+          "instructionSectionBytes": 800,
+          "vmUptimeSeconds": 3.681
+        },
+        {
+          "method": "lookupTranslated",
+          "compileId": 2140,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 49,
+          "nmethodTotalBytes": 4016,
+          "instructionSectionBytes": 1984,
+          "vmUptimeSeconds": 3.684
+        },
+        {
+          "method": "lookup",
+          "compileId": 2145,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 6432,
+          "instructionSectionBytes": 3520,
+          "vmUptimeSeconds": 3.713
+        },
+        {
+          "method": "load",
+          "compileId": 2174,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 27608,
+          "instructionSectionBytes": 13792,
+          "vmUptimeSeconds": 9.7
+        },
+        {
+          "method": "load",
+          "compileId": 2181,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 29640,
+          "instructionSectionBytes": 16992,
+          "vmUptimeSeconds": 9.819
+        },
+        {
+          "method": "load",
+          "compileId": 2205,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 62760,
+          "instructionSectionBytes": 39232,
+          "vmUptimeSeconds": 9.969
+        }
+      ],
+      "lookupInlining": [
+        {
+          "compiler": "c2",
+          "succeeded": true,
+          "reason": "inline (hot)",
+          "count": 3
+        },
+        {
+          "compiler": "c1",
+          "succeeded": true,
+          "reason": "inline",
+          "count": 42
+        },
+        {
+          "compiler": "c2",
+          "succeeded": false,
+          "reason": "already compiled into a big method",
+          "count": 17
+        }
+      ],
+      "constantCallerC2LookupDecisions": [
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        }
+      ],
+      "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+      "correctness": {
+        "assertions": 540724,
+        "reloads": 16,
+        "resetChecks": true,
+        "queryAllocationBytes": 0,
+        "failures": 0
+      }
+    },
+    "split-hit-noinline": {
+      "latestC2LookupMethods": {
+        "lookup": {
+          "method": "lookup",
+          "compileId": 2144,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 2728,
+          "instructionSectionBytes": 1344,
+          "vmUptimeSeconds": 3.698
+        },
+        "lookupTranslated": {
+          "method": "lookupTranslated",
+          "compileId": 2140,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 125,
+          "nmethodTotalBytes": 4016,
+          "instructionSectionBytes": 1984,
+          "vmUptimeSeconds": 3.684
+        }
+      },
+      "allOwnNmethods": [
+        {
+          "method": "lookup",
+          "compileId": 1618,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 1376,
+          "instructionSectionBytes": 608,
+          "vmUptimeSeconds": 0.542
+        },
+        {
+          "method": "lookup",
+          "compileId": 1675,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 2920,
+          "instructionSectionBytes": 1600,
+          "vmUptimeSeconds": 0.557
+        },
+        {
+          "method": "array",
+          "compileId": 2046,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1416,
+          "instructionSectionBytes": 544,
+          "vmUptimeSeconds": 3.634
+        },
+        {
+          "method": "count",
+          "compileId": 2058,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1280,
+          "instructionSectionBytes": 512,
+          "vmUptimeSeconds": 3.634
+        },
+        {
+          "method": "array",
+          "compileId": 2094,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1560,
+          "instructionSectionBytes": 416,
+          "vmUptimeSeconds": 3.649
+        },
+        {
+          "method": "count",
+          "compileId": 2101,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1464,
+          "instructionSectionBytes": 352,
+          "vmUptimeSeconds": 3.651
+        },
+        {
+          "method": "load",
+          "compileId": 2130,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 31368,
+          "instructionSectionBytes": 16512,
+          "vmUptimeSeconds": 3.67
+        },
+        {
+          "method": "lookup",
+          "compileId": 2133,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 1376,
+          "instructionSectionBytes": 608,
+          "vmUptimeSeconds": 3.67
+        },
+        {
+          "method": "lookupTranslated",
+          "compileId": 2135,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 125,
+          "nmethodTotalBytes": 2640,
+          "instructionSectionBytes": 1472,
+          "vmUptimeSeconds": 3.67
+        },
+        {
+          "method": "lookupTranslated",
+          "compileId": 2140,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 125,
+          "nmethodTotalBytes": 4016,
+          "instructionSectionBytes": 1984,
+          "vmUptimeSeconds": 3.684
+        },
+        {
+          "method": "lookup",
+          "compileId": 2144,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 24,
+          "nmethodTotalBytes": 2728,
+          "instructionSectionBytes": 1344,
+          "vmUptimeSeconds": 3.698
+        },
+        {
+          "method": "load",
+          "compileId": 2173,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 27608,
+          "instructionSectionBytes": 13792,
+          "vmUptimeSeconds": 9.703
+        },
+        {
+          "method": "load",
+          "compileId": 2179,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 28432,
+          "instructionSectionBytes": 16192,
+          "vmUptimeSeconds": 9.806
+        },
+        {
+          "method": "load",
+          "compileId": 2201,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 32472,
+          "instructionSectionBytes": 19072,
+          "vmUptimeSeconds": 9.91
+        },
+        {
+          "method": "load",
+          "compileId": 2210,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 39256,
+          "instructionSectionBytes": 23008,
+          "vmUptimeSeconds": 10.045
+        }
+      ],
+      "lookupInlining": [
+        {
+          "compiler": "c2",
+          "succeeded": true,
+          "reason": "inline (hot)",
+          "count": 20
+        },
+        {
+          "compiler": "c1",
+          "succeeded": true,
+          "reason": "inline",
+          "count": 42
+        }
+      ],
+      "constantCallerC2LookupDecisions": [
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+          "succeeded": true,
+          "reason": "inline (hot)"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+          "succeeded": true,
+          "reason": "inline (hot)"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+          "succeeded": true,
+          "reason": "inline (hot)"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+          "succeeded": true,
+          "reason": "inline (hot)"
+        }
+      ],
+      "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+      "correctness": {
+        "assertions": 540724,
+        "reloads": 16,
+        "resetChecks": true,
+        "queryAllocationBytes": 0,
+        "failures": 0
+      }
+    }
+  },
+  "runtimeTests": {
+    "baseline": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "split-hit": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "split-hit-overrides": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "split-hit-noinline": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "recordingsAreSeparateFromTimingRuns": true,
+  "querySelectionControl": {
+    "meanNsPerOp": 1.5252249465224534,
+    "forkMeansNsPerOp": [
+      1.4255756725844821,
+      1.4762876818815052,
+      1.6738114851013728
+    ],
+    "independentForks": 3,
+    "confidence95HalfWidthAcrossForkMeans": 0.3258048327099071,
+    "confidenceMethod": "Student t, df=2, on three independent fork means"
+  }
+}

@@ -1,0 +1,22 @@
+time	compileId	message
+2026-11-15T14:33:03.710982220Z	1736	Jvmti state change invalidated dependencies
+2026-11-15T14:33:03.791403030Z	1737	Jvmti state change invalidated dependencies
+2026-11-15T14:33:04.179066415Z	3401	concurrent class loading
+2026-11-15T14:33:03.709785483Z	1704	Jvmti state change invalidated dependencies
+2026-11-15T14:33:04.035429088Z	1721	Jvmti state change invalidated dependencies
+2026-11-15T14:33:03.636584140Z	1711	Jvmti state change invalidated dependencies
+2026-11-15T14:33:04.656027020Z	4513	concurrent class loading
+2026-11-15T14:33:05.039655980Z	4824	retry without subsuming loads
+2026-11-15T14:33:05.128506593Z	5302	concurrent class loading
+2026-11-15T14:33:05.362213097Z	4824	concurrent class loading
+2026-11-15T14:33:05.362338810Z	4824	concurrent class loading
+2026-11-15T14:33:06.275697819Z	5920	concurrent class loading
+2026-11-15T14:33:06.594104095Z	6161	concurrent class loading
+2026-11-15T14:33:06.945013220Z	6358	concurrent class loading
+2026-11-15T14:33:06.944547185Z	6357	concurrent class loading
+2026-11-15T14:33:07.049315071Z	6490	concurrent class loading
+2026-11-15T14:33:07.112579879Z	6590	concurrent class loading
+2026-11-15T14:33:07.199067276Z	6320	retry without subsuming loads
+2026-11-15T14:33:17.892493473Z	10640	out of virtual registers in linear scan
+2026-11-15T14:33:18.046646352Z	10779	out of virtual registers in LIR generator
+2026-11-15T14:33:18.062151542Z	10997	concurrent class loading

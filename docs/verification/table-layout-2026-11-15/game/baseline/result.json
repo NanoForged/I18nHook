@@ -1,0 +1,26 @@
+{
+  "variant": "baseline",
+  "aliveForSeconds": 90,
+  "agentChecks": {
+    "checks": "3",
+    "failures": "0",
+    "loader": "net.minecraft.launchwrapper.LaunchClassLoader@10993713",
+    "runtimeSha256": "7d8a2d5c2e4fa2f68cba86477790bd3730ab2e75902e0588a2af4eb7c2bba638",
+    "expectedRuntimeBytes": "true"
+  },
+  "mainMenuMusicObserved": true,
+  "gameLogHasNoErrorOrFatal": false,
+  "errorMessages": [
+    "ERROR com.fs.starfarer.loading.ShipHullSpreadsheetLoader  - Ship hull spec [flare] not found in ship_data.csv",
+    "ERROR com.fs.starfarer.loading.ShipHullSpreadsheetLoader  - Ship hull spec [module_hightech_decor] not found in ship_data.csv"
+  ],
+  "originalGameJarSha256": "a5c423d3c5c6c11ef12e2276292ae8440c36e74beb7b43b66b6af85240fa4023",
+  "overlayGameJarSha256": "0da02e2968af814cda1a783a27a6d56ab9452423a51b4842b08a45ccf73f5d33",
+  "allOtherJarEntriesUnchanged": true,
+  "otherJarEntriesCompared": 3044,
+  "recordingSha256": "bf5df170f72c1f1cd6a95c698a7cf3f9ae8d3aaa9486cdbcaa6e875419855ab8",
+  "recordingBytes": 22990451,
+  "messagePackRelocated": false,
+  "diagnosticRunOnly": true,
+  "fpsMeasured": false
+}

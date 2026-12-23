@@ -1,0 +1,26 @@
+import groovy.json.JsonOutput
+
+gradle.projectsEvaluated {
+    gradle.rootProject.tasks.register('exportHookExperimentLaunch') {
+        doLast {
+            def launch = gradle.rootProject.tasks.named('runGame').get()
+            def output = new File(gradle.startParameter.projectProperties.get('hookExperimentLaunchOutput'))
+            if (!output.toPath().isAbsolute() || output.exists()) {
+                throw new GradleException('Provide a new absolute hookExperimentLaunchOutput')
+            }
+            output.parentFile.mkdirs()
+            output.text = JsonOutput.prettyPrint(JsonOutput.toJson([
+                javaExecutable: launch.javaLauncher.get().executablePath.asFile.absolutePath,
+                mainClass: launch.mainClass.get(),
+                classpath: launch.classpath.files.collect { it.absolutePath },
+                runDirectory: launch.runDirectory.get().asFile.absolutePath,
+                jvmArgs: launch.gameJvmArgs.get(),
+                gameArgs: launch.gameArgs.get(),
+                systemProperties: launch.gameProperties.get(),
+                environment: launch.gameEnvironment.get(),
+                languagePack: launch.i18nLanguagePack.get().asFile.absolutePath,
+                bytecodeVerification: launch.verifyBytecode.get()
+            ])) + '\n'
+        }
+    }
+}

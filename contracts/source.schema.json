@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "auxiliary": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "enum": [
+              "field",
+              "annotation"
+            ],
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind",
+          "owner",
+          "text"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "className": {
+      "type": "string"
+    },
+    "classSha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "entries": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "occurrences": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "context": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "descriptor": {
+                  "type": "string"
+                },
+                "fragment": {
+                  "maximum": 9007199254740991,
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "instruction": {
+                  "maximum": 9007199254740991,
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "kind": {
+                  "enum": [
+                    "ldc",
+                    "concat"
+                  ],
+                  "type": "string"
+                },
+                "line": {
+                  "anyOf": [
+                    {
+                      "maximum": 9007199254740991,
+                      "minimum": -9007199254740991,
+                      "type": "integer"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "method": {
+                  "type": "string"
+                },
+                "methodShape": {
+                  "type": "string"
+                },
+                "ordinal": {
+                  "maximum": 9007199254740991,
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "ordinal",
+                "kind",
+                "method",
+                "descriptor",
+                "methodShape",
+                "instruction",
+                "line",
+                "fragment",
+                "context"
+              ],
+              "type": "object"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "key",
+          "occurrences"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "entryName": {
+      "type": "string"
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "minHash": {
+      "items": {
+        "maximum": 4294967295,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "maxItems": 128,
+      "minItems": 128,
+      "type": "array"
+    },
+    "nameDigest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "namespace": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "primaryFingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": 1,
+      "type": "number"
+    },
+    "structuralDigest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "namespace",
+    "primaryFingerprint",
+    "structuralDigest",
+    "nameDigest",
+    "className",
+    "entryName",
+    "classSha256",
+    "minHash",
+    "entries",
+    "auxiliary"
+  ],
+  "type": "object"
+}

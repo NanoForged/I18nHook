@@ -1,0 +1,8 @@
+{
+  "name": "@i18nhook/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": { "i18nhook-data": "./dist/main.js" },
+  "scripts": { "build": "tsc -p tsconfig.json" },
+  "dependencies": { "@i18nhook/data": "0.1.0" }
+}

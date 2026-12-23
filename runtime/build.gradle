@@ -1,0 +1,12 @@
+plugins { id 'com.gradleup.shadow' }
+dependencies { implementation 'org.msgpack:msgpack-core:0.9.12' }
+tasks.named('shadowJar') {
+    archiveBaseName = 'i18nhook-runtime'
+    archiveClassifier = ''
+    relocate 'org.msgpack', 'io.github.nanoforged.i18nhook.internal.msgpack'
+}
+tasks.named('jar') { archiveClassifier = 'unshaded' }
+tasks.named('assemble') { dependsOn shadowJar }
+tasks.named('test') {
+    if (project.hasProperty('crossLanguagePack')) systemProperty 'crossLanguagePack', project.property('crossLanguagePack')
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "command": [
+      "C:\\Users\\THE_A\\.gradle\\wrapper\\dists\\gradle-9.4.1-bin\\arn2x92ynaizyzdaamcbpbhtj\\gradle-9.4.1\\bin\\gradle.bat",
+      "-p",
+      "E:\\Project\\NanoForged\\I18nHook",
+      "-g",
+      "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home",
+      "--no-daemon",
+      "--console=plain",
+      "--max-workers=2",
+      "-I",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\experiments\\hot-cold\\variant-validation.init.gradle",
+      "-PhookVariantSource=E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\src",
+      "-PhookVariantBuild=E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\gradle-runtime",
+      ":runtime:test"
+    ],
+    "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\runtime-tests.log",
+    "elapsedSeconds": 14.610414505004883
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+      "-Xms512m",
+      "-Xmx512m",
+      "-Xverify:all",
+      "-javaagent:E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\size-agent.jar",
+      "--add-opens=java.base/java.lang=ALL-UNNAMED",
+      "-cp",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\classes;E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\benchmark-classes;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+      "io.github.nanoforged.i18nhook.experiment.TableLayoutProbe",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\corpus.tsv",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\layout.json"
+    ],
+    "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\layout.log",
+    "elapsedSeconds": 2.086515426635742
+  },
+  {
+    "command": [
+      "C:\\Users\\THE_A\\.gradle\\wrapper\\dists\\gradle-9.4.1-bin\\arn2x92ynaizyzdaamcbpbhtj\\gradle-9.4.1\\bin\\gradle.bat",
+      "-p",
+      "E:\\Project\\NanoForged\\I18nHook",
+      "-g",
+      "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home",
+      "--no-daemon",
+      "--console=plain",
+      "--max-workers=2",
+      "-I",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\experiments\\hot-cold\\variant-validation.init.gradle",
+      "-PhookVariantSource=E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\src",
+      "-PhookVariantBuild=E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\gradle-runtime",
+      ":runtime:test"
+    ],
+    "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\runtime-tests.log",
+    "elapsedSeconds": 12.029748916625977
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+      "-Xms512m",
+      "-Xmx512m",
+      "-Xverify:all",
+      "-javaagent:E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\size-agent.jar",
+      "--add-opens=java.base/java.lang=ALL-UNNAMED",
+      "-cp",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\classes;E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\benchmark-classes;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+      "io.github.nanoforged.i18nhook.experiment.TableLayoutProbe",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\corpus.tsv",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\layout.json"
+    ],
+    "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\layout.log",
+    "elapsedSeconds": 1.9866657257080078
+  },
+  {
+    "command": [
+      "C:\\Users\\THE_A\\.gradle\\wrapper\\dists\\gradle-9.4.1-bin\\arn2x92ynaizyzdaamcbpbhtj\\gradle-9.4.1\\bin\\gradle.bat",
+      "-p",
+      "E:\\Project\\NanoForged\\I18nHook",
+      "-g",
+      "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home",
+      "--no-daemon",
+      "--console=plain",
+      "--max-workers=2",
+      "-I",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\experiments\\hot-cold\\variant-validation.init.gradle",
+      "-PhookVariantSource=E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\src",
+      "-PhookVariantBuild=E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\gradle-runtime",
+      ":runtime:test"
+    ],
+    "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\runtime-tests.log",
+    "elapsedSeconds": 10.72898006439209
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+      "-Xms512m",
+      "-Xmx512m",
+      "-Xverify:all",
+      "-javaagent:E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\size-agent.jar",
+      "--add-opens=java.base/java.lang=ALL-UNNAMED",
+      "-cp",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\classes;E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\benchmark-classes;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+      "io.github.nanoforged.i18nhook.experiment.TableLayoutProbe",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\corpus.tsv",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\layout.json"
+    ],
+    "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\layout.log",
+    "elapsedSeconds": 1.8982570171356201
+  },
+  {
+    "command": [
+      "C:\\Users\\THE_A\\.gradle\\wrapper\\dists\\gradle-9.4.1-bin\\arn2x92ynaizyzdaamcbpbhtj\\gradle-9.4.1\\bin\\gradle.bat",
+      "-p",
+      "E:\\Project\\NanoForged\\I18nHook",
+      "-g",
+      "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home",
+      "--no-daemon",
+      "--console=plain",
+      "--max-workers=2",
+      "-I",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\experiments\\hot-cold\\variant-validation.init.gradle",
+      "-PhookVariantSource=E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\src",
+      "-PhookVariantBuild=E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\gradle-runtime",
+      ":runtime:test"
+    ],
+    "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\runtime-tests.log",
+    "elapsedSeconds": 10.865701913833618
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+      "-Xms512m",
+      "-Xmx512m",
+      "-Xverify:all",
+      "-javaagent:E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\size-agent.jar",
+      "--add-opens=java.base/java.lang=ALL-UNNAMED",
+      "-cp",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\classes;E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\benchmark-classes;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+      "io.github.nanoforged.i18nhook.experiment.TableLayoutProbe",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\corpus.tsv",
+      "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\layout.json"
+    ],
+    "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\layout.log",
+    "elapsedSeconds": 1.8322057723999023
+  }
+]

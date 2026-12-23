@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-15",
+  "javaHome": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot",
+  "canonicalRuntimeSource": "E:\\Project\\NanoForged\\I18nHook\\runtime\\src\\main\\java\\io\\github\\nanoforged\\i18nhook\\I18nHook.java",
+  "canonicalRuntimeSourceSha256": "c7ac4ce0d396ce9c98aee811fbf949924f0d6ea44b58ed54fc12cdd4a0294493",
+  "project": "E:\\Project\\NanoForged\\SectorDevGradle\\build\\hook-game-2026-11-15\\i18n-project-47e9ba5ce3a0",
+  "projectManifestSha256": "19042135603a4f991459fb275f347aaba9d09ee55f4cc2c75283e0158f7b74eb",
+  "libraries": [
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+      "sha256": "261e78e32227d298f25c328aecd532a789d487d8073f97ba9b6aa6dbe41a2be3"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar",
+      "sha256": "dc0eaf2bbf0036a70b60798c785d6e03a9daf06b68b8edb0f1ba9eb3421baeb3"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar",
+      "sha256": "6a5604b5b804e0daca1145df1077609321687734a8b49387e49f10557c186c77"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar",
+      "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+      "sha256": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+    }
+  ],
+  "variants": {
+    "baseline": {
+      "sourceSha256": "2610fec41cbab772f570144a17cff1deaf2fe41f7576c9644cfa7cfb768949cb",
+      "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\classes",
+      "mainClassSha256": "7d8a2d5c2e4fa2f68cba86477790bd3730ab2e75902e0588a2af4eb7c2bba638"
+    },
+    "split-hit": {
+      "sourceSha256": "101bd0b756d2a6929bd695e0a6861138d09b209e467254da1a528295ce7f88d2",
+      "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\classes",
+      "mainClassSha256": "91ca1819fd43f481550eb1d61edd70fcf451927d55f823e295d6af9c22bc4b42"
+    },
+    "split-hit-overrides": {
+      "sourceSha256": "99f3217300fe9b4b3ddf2447945eaf968c2ad50f966eed08d1c5879fa61e4650",
+      "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\classes",
+      "mainClassSha256": "51f6948841a08f054e96b62c257baaebeaaf9ecdfae699cff4c88a8841e194f8"
+    },
+    "split-hit-noinline": {
+      "sourceSha256": "101bd0b756d2a6929bd695e0a6861138d09b209e467254da1a528295ce7f88d2",
+      "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-noinline\\classes",
+      "mainClassSha256": "91ca1819fd43f481550eb1d61edd70fcf451927d55f823e295d6af9c22bc4b42",
+      "jvmArgs": [
+        "-XX:CompileCommand=dontinline,io.github.nanoforged.i18nhook.I18nHook::lookupTranslated"
+      ],
+      "purpose": "Diagnostic control; identical bytecode to split-hit"
+    }
+  },
+  "queryCount": 4096,
+  "screen": {
+    "forks": 1,
+    "warmupIterations": 2,
+    "measurementIterations": 3,
+    "iterationSeconds": 1
+  },
+  "confirm": {
+    "independentRounds": 3,
+    "forksPerRound": 1,
+    "warmupIterations": 3,
+    "measurementIterations": 5,
+    "iterationSeconds": 1,
+    "workloads": [
+      "smokeClassMiss",
+      "smokeMixed99",
+      "fullDefault",
+      "fullMixed",
+      "fullSmall",
+      "fullLarge"
+    ]
+  },
+  "corpus": {
+    "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\corpus.tsv",
+    "sha256": "749c0482b12bf771cdafcc814b88c8dfad2ce28cb52423e408a4d052dce82c20",
+    "perClassKeys": 15079,
+    "gameProjectId": "e352e0673cefbe7fc7382e61a17513d710cdfdb3b6deb7700a0041328b7f9808",
+    "overrides": "Synthetic counts 0,2,8 assigned cyclically; not a real translated pack"
+  },
+  "prepareCommands": [
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+        "--release",
+        "17",
+        "-g",
+        "-cp",
+        "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+        "-d",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\classes",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\src\\io\\github\\nanoforged\\i18nhook\\I18nHook.java"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\compile.log",
+      "elapsedSeconds": 0.6670482158660889
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javap.exe",
+        "-c",
+        "-p",
+        "-classpath",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\classes",
+        "io.github.nanoforged.i18nhook.I18nHook"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\bytecode.txt",
+      "elapsedSeconds": 0.2568478584289551
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+        "--release",
+        "17",
+        "-g",
+        "-cp",
+        "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+        "-d",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\classes",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\src\\io\\github\\nanoforged\\i18nhook\\I18nHook.java"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\compile.log",
+      "elapsedSeconds": 0.5562665462493896
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javap.exe",
+        "-c",
+        "-p",
+        "-classpath",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\classes",
+        "io.github.nanoforged.i18nhook.I18nHook"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit\\bytecode.txt",
+      "elapsedSeconds": 0.25679898262023926
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+        "--release",
+        "17",
+        "-g",
+        "-cp",
+        "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+        "-d",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\classes",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\src\\io\\github\\nanoforged\\i18nhook\\I18nHook.java"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\compile.log",
+      "elapsedSeconds": 0.5865914821624756
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javap.exe",
+        "-c",
+        "-p",
+        "-classpath",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\classes",
+        "io.github.nanoforged.i18nhook.I18nHook"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\split-hit-overrides\\bytecode.txt",
+      "elapsedSeconds": 0.2741560935974121
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+        "--release",
+        "17",
+        "-g",
+        "-cp",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\baseline\\classes;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+        "-processorpath",
+        "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar",
+        "-s",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\generated",
+        "-d",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\benchmark-classes",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\experiments\\hot-cold\\HookWorkload.java",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\experiments\\hot-cold\\HotColdJitProbe.java",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\experiments\\hot-cold\\HotColdLookupBenchmark.java"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01\\compile-benchmarks.log",
+      "elapsedSeconds": 1.134385347366333
+    }
+  ]
+}

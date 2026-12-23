@@ -1,0 +1,26 @@
+{
+  "name": "@i18nhook/workbench",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node ../../scripts/with-temp.mjs ../../node_modules/vite/bin/vite.js --open",
+    "build": "tsc --noEmit && node ../../scripts/with-temp.mjs ../../node_modules/vite/bin/vite.js build && node ../../scripts/with-temp.mjs ../../scripts/build-workbench.mjs",
+    "start": "npm run build && node ../../scripts/with-temp.mjs dist/server.mjs --open"
+  },
+  "dependencies": {
+    "@i18nhook/data": "0.1.0",
+    "@fontsource/roboto": "^5.2.8",
+    "@fontsource/noto-sans-sc": "^5.2.7",
+    "@tanstack/react-virtual": "^3.13.12",
+    "mdui": "^2.1.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "vite": "^7.2.2"
+  }
+}

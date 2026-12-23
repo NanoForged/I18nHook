@@ -1,0 +1,675 @@
+{
+  "analysisDate": "2026-11-15",
+  "recording": "SectorDevGradle/build/hook-game-2026-11-15/jfr-192453/game.jfr",
+  "recordingSha256": "0783801835cf290638198eef61279f336db0fb7dc7eb9890f540b495cc67c53f",
+  "recordingWindow": {
+    "firstEvent": "2026-11-15T11:26:46.782507397Z",
+    "lastEvent": "2026-11-15T11:29:17.103592372Z",
+    "durationSeconds": 150.321084975,
+    "gcSumOfPausesNanos": 463095944,
+    "gcMaxPauseNanos": 16171063
+  },
+  "workload": {
+    "game": "Starsector 0.98a-RC8",
+    "java": "Temurin 17.0.20.1",
+    "languagePackClasses": 1,
+    "languagePackKeys": 3,
+    "recordedPhases": "startup, menu, background combat",
+    "campaignCovered": false,
+    "defaultInliningThresholds": true,
+    "predatesFullTemplateJvmArgsAndLatestMappingRepairs": true
+  },
+  "sampleCounts": {
+    "java": 3516,
+    "native": 7213,
+    "hookJavaInclusive": 19,
+    "lookupJavaInclusive": 18,
+    "loadJavaInclusive": 1,
+    "lookupAtLeaf": 17,
+    "lookupWithHashCodeLeaf": 1,
+    "lookupAtFirstClassIndexBci6": 18,
+    "mainThreadJava": 2000,
+    "nativeWithHook": 0,
+    "notExactCpuOverhead": true
+  },
+  "allocationSamples": {
+    "all": {
+      "sampleEvents": 11461,
+      "sampleWeightBytes": 10894428128
+    },
+    "load": {
+      "sampleEvents": 2,
+      "sampleWeightBytes": 1041080
+    },
+    "lookup": {
+      "sampleEvents": 0,
+      "sampleWeightBytes": 0
+    }
+  },
+  "allocationInterpretation": "Weights estimate allocation pressure, not event-object sizes. The two Hook load samples are classloading/transformer/manifest work; no lookup allocation samples observed. Zero sampled allocations is not a zero-allocation proof.",
+  "gc": {
+    "events": 138,
+    "notAttributedToHook": true,
+    "pauseUnits": "consumer getDuration(field).toNanos; never raw TICKS"
+  },
+  "dataLossEvents": 0,
+  "codeCacheFullEvents": 0,
+  "instrumentationManifest": {
+    "projectId": "e0286ab391a7aed3731aaaa9ac48d86583badb0ee8ca266f843b82e3ce842343",
+    "inputSha256": "5d0f7ea6a72692c1b20048ac08785bde8f9635b3532852c82bf95991b3001bdd",
+    "classes": 1444,
+    "classesWithExecutableSites": 1443,
+    "sumOfPerClassKeys": 15079,
+    "executableTextFragments": 20972
+  },
+  "lookupInlining": {
+    "totalDecisions": 4855,
+    "c2SuccessfulDecisions": 59,
+    "successfulDistinctCallerBciPairs": 33,
+    "successfulRootMethods": 14,
+    "lastC2LookupCompilationId": 9310,
+    "compile9310End": "2026-11-15T11:27:07.655674915Z",
+    "successfulDecisionsAfterCompile9310": 0,
+    "firstBigRefusal": "2026-11-15T11:27:09.382621336Z",
+    "lastSuccess": "2026-11-15T11:27:06.957669553Z",
+    "counts": [
+      {
+        "phase": "all",
+        "compiler": "unknown",
+        "level": null,
+        "succeeded": false,
+        "reason": "size > DesiredMethodLimit",
+        "decisions": 1
+      },
+      {
+        "phase": "all",
+        "compiler": "c1",
+        "level": 1,
+        "succeeded": false,
+        "reason": "callee is too large",
+        "decisions": 1
+      },
+      {
+        "phase": "all",
+        "compiler": "c1",
+        "level": 2,
+        "succeeded": false,
+        "reason": "callee is too large",
+        "decisions": 57
+      },
+      {
+        "phase": "all",
+        "compiler": "c1",
+        "level": 3,
+        "succeeded": false,
+        "reason": "callee is too large",
+        "decisions": 2872
+      },
+      {
+        "phase": "all",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": false,
+        "reason": "NodeCountInliningCutoff",
+        "decisions": 1
+      },
+      {
+        "phase": "all",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": false,
+        "reason": "already compiled into a big method",
+        "decisions": 1204
+      },
+      {
+        "phase": "all",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": false,
+        "reason": "already compiled into a medium method",
+        "decisions": 445
+      },
+      {
+        "phase": "all",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": false,
+        "reason": "size > DesiredMethodLimit",
+        "decisions": 215
+      },
+      {
+        "phase": "all",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": true,
+        "reason": "inline (hot)",
+        "decisions": 59
+      },
+      {
+        "phase": "beforeCompile9310End",
+        "compiler": "c1",
+        "level": 3,
+        "succeeded": false,
+        "reason": "callee is too large",
+        "decisions": 636
+      },
+      {
+        "phase": "beforeCompile9310End",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": false,
+        "reason": "NodeCountInliningCutoff",
+        "decisions": 1
+      },
+      {
+        "phase": "beforeCompile9310End",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": false,
+        "reason": "already compiled into a medium method",
+        "decisions": 31
+      },
+      {
+        "phase": "beforeCompile9310End",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": false,
+        "reason": "size > DesiredMethodLimit",
+        "decisions": 65
+      },
+      {
+        "phase": "beforeCompile9310End",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": true,
+        "reason": "inline (hot)",
+        "decisions": 59
+      },
+      {
+        "phase": "afterCompile9310End",
+        "compiler": "unknown",
+        "level": null,
+        "succeeded": false,
+        "reason": "size > DesiredMethodLimit",
+        "decisions": 1
+      },
+      {
+        "phase": "afterCompile9310End",
+        "compiler": "c1",
+        "level": 1,
+        "succeeded": false,
+        "reason": "callee is too large",
+        "decisions": 1
+      },
+      {
+        "phase": "afterCompile9310End",
+        "compiler": "c1",
+        "level": 2,
+        "succeeded": false,
+        "reason": "callee is too large",
+        "decisions": 57
+      },
+      {
+        "phase": "afterCompile9310End",
+        "compiler": "c1",
+        "level": 3,
+        "succeeded": false,
+        "reason": "callee is too large",
+        "decisions": 2236
+      },
+      {
+        "phase": "afterCompile9310End",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": false,
+        "reason": "already compiled into a big method",
+        "decisions": 1204
+      },
+      {
+        "phase": "afterCompile9310End",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": false,
+        "reason": "already compiled into a medium method",
+        "decisions": 414
+      },
+      {
+        "phase": "afterCompile9310End",
+        "compiler": "c2",
+        "level": 4,
+        "succeeded": false,
+        "reason": "size > DesiredMethodLimit",
+        "decisions": 150
+      }
+    ],
+    "topC2RefusalRoots": [
+      {
+        "root": "com.fs.starfarer.combat.entities.Ship::method_3066(F)V",
+        "decisions": 160
+      },
+      {
+        "root": "com.fs.starfarer.combat.ai.BasicShipAI::advance(F)V",
+        "decisions": 128
+      },
+      {
+        "root": "com.fs.starfarer.combat.ai.BehaviorModule::method_2163(F)V",
+        "decisions": 117
+      },
+      {
+        "root": "com.fs.starfarer.combat.CombatEngine::method_1649(FLcom/fs/starfarer/util/InputEventList;)V",
+        "decisions": 108
+      },
+      {
+        "root": "com.fs.starfarer.combat.entities.Ship::method_16977(Lcom/fs/starfarer/api/combat/CombatEngineLayers;Lcom/fs/starfarer/combat/CombatViewport;Z)V",
+        "decisions": 93
+      },
+      {
+        "root": "com.fs.starfarer.combat.entities.ship.ShipEngineController::computeEffectiveStats(Z)V",
+        "decisions": 78
+      },
+      {
+        "root": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "decisions": 63
+      },
+      {
+        "root": "com.fs.starfarer.combat.systems.ShipSystemBase::method_4476(F)V",
+        "decisions": 60
+      },
+      {
+        "root": "com.fs.starfarer.CombatHudPanels.ShipStatusList::method_8307(F)V",
+        "decisions": 56
+      },
+      {
+        "root": "com.fs.starfarer.combat.CombatEngine::method_1720()V",
+        "decisions": 49
+      },
+      {
+        "root": "com.fs.graphics.font.BitmapFontRenderer::drawTextWrapped(FF)V",
+        "decisions": 48
+      },
+      {
+        "root": "com.fs.starfarer.combat.systems.WeaponGroup::method_3573(ZLjava/lang/Object;F)V",
+        "decisions": 43
+      }
+    ],
+    "notInvocationWeighted": true
+  },
+  "lookupNmethods": [
+    {
+      "compileId": 4407,
+      "compiler": "c1",
+      "level": 3,
+      "bytecodeBytes": 154,
+      "nmethodTotalBytes": 3024,
+      "instructionSectionBytes": 1760,
+      "instructionSectionFormula": "stub_offset - insts_offset; not total nmethod bytes",
+      "entryOffset": 560
+    },
+    {
+      "compileId": 4420,
+      "compiler": "c2",
+      "level": 4,
+      "bytecodeBytes": 154,
+      "nmethodTotalBytes": 2944,
+      "instructionSectionBytes": 1568,
+      "instructionSectionFormula": "stub_offset - insts_offset; not total nmethod bytes",
+      "entryOffset": 432
+    },
+    {
+      "compileId": 9235,
+      "compiler": "c1",
+      "level": 3,
+      "bytecodeBytes": 154,
+      "nmethodTotalBytes": 3024,
+      "instructionSectionBytes": 1760,
+      "instructionSectionFormula": "stub_offset - insts_offset; not total nmethod bytes",
+      "entryOffset": 560
+    },
+    {
+      "compileId": 9310,
+      "compiler": "c2",
+      "level": 4,
+      "bytecodeBytes": 154,
+      "nmethodTotalBytes": 4488,
+      "instructionSectionBytes": 2560,
+      "instructionSectionFormula": "stub_offset - insts_offset; not total nmethod bytes",
+      "entryOffset": 464
+    }
+  ],
+  "hookCompilations": [
+    {
+      "time": "2026-11-15T11:26:49.680338826Z",
+      "compileId": 4414,
+      "compiler": "c1",
+      "level": 3,
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::hash(Ljava/lang/String;)I",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": 156986,
+      "codeBytes": 416,
+      "inlinedBytes": 0
+    },
+    {
+      "time": "2026-11-15T11:26:49.681875963Z",
+      "compileId": 4415,
+      "compiler": "c1",
+      "level": 3,
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": 541394,
+      "codeBytes": 1520,
+      "inlinedBytes": 12
+    },
+    {
+      "time": "2026-11-15T11:26:49.659793576Z",
+      "compileId": 4407,
+      "compiler": "c1",
+      "level": 3,
+      "method": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": 853943,
+      "codeBytes": 2440,
+      "inlinedBytes": 0
+    },
+    {
+      "time": "2026-11-15T11:26:49.686127719Z",
+      "compileId": 4421,
+      "compiler": "c2",
+      "level": 4,
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": 6927542,
+      "codeBytes": 2256,
+      "inlinedBytes": 225
+    },
+    {
+      "time": "2026-11-15T11:26:49.686018155Z",
+      "compileId": 4420,
+      "compiler": "c2",
+      "level": 4,
+      "method": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": 8267944,
+      "codeBytes": 2432,
+      "inlinedBytes": 296
+    },
+    {
+      "time": "2026-11-15T11:27:07.603280375Z",
+      "compileId": 9236,
+      "compiler": "c1",
+      "level": 3,
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": 439523,
+      "codeBytes": 1520,
+      "inlinedBytes": 12
+    },
+    {
+      "time": "2026-11-15T11:27:07.603189287Z",
+      "compileId": 9235,
+      "compiler": "c1",
+      "level": 3,
+      "method": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": 595642,
+      "codeBytes": 2440,
+      "inlinedBytes": 0
+    },
+    {
+      "time": "2026-11-15T11:27:07.642599443Z",
+      "compileId": 9311,
+      "compiler": "c2",
+      "level": 4,
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": 6723019,
+      "codeBytes": 2312,
+      "inlinedBytes": 225
+    },
+    {
+      "time": "2026-11-15T11:27:07.642366092Z",
+      "compileId": 9310,
+      "compiler": "c2",
+      "level": 4,
+      "method": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": 13308823,
+      "codeBytes": 3928,
+      "inlinedBytes": 296
+    }
+  ],
+  "hookDeoptimizations": [
+    {
+      "time": "2026-11-15T11:27:07.586106240Z",
+      "compileId": "4420",
+      "compiler": "c2",
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "bci": "49",
+      "reason": "unstable_if",
+      "action": "reinterpret",
+      "stack": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;@49 <- io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;@6 <- com.fs.starfarer.title.MainMenuWidget::<init>(FFLcom/fs/starfarer/title/MainMenuWidget$MainMenuActionDelegate;)V@22 <- com.fs.starfarer.title.TitleWidget::<init>(Lcom/fs/starfarer/title/MainMenuWidget$MainMenuActionDelegate;)V@71 <- com.fs.starfarer.title.TitleScreenState::method_15541()V@86 <- com.fs.starfarer.title.TitleScreenState::method_15428()V@112 <- com.fs.starfarer.BaseGameState::traverse()Ljava/lang/String;@83 <- com.fs.state.AppDriver::begin()V@119 <- com.fs.starfarer.combat.CombatMain::main([Ljava/lang/String;)V@1236 <- com.fs.starfarer.StarfarerLauncher::method_15825(ZZLjava/lang/String;Ljava/lang/String;)V@349 <- com.fs.starfarer.StarfarerLauncher::<init>(Z)V@597 <- com.fs.starfarer.StarfarerLauncher::<init>()V@2 <- com.fs.starfarer.StarfarerLauncher::main([Ljava/lang/String;)V@14 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke0(Ljava/lang/reflect/Method;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@0 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@133 <- jdk.internal.reflect.DelegatingMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@6 <- java.lang.reflect.Method::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@59 <- net.minecraft.launchwrapper.Launch::rfb$realLaunch([Ljava/lang/String;)V@887 <- net.minecraft.launchwrapper.Launch::launch([Ljava/lang/String;)V@2 <- net.minecraft.launchwrapper.Launch::main([Ljava/lang/String;)V@29 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke0(Ljava/lang/reflect/Method;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@0 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@133 <- jdk.internal.reflect.DelegatingMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@6 <- java.lang.reflect.Method::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@59 <- com.gtnewhorizons.retrofuturabootstrap.Main::main([Ljava/lang/String;)V@428 <- io.github.nanoforged.nanoforge.NanoForgeBootstrap::main([Ljava/lang/String;)V@36"
+    },
+    {
+      "time": "2026-11-15T11:27:07.586360411Z",
+      "compileId": "4421",
+      "compiler": "c2",
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "bci": "49",
+      "reason": "unstable_if",
+      "action": "reinterpret",
+      "stack": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;@49 <- io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;@6 <- com.fs.starfarer.title.MainMenuWidget::<init>(FFLcom/fs/starfarer/title/MainMenuWidget$MainMenuActionDelegate;)V@67 <- com.fs.starfarer.title.TitleWidget::<init>(Lcom/fs/starfarer/title/MainMenuWidget$MainMenuActionDelegate;)V@71 <- com.fs.starfarer.title.TitleScreenState::method_15541()V@86 <- com.fs.starfarer.title.TitleScreenState::method_15428()V@112 <- com.fs.starfarer.BaseGameState::traverse()Ljava/lang/String;@83 <- com.fs.state.AppDriver::begin()V@119 <- com.fs.starfarer.combat.CombatMain::main([Ljava/lang/String;)V@1236 <- com.fs.starfarer.StarfarerLauncher::method_15825(ZZLjava/lang/String;Ljava/lang/String;)V@349 <- com.fs.starfarer.StarfarerLauncher::<init>(Z)V@597 <- com.fs.starfarer.StarfarerLauncher::<init>()V@2 <- com.fs.starfarer.StarfarerLauncher::main([Ljava/lang/String;)V@14 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke0(Ljava/lang/reflect/Method;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@0 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@133 <- jdk.internal.reflect.DelegatingMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@6 <- java.lang.reflect.Method::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@59 <- net.minecraft.launchwrapper.Launch::rfb$realLaunch([Ljava/lang/String;)V@887 <- net.minecraft.launchwrapper.Launch::launch([Ljava/lang/String;)V@2 <- net.minecraft.launchwrapper.Launch::main([Ljava/lang/String;)V@29 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke0(Ljava/lang/reflect/Method;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@0 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@133 <- jdk.internal.reflect.DelegatingMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@6 <- java.lang.reflect.Method::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@59 <- com.gtnewhorizons.retrofuturabootstrap.Main::main([Ljava/lang/String;)V@428 <- io.github.nanoforged.nanoforge.NanoForgeBootstrap::main([Ljava/lang/String;)V@36"
+    }
+  ],
+  "hotspotFlags": {
+    "C1MaxInlineSize": 35,
+    "MaxInlineSize": 35,
+    "FreqInlineSize": 325,
+    "InlineSmallCode": 2500
+  },
+  "hotspotSizeInterpretation": {
+    "bytecode": "C1 callee-size gate; lookup is 154 bytes",
+    "big": "C2 checks ciMethod.instructions_size() > InlineSmallCode",
+    "medium": "Non-hot C2 site checks instructions_size() > InlineSmallCode/4",
+    "instructionsSizeDefinition": "insts_end - verified_entry_point for the installed level-4 method; the XML exposes the full instruction section, which is not by itself the verified-entry offset",
+    "callerBudget": "DesiredMethodLimit and node limits constrain caller inlining separately"
+  },
+  "previousSplitExperiment": [
+    {
+      "file": "lookup-before-node-split.json",
+      "scenario": "defaultHit",
+      "throughput": 71.46534680727002,
+      "confidenceHalfWidth999": 9.152001042890214,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-before-node-split.json",
+      "scenario": "overrideHit",
+      "throughput": 63.27039291090256,
+      "confidenceHalfWidth999": 9.772628115480174,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-before-node-split.json",
+      "scenario": "classMiss",
+      "throughput": 571.6192869183036,
+      "confidenceHalfWidth999": 146.5463923721606,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-before-node-split.json",
+      "scenario": "keyMiss",
+      "throughput": 113.25923706794484,
+      "confidenceHalfWidth999": 27.232310235257305,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-before-node-split.json",
+      "scenario": "ordinalMiss",
+      "throughput": 76.39050582176066,
+      "confidenceHalfWidth999": 5.257229407443769,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-node-split-experiment.json",
+      "scenario": "defaultHit",
+      "throughput": 59.18336329937519,
+      "confidenceHalfWidth999": 14.70003133447099,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-node-split-experiment.json",
+      "scenario": "overrideHit",
+      "throughput": 62.99629083190106,
+      "confidenceHalfWidth999": 6.189302375373107,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-node-split-experiment.json",
+      "scenario": "classMiss",
+      "throughput": 558.1148821165959,
+      "confidenceHalfWidth999": 124.21728163846736,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-node-split-experiment.json",
+      "scenario": "keyMiss",
+      "throughput": 108.57504297934642,
+      "confidenceHalfWidth999": 27.57013044643887,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-node-split-experiment.json",
+      "scenario": "ordinalMiss",
+      "throughput": 50.9587085814989,
+      "confidenceHalfWidth999": 19.261625890045526,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-jmh-final.json",
+      "scenario": "defaultHit",
+      "throughput": 65.42363309520502,
+      "confidenceHalfWidth999": 9.765903616981653,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-jmh-final.json",
+      "scenario": "overrideHit",
+      "throughput": 55.762427063643464,
+      "confidenceHalfWidth999": 7.549633542187357,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-jmh-final.json",
+      "scenario": "classMiss",
+      "throughput": 565.4584018737692,
+      "confidenceHalfWidth999": 31.122183765820576,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-jmh-final.json",
+      "scenario": "keyMiss",
+      "throughput": 99.58869019771697,
+      "confidenceHalfWidth999": 13.047057766898234,
+      "unit": "ops/us"
+    },
+    {
+      "file": "lookup-jmh-final.json",
+      "scenario": "ordinalMiss",
+      "throughput": 64.95187002822765,
+      "confidenceHalfWidth999": 2.5475616707781716,
+      "unit": "ops/us"
+    }
+  ],
+  "runtimeMainClassSha256": "16f564844ea17a68329bde250f5f2f5ac7d098d7934ac99b65d5208f695e42b3",
+  "sourceSnapshot": {
+    "upstream": "https://github.com/openjdk/jdk17u",
+    "revision": "14a8c6288c963d6d61f12227375398d8abafc709",
+    "files": [
+      {
+        "path": "src/hotspot/share/opto/bytecodeInfo.cpp",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/opto/bytecodeInfo.cpp",
+        "sha256": "d21190b55363adaef13819b9cb082ed7801a6016e19fe66420db74c178d3b4a5"
+      },
+      {
+        "path": "src/hotspot/share/c1/c1_GraphBuilder.cpp",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/c1/c1_GraphBuilder.cpp",
+        "sha256": "ced5fd457c4bf5c374dc8a38b0b4ee723c72581918be571afef840409c92316c"
+      },
+      {
+        "path": "src/hotspot/share/jfr/metadata/metadata.xml",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/jfr/metadata/metadata.xml",
+        "sha256": "0d127199d9503ff2142ba19ab9e5b09ccfb56530df4d34a5e9b26011de2a11bb"
+      },
+      {
+        "path": "src/hotspot/share/jfr/support/jfrAllocationTracer.cpp",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/jfr/support/jfrAllocationTracer.cpp",
+        "sha256": "7debb6f7690f8924007c02c2f28656d3d194ba91795e6202b9e27523078cca74"
+      },
+      {
+        "path": "src/hotspot/share/jfr/periodic/sampling/jfrThreadSampler.cpp",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/jfr/periodic/sampling/jfrThreadSampler.cpp",
+        "sha256": "95318120f70d9bc843eefb88fe464cb8f197d8f2f67c16e096caab8ac51897ca"
+      },
+      {
+        "path": "src/hotspot/share/ci/ciMethod.cpp",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/ci/ciMethod.cpp",
+        "sha256": "0454c36aa53f9892e2c1796ab9174a8122d14965cf48157e89eddd9e478fcb51"
+      },
+      {
+        "path": "src/hotspot/share/ci/ciMethod.hpp",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/ci/ciMethod.hpp",
+        "sha256": "3ef371db212614196be83821822cf0d71f65dd04689c950bf86fc6c33d7b10ce"
+      },
+      {
+        "path": "src/hotspot/share/code/nmethod.hpp",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/code/nmethod.hpp",
+        "sha256": "603d4992870ca54e4b6eae3c418c683803212581449761b082ef2d419cdc6e80"
+      },
+      {
+        "path": "src/hotspot/share/code/codeBlob.hpp",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/code/codeBlob.hpp",
+        "sha256": "96fd549bc11fd874fd6a2f911bac2b4455ee7be7287a62cbe7b6ad2ebf4025b0"
+      },
+      {
+        "path": "src/hotspot/share/code/compiledMethod.hpp",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/code/compiledMethod.hpp",
+        "sha256": "83ff4a7d0a6166ce01a3f94e60bab82188b90930a9367087bfa92b00fa7f22e4"
+      },
+      {
+        "path": "src/hotspot/share/code/nmethod.cpp",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/hotspot/share/code/nmethod.cpp",
+        "sha256": "b9656e535af676061c0ee9c45b0bf60cc6d39ad2677b03d229bf0cfba3afefce"
+      },
+      {
+        "path": "src/java.base/share/classes/java/lang/String.java",
+        "url": "https://raw.githubusercontent.com/openjdk/jdk17u/14a8c6288c963d6d61f12227375398d8abafc709/src/java.base/share/classes/java/lang/String.java",
+        "sha256": "06b3373be9643b9711acb19845164b30b00f3558f8f2775b685b634d755f25bd"
+      }
+    ]
+  },
+  "checks": {
+    "eventCountsMatchOriginalParser": true,
+    "allLookupSamplesAtFirstIndex": true,
+    "runtimeMainClassMatchesRecordedMetadata": true,
+    "allBigRefusalsAfterRecompile": true,
+    "allSuccessfulInliningBeforeRecompile": true,
+    "timelineTotalsMatchEventCounts": true,
+    "threadAndLeafTotalsMatchEventCounts": true,
+    "hookSampleStacksMatchOriginalParser": true,
+    "inlinePhaseCountsSumCorrectly": true
+  },
+  "priorities": [
+    "controlled hot/cold path split with small miss entry",
+    "versioned per-class binding including negative caching",
+    "reviewable technical-string instrumentation policy preserving identities and ordinals",
+    "defer ordinal threshold and loader optimizations until full-pack profiles exist"
+  ]
+}

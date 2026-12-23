@@ -1,0 +1,51 @@
+--- baseline/I18nHook.java
++++ compact-defaults/I18nHook.java
+@@ -25,7 +25,9 @@
+         Index<ClassTable> snapshot = current;
+         ClassTable table = snapshot.get(classFingerprint);
+         if (table == null) return key;
+-        Entry entry = table.entries.get(key);
++        Object value = table.entries.get(key);
++        if (value instanceof String translation) return translation;
++        Entry entry = (Entry) value;
+         if (entry == null) return key;
+         int[] ordinals = entry.ordinals;
+         if (ordinals.length <= 4) {
+@@ -66,7 +68,7 @@
+                 int keys = count(in);
+                 budget += keys;
+                 if (budget > MAX_RECORDS) throw new IOException("Language pack record limit exceeded");
+-                Index<Entry> entries = new Index<>(keys);
++                Index<Object> entries = new Index<>(keys);
+                 for (int k = 0; k < keys; k++) {
+                     array(in, 3, "entry");
+                     String key = in.unpackString();
+@@ -74,8 +76,8 @@
+                     int size = count(in);
+                     budget += size;
+                     if (budget > MAX_RECORDS) throw new IOException("Language pack record limit exceeded");
+-                    int[] ordinals = new int[size];
+-                    String[] translations = new String[size];
++                    int[] ordinals = size == 0 ? null : new int[size];
++                    String[] translations = size == 0 ? null : new String[size];
+                     int previous = -1;
+                     for (int o = 0; o < size; o++) {
+                         array(in, 2, "override");
+@@ -84,7 +86,7 @@
+                         previous = ordinals[o] = ordinal;
+                         translations[o] = in.unpackString();
+                     }
+-                    entries.put(key, new Entry(fallback, ordinals, translations));
++                    entries.put(key, size == 0 ? fallback : new Entry(fallback, ordinals, translations));
+                 }
+                 next.put(id, new ClassTable(entries));
+             }
+@@ -104,7 +106,7 @@
+         if (in.unpackArrayHeader() != size) throw new IOException("Invalid " + kind + " record length");
+     }
+ 
+-    private record ClassTable(Index<Entry> entries) {}
++    private record ClassTable(Index<Object> entries) {}
+     private record Entry(String fallback, int[] ordinals, String[] translations) {}
+ 
+     private static final class Index<T> {

@@ -1,0 +1,22 @@
+phase	compiler	level	succeeded	reason	decisions
+all	unknown		false	size > DesiredMethodLimit	1
+all	c1	1	false	callee is too large	1
+all	c1	2	false	callee is too large	57
+all	c1	3	false	callee is too large	2872
+all	c2	4	false	NodeCountInliningCutoff	1
+all	c2	4	false	already compiled into a big method	1204
+all	c2	4	false	already compiled into a medium method	445
+all	c2	4	false	size > DesiredMethodLimit	215
+all	c2	4	true	inline (hot)	59
+beforeCompile9310End	c1	3	false	callee is too large	636
+beforeCompile9310End	c2	4	false	NodeCountInliningCutoff	1
+beforeCompile9310End	c2	4	false	already compiled into a medium method	31
+beforeCompile9310End	c2	4	false	size > DesiredMethodLimit	65
+beforeCompile9310End	c2	4	true	inline (hot)	59
+afterCompile9310End	unknown		false	size > DesiredMethodLimit	1
+afterCompile9310End	c1	1	false	callee is too large	1
+afterCompile9310End	c1	2	false	callee is too large	57
+afterCompile9310End	c1	3	false	callee is too large	2236
+afterCompile9310End	c2	4	false	already compiled into a big method	1204
+afterCompile9310End	c2	4	false	already compiled into a medium method	414
+afterCompile9310End	c2	4	false	size > DesiredMethodLimit	150

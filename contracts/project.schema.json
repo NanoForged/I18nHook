@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "capabilities": {
+      "additionalProperties": false,
+      "properties": {
+        "readOnly": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "readOnlyCount": {
+          "maximum": 9007199254740991,
+          "minimum": -9007199254740991,
+          "type": "integer"
+        },
+        "supported": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "supported",
+        "readOnly",
+        "readOnlyCount"
+      ],
+      "type": "object"
+    },
+    "classes": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "className": {
+            "type": "string"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "keyCount": {
+            "maximum": 9007199254740991,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "nameDigest": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "primaryFingerprint": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "siteCount": {
+            "maximum": 9007199254740991,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "source": {
+            "type": "string"
+          },
+          "structuralDigest": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "translationFile": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "primaryFingerprint",
+          "structuralDigest",
+          "nameDigest",
+          "className",
+          "source",
+          "summary",
+          "translationFile",
+          "keyCount",
+          "siteCount"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "fingerprintAlgorithm": {
+      "const": "ordered-text-v1",
+      "type": "string"
+    },
+    "inputSha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "namespace": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "projectId": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": 1,
+      "type": "number"
+    },
+    "structureAlgorithm": {
+      "const": "shape-v1",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "fingerprintAlgorithm",
+    "structureAlgorithm",
+    "projectId",
+    "namespace",
+    "inputSha256",
+    "classes",
+    "capabilities"
+  ],
+  "type": "object"
+}

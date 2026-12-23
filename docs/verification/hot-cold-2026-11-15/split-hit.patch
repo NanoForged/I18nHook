@@ -1,0 +1,17 @@
+--- baseline/I18nHook.java
++++ split-hit/I18nHook.java
+@@ -22,9 +22,12 @@
+     private I18nHook() {}
+ 
+     public static String lookup(String classFingerprint, String key, int ordinal) {
+-        Index<ClassTable> snapshot = current;
+-        ClassTable table = snapshot.get(classFingerprint);
++        ClassTable table = current.get(classFingerprint);
+         if (table == null) return key;
++        return lookupTranslated(table, key, ordinal);
++    }
++
++    private static String lookupTranslated(ClassTable table, String key, int ordinal) {
+         Entry entry = table.entries.get(key);
+         if (entry == null) return key;
+         int[] ordinals = entry.ordinals;

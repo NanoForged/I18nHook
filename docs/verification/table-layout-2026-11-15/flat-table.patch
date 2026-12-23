@@ -1,0 +1,119 @@
+--- baseline/I18nHook.java
++++ flat-table/I18nHook.java
+@@ -22,21 +22,8 @@
+     private I18nHook() {}
+ 
+     public static String lookup(String classFingerprint, String key, int ordinal) {
+-        Index<ClassTable> snapshot = current;
+-        ClassTable table = snapshot.get(classFingerprint);
+-        if (table == null) return key;
+-        Entry entry = table.entries.get(key);
+-        if (entry == null) return key;
+-        int[] ordinals = entry.ordinals;
+-        if (ordinals.length <= 4) {
+-            for (int i = 0; i < ordinals.length; i++) {
+-                if (ordinals[i] == ordinal) return entry.translations[i];
+-            }
+-        } else if (ordinal >= ordinals[0] && ordinal <= ordinals[ordinals.length - 1]) {
+-            int i = Arrays.binarySearch(ordinals, ordinal);
+-            if (i >= 0) return entry.translations[i];
+-        }
+-        return entry.fallback == null ? key : entry.fallback;
++        ClassTable table = current.get(classFingerprint);
++        return table == null ? key : table.lookup(key, ordinal);
+     }
+ 
+     public static void reset() { current = EMPTY; }
+@@ -66,7 +53,7 @@
+                 int keys = count(in);
+                 budget += keys;
+                 if (budget > MAX_RECORDS) throw new IOException("Language pack record limit exceeded");
+-                Index<Entry> entries = new Index<>(keys);
++                ClassTable entries = new ClassTable(keys);
+                 for (int k = 0; k < keys; k++) {
+                     array(in, 3, "entry");
+                     String key = in.unpackString();
+@@ -74,8 +61,8 @@
+                     int size = count(in);
+                     budget += size;
+                     if (budget > MAX_RECORDS) throw new IOException("Language pack record limit exceeded");
+-                    int[] ordinals = new int[size];
+-                    String[] translations = new String[size];
++                    int[] ordinals = size == 0 ? null : new int[size];
++                    String[] translations = size == 0 ? null : new String[size];
+                     int previous = -1;
+                     for (int o = 0; o < size; o++) {
+                         array(in, 2, "override");
+@@ -84,9 +71,9 @@
+                         previous = ordinals[o] = ordinal;
+                         translations[o] = in.unpackString();
+                     }
+-                    entries.put(key, new Entry(fallback, ordinals, translations));
++                    entries.put(key, fallback, ordinals, translations);
+                 }
+-                next.put(id, new ClassTable(entries));
++                next.put(id, entries);
+             }
+             if (in.hasNext()) throw new IOException("Trailing language pack data");
+             current = next;
+@@ -104,8 +91,58 @@
+         if (in.unpackArrayHeader() != size) throw new IOException("Invalid " + kind + " record length");
+     }
+ 
+-    private record ClassTable(Index<Entry> entries) {}
+-    private record Entry(String fallback, int[] ordinals, String[] translations) {}
++    private static final class ClassTable {
++        private final String[] keys;
++        private final String[] fallbacks;
++        private final int[][] ordinals;
++        private final String[][] translations;
++        ClassTable(int entries) {
++            int capacity = 2;
++            while ((long) capacity * 65 < (long) entries * 100) capacity <<= 1;
++            keys = new String[capacity];
++            fallbacks = new String[capacity];
++            ordinals = new int[capacity][];
++            translations = new String[capacity][];
++        }
++        String lookup(String key, int ordinal) {
++            if (key == null) return null;
++            String[] index = keys;
++            int mask = index.length - 1;
++            int slot = Index.hash(key) & mask;
++            while (true) {
++                String candidate = index[slot];
++                if (candidate == null) return key;
++                if (candidate == key || candidate.equals(key)) {
++                    int[] ids = ordinals[slot];
++                    if (ids != null) {
++                        if (ids.length <= 4) {
++                            for (int i = 0; i < ids.length; i++) {
++                                if (ids[i] == ordinal) return translations[slot][i];
++                            }
++                        } else if (ordinal >= ids[0] && ordinal <= ids[ids.length - 1]) {
++                            int i = Arrays.binarySearch(ids, ordinal);
++                            if (i >= 0) return translations[slot][i];
++                        }
++                    }
++                    String fallback = fallbacks[slot];
++                    return fallback == null ? key : fallback;
++                }
++                slot = (slot + 1) & mask;
++            }
++        }
++        void put(String key, String fallback, int[] ids, String[] texts) throws IOException {
++            int mask = keys.length - 1;
++            int slot = Index.hash(key) & mask;
++            while (keys[slot] != null) {
++                if (keys[slot].equals(key)) throw new IOException("Duplicate table key: " + key);
++                slot = (slot + 1) & mask;
++            }
++            keys[slot] = key;
++            fallbacks[slot] = fallback;
++            ordinals[slot] = ids;
++            translations[slot] = texts;
++        }
++    }
+ 
+     private static final class Index<T> {
+         private final String[] keys;

@@ -1,0 +1,45 @@
+name: Verify and package local workbench
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      NPM_CONFIG_CACHE: ${{ github.workspace }}/translator/.npm-cache
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: translator/package-lock.json
+      - run: npm ci
+        working-directory: translator
+      - run: npm run build
+        working-directory: translator
+      - run: npm test
+        working-directory: translator
+      - run: node translator/scripts/cross-pack.mjs
+      - run: .\gradlew.bat --gradle-user-home .gradle-user-home build "-PcrossLanguagePack=${{ github.workspace }}/artifacts/cross-language.msgpack"
+      - run: npm run test:integration
+        working-directory: translator
+      - run: npx playwright install chromium
+        working-directory: translator
+      - run: npm run test:ui
+        working-directory: translator
+        env:
+          PLAYWRIGHT_CHANNEL: chromium
+      - run: npm run release
+        working-directory: translator
+      - run: npm run test:release
+        working-directory: translator
+      - uses: actions/upload-artifact@v4
+        with:
+          name: i18nhook-local-web
+          path: |
+            runtime/build/libs/i18nhook-runtime-*.jar
+            tools/build/libs/i18nhook-tools-*.jar
+            dist/

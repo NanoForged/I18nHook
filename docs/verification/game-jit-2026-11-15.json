@@ -1,0 +1,875 @@
+{
+  "date": "2026-11-15",
+  "jvm": "Temurin 17.0.20.1 HotSpot, tiered compilation, original default inlining thresholds",
+  "game": "Starsector 0.98a-RC8 with NanoForge + source-injected I18nHook",
+  "workload": "Observed startup, main menu and background battle via game logs; no controlled campaign workload",
+  "gamePid": 38032,
+  "durationSeconds": 150,
+  "forcedInlining": false,
+  "inlineThresholdsChanged": false,
+  "languagePack": {
+    "classes": 1,
+    "keys": 3,
+    "behavior": "Menu labels with [HOOK]; most game Hook lookups are class misses"
+  },
+  "events": {
+    "jdk.Compilation": 14918,
+    "jdk.CompilationFailure": 124,
+    "jdk.CompilerInlining": 452738,
+    "jdk.Deoptimization": 1608,
+    "jdk.ExecutionSample": 3516
+  },
+  "lookupInlining": {
+    "attempts": 4855,
+    "decisions": [
+      {
+        "compiler": "c1",
+        "level": "3",
+        "succeeded": false,
+        "reason": "callee is too large",
+        "count": 2872
+      },
+      {
+        "compiler": "c2",
+        "level": "4",
+        "succeeded": false,
+        "reason": "already compiled into a big method",
+        "count": 1204
+      },
+      {
+        "compiler": "c2",
+        "level": "4",
+        "succeeded": false,
+        "reason": "already compiled into a medium method",
+        "count": 445
+      },
+      {
+        "compiler": "c2",
+        "level": "4",
+        "succeeded": false,
+        "reason": "size > DesiredMethodLimit",
+        "count": 215
+      },
+      {
+        "compiler": "c2",
+        "level": "4",
+        "succeeded": true,
+        "reason": "inline (hot)",
+        "count": 59
+      },
+      {
+        "compiler": "c1",
+        "level": "2",
+        "succeeded": false,
+        "reason": "callee is too large",
+        "count": 57
+      },
+      {
+        "compiler": "c2",
+        "level": "4",
+        "succeeded": false,
+        "reason": "NodeCountInliningCutoff",
+        "count": 1
+      },
+      {
+        "compiler": "c1",
+        "level": "1",
+        "succeeded": false,
+        "reason": "callee is too large",
+        "count": 1
+      },
+      {
+        "compiler": "unknown",
+        "level": "unknown",
+        "succeeded": false,
+        "reason": "size > DesiredMethodLimit",
+        "count": 1
+      }
+    ],
+    "c2SuccessfulAttempts": 59,
+    "c2SuccessfulDistinctCallerBciPairs": 33,
+    "c2SuccessfulRootMethods": 14,
+    "c2SuccessfulCompilationIds": 16,
+    "successfulC2IdsStillInCodeList": 13,
+    "succeededIsNotInvocationWeighted": true,
+    "examples": [
+      {
+        "time": "2026-11-15T11:26:55.264213990Z",
+        "compileId": "7042",
+        "compiler": "c2",
+        "level": "4",
+        "root": "com.fs.starfarer.loading.JSONUtils::method_5511(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Enum;)Ljava/lang/Enum;",
+        "rootSucceeded": "true",
+        "caller": "com.fs.starfarer.loading.JSONUtils::method_5511(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Enum;)Ljava/lang/Enum;",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "23",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:26:56.312362134Z",
+        "compileId": "7369",
+        "compiler": "c2",
+        "level": "4",
+        "root": "com.fs.starfarer.loading.CSVParser::method_5120(Ljava/lang/String;)Lorg/json/JSONArray;",
+        "rootSucceeded": "true",
+        "caller": "com.fs.starfarer.loading.CSVParser::method_5120(Ljava/lang/String;)Lorg/json/JSONArray;",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "132",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:26:56.315431238Z",
+        "compileId": "7369",
+        "compiler": "c2",
+        "level": "4",
+        "root": "com.fs.starfarer.loading.CSVParser::method_5120(Ljava/lang/String;)Lorg/json/JSONArray;",
+        "rootSucceeded": "true",
+        "caller": "com.fs.starfarer.loading.CSVParser::method_5120(Ljava/lang/String;)Lorg/json/JSONArray;",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "156",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:26:56.317797052Z",
+        "compileId": "7369",
+        "compiler": "c2",
+        "level": "4",
+        "root": "com.fs.starfarer.loading.CSVParser::method_5120(Ljava/lang/String;)Lorg/json/JSONArray;",
+        "rootSucceeded": "true",
+        "caller": "com.fs.starfarer.loading.CSVParser::method_5120(Ljava/lang/String;)Lorg/json/JSONArray;",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "187",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:26:56.319136766Z",
+        "compileId": "7369",
+        "compiler": "c2",
+        "level": "4",
+        "root": "com.fs.starfarer.loading.CSVParser::method_5120(Ljava/lang/String;)Lorg/json/JSONArray;",
+        "rootSucceeded": "true",
+        "caller": "com.fs.starfarer.loading.CSVParser::method_5120(Ljava/lang/String;)Lorg/json/JSONArray;",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "195",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:26:57.701265605Z",
+        "compileId": "7686",
+        "compiler": "c2",
+        "level": "4",
+        "root": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "rootSucceeded": "true",
+        "caller": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "102",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:26:57.704529848Z",
+        "compileId": "7686",
+        "compiler": "c2",
+        "level": "4",
+        "root": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "rootSucceeded": "true",
+        "caller": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "117",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:26:57.706300266Z",
+        "compileId": "7686",
+        "compiler": "c2",
+        "level": "4",
+        "root": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "rootSucceeded": "true",
+        "caller": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "133",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:26:57.711248669Z",
+        "compileId": "7686",
+        "compiler": "c2",
+        "level": "4",
+        "root": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "rootSucceeded": "true",
+        "caller": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "149",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:26:57.718174756Z",
+        "compileId": "7686",
+        "compiler": "c2",
+        "level": "4",
+        "root": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "rootSucceeded": "true",
+        "caller": "com.fs.starfarer.campaign.rules.Rules::method_943(Lcom/fs/starfarer/loading/ResourceLoaderState;)V",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "169",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      }
+    ]
+  },
+  "hookCompilations": [
+    {
+      "time": "2026-11-15T11:26:49.680338826Z",
+      "compileId": "4414",
+      "compiler": "c1",
+      "level": "3",
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::hash(Ljava/lang/String;)I",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": "156986",
+      "codeBytes": "416",
+      "inlinedBytes": "0"
+    },
+    {
+      "time": "2026-11-15T11:26:49.681875963Z",
+      "compileId": "4415",
+      "compiler": "c1",
+      "level": "3",
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": "541394",
+      "codeBytes": "1520",
+      "inlinedBytes": "12"
+    },
+    {
+      "time": "2026-11-15T11:26:49.659793576Z",
+      "compileId": "4407",
+      "compiler": "c1",
+      "level": "3",
+      "method": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": "853943",
+      "codeBytes": "2440",
+      "inlinedBytes": "0"
+    },
+    {
+      "time": "2026-11-15T11:26:49.686127719Z",
+      "compileId": "4421",
+      "compiler": "c2",
+      "level": "4",
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": "6927542",
+      "codeBytes": "2256",
+      "inlinedBytes": "225"
+    },
+    {
+      "time": "2026-11-15T11:26:49.686018155Z",
+      "compileId": "4420",
+      "compiler": "c2",
+      "level": "4",
+      "method": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": "8267944",
+      "codeBytes": "2432",
+      "inlinedBytes": "296"
+    },
+    {
+      "time": "2026-11-15T11:27:07.603280375Z",
+      "compileId": "9236",
+      "compiler": "c1",
+      "level": "3",
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": "439523",
+      "codeBytes": "1520",
+      "inlinedBytes": "12"
+    },
+    {
+      "time": "2026-11-15T11:27:07.603189287Z",
+      "compileId": "9235",
+      "compiler": "c1",
+      "level": "3",
+      "method": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": "595642",
+      "codeBytes": "2440",
+      "inlinedBytes": "0"
+    },
+    {
+      "time": "2026-11-15T11:27:07.642599443Z",
+      "compileId": "9311",
+      "compiler": "c2",
+      "level": "4",
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": "6723019",
+      "codeBytes": "2312",
+      "inlinedBytes": "225"
+    },
+    {
+      "time": "2026-11-15T11:27:07.642366092Z",
+      "compileId": "9310",
+      "compiler": "c2",
+      "level": "4",
+      "method": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+      "succeeded": "true",
+      "osr": "false",
+      "durationNanos": "13308823",
+      "codeBytes": "3928",
+      "inlinedBytes": "296"
+    }
+  ],
+  "hookRelatedDeoptimizations": [
+    {
+      "time": "2026-11-15T11:27:07.586106240Z",
+      "compileId": "4420",
+      "compiler": "c2",
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "bci": "49",
+      "reason": "unstable_if",
+      "action": "reinterpret",
+      "stack": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;@49 <- io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;@6 <- com.fs.starfarer.title.MainMenuWidget::<init>(FFLcom/fs/starfarer/title/MainMenuWidget$MainMenuActionDelegate;)V@22 <- com.fs.starfarer.title.TitleWidget::<init>(Lcom/fs/starfarer/title/MainMenuWidget$MainMenuActionDelegate;)V@71 <- com.fs.starfarer.title.TitleScreenState::method_15541()V@86 <- com.fs.starfarer.title.TitleScreenState::method_15428()V@112 <- com.fs.starfarer.BaseGameState::traverse()Ljava/lang/String;@83 <- com.fs.state.AppDriver::begin()V@119 <- com.fs.starfarer.combat.CombatMain::main([Ljava/lang/String;)V@1236 <- com.fs.starfarer.StarfarerLauncher::method_15825(ZZLjava/lang/String;Ljava/lang/String;)V@349 <- com.fs.starfarer.StarfarerLauncher::<init>(Z)V@597 <- com.fs.starfarer.StarfarerLauncher::<init>()V@2 <- com.fs.starfarer.StarfarerLauncher::main([Ljava/lang/String;)V@14 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke0(Ljava/lang/reflect/Method;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@0 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@133 <- jdk.internal.reflect.DelegatingMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@6 <- java.lang.reflect.Method::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@59 <- net.minecraft.launchwrapper.Launch::rfb$realLaunch([Ljava/lang/String;)V@887 <- net.minecraft.launchwrapper.Launch::launch([Ljava/lang/String;)V@2 <- net.minecraft.launchwrapper.Launch::main([Ljava/lang/String;)V@29 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke0(Ljava/lang/reflect/Method;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@0 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@133 <- jdk.internal.reflect.DelegatingMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@6 <- java.lang.reflect.Method::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@59 <- com.gtnewhorizons.retrofuturabootstrap.Main::main([Ljava/lang/String;)V@428 <- io.github.nanoforged.nanoforge.NanoForgeBootstrap::main([Ljava/lang/String;)V@36"
+    },
+    {
+      "time": "2026-11-15T11:27:07.586360411Z",
+      "compileId": "4421",
+      "compiler": "c2",
+      "method": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;",
+      "bci": "49",
+      "reason": "unstable_if",
+      "action": "reinterpret",
+      "stack": "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;@49 <- io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;@6 <- com.fs.starfarer.title.MainMenuWidget::<init>(FFLcom/fs/starfarer/title/MainMenuWidget$MainMenuActionDelegate;)V@67 <- com.fs.starfarer.title.TitleWidget::<init>(Lcom/fs/starfarer/title/MainMenuWidget$MainMenuActionDelegate;)V@71 <- com.fs.starfarer.title.TitleScreenState::method_15541()V@86 <- com.fs.starfarer.title.TitleScreenState::method_15428()V@112 <- com.fs.starfarer.BaseGameState::traverse()Ljava/lang/String;@83 <- com.fs.state.AppDriver::begin()V@119 <- com.fs.starfarer.combat.CombatMain::main([Ljava/lang/String;)V@1236 <- com.fs.starfarer.StarfarerLauncher::method_15825(ZZLjava/lang/String;Ljava/lang/String;)V@349 <- com.fs.starfarer.StarfarerLauncher::<init>(Z)V@597 <- com.fs.starfarer.StarfarerLauncher::<init>()V@2 <- com.fs.starfarer.StarfarerLauncher::main([Ljava/lang/String;)V@14 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke0(Ljava/lang/reflect/Method;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@0 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@133 <- jdk.internal.reflect.DelegatingMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@6 <- java.lang.reflect.Method::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@59 <- net.minecraft.launchwrapper.Launch::rfb$realLaunch([Ljava/lang/String;)V@887 <- net.minecraft.launchwrapper.Launch::launch([Ljava/lang/String;)V@2 <- net.minecraft.launchwrapper.Launch::main([Ljava/lang/String;)V@29 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke0(Ljava/lang/reflect/Method;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@0 <- jdk.internal.reflect.NativeMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@133 <- jdk.internal.reflect.DelegatingMethodAccessorImpl::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@6 <- java.lang.reflect.Method::invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;@59 <- com.gtnewhorizons.retrofuturabootstrap.Main::main([Ljava/lang/String;)V@428 <- io.github.nanoforged.nanoforge.NanoForgeBootstrap::main([Ljava/lang/String;)V@36"
+    }
+  ],
+  "compilationFailuresWithHookRelatedCompileIds": [
+    {
+      "time": "2026-11-15T11:27:30.980290309Z",
+      "compileId": "11878",
+      "message": "concurrent class loading"
+    },
+    {
+      "time": "2026-11-15T11:27:41.672086693Z",
+      "compileId": "12915",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:42.233035073Z",
+      "compileId": "13100",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:42.254352123Z",
+      "compileId": "13060",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:42.414988551Z",
+      "compileId": "13160",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:42.973737159Z",
+      "compileId": "13207",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:43.511824583Z",
+      "compileId": "13369",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:46.163364966Z",
+      "compileId": "13661",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:47.231539084Z",
+      "compileId": "13722",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:48.192662216Z",
+      "compileId": "13762",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:48.668975712Z",
+      "compileId": "13779",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:54.816102201Z",
+      "compileId": "14006",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:58.037482718Z",
+      "compileId": "14056",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:58.639429217Z",
+      "compileId": "14058",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:27:59.054047288Z",
+      "compileId": "14075",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:17.559250970Z",
+      "compileId": "14310",
+      "message": "out of nodes during split"
+    },
+    {
+      "time": "2026-11-15T11:28:17.698107638Z",
+      "compileId": "14317",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:18.416558766Z",
+      "compileId": "14328",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:19.700889390Z",
+      "compileId": "14339",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:22.469562015Z",
+      "compileId": "14410",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:22.796570452Z",
+      "compileId": "14425",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:24.545082915Z",
+      "compileId": "14485",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:26.102359720Z",
+      "compileId": "14521",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:28.063322798Z",
+      "compileId": "14559",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:30.862710436Z",
+      "compileId": "14718",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:30.974244854Z",
+      "compileId": "14741",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:31.170663467Z",
+      "compileId": "14752",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:31.274604007Z",
+      "compileId": "14768",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:31.842863960Z",
+      "compileId": "14816",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:32.490151400Z",
+      "compileId": "14885",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:33.073428026Z",
+      "compileId": "14889",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:33.140338907Z",
+      "compileId": "14910",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:33.390444520Z",
+      "compileId": "14912",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:34.623254648Z",
+      "compileId": "14965",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:36.404103789Z",
+      "compileId": "15020",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:36.812811591Z",
+      "compileId": "15027",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:38.388453107Z",
+      "compileId": "15087",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:39.907110822Z",
+      "compileId": "15160",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:42.526158382Z",
+      "compileId": "15319",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:43.719826295Z",
+      "compileId": "15392",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:43.933562644Z",
+      "compileId": "15405",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:43.980990443Z",
+      "compileId": "15395",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:44.605818424Z",
+      "compileId": "15465",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:45.060027933Z",
+      "compileId": "15521",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:45.798271268Z",
+      "compileId": "15636",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:46.573943002Z",
+      "compileId": "15703",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:47.301999074Z",
+      "compileId": "15748",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:48.559876896Z",
+      "compileId": "15785",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:48.847837246Z",
+      "compileId": "15794",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:49.324364459Z",
+      "compileId": "15811",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:49.844531816Z",
+      "compileId": "15824",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:50.056606704Z",
+      "compileId": "15834",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:50.434164620Z",
+      "compileId": "15833",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:52.217168521Z",
+      "compileId": "15919",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:53.153010503Z",
+      "compileId": "16002",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:53.277641075Z",
+      "compileId": "16026",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:53.369995109Z",
+      "compileId": "16016",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:53.541976289Z",
+      "compileId": "16033",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:53.931571104Z",
+      "compileId": "16067",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:53.997047333Z",
+      "compileId": "16062",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:54.871281499Z",
+      "compileId": "16130",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:55.581388727Z",
+      "compileId": "16179",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:57.951729373Z",
+      "compileId": "16307",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:58.692278985Z",
+      "compileId": "16346",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:28:59.201014331Z",
+      "compileId": "16371",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:00.362400903Z",
+      "compileId": "16423",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:01.043718091Z",
+      "compileId": "16441",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:01.201978008Z",
+      "compileId": "16449",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:01.224506043Z",
+      "compileId": "16445",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:01.588932198Z",
+      "compileId": "16458",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:01.797268126Z",
+      "compileId": "16467",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:09.932195496Z",
+      "compileId": "16741",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:10.437829950Z",
+      "compileId": "16748",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:11.856015430Z",
+      "compileId": "16811",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:12.266419471Z",
+      "compileId": "16817",
+      "message": "retry without subsuming loads"
+    },
+    {
+      "time": "2026-11-15T11:29:15.229519946Z",
+      "compileId": "16881",
+      "message": "retry without subsuming loads"
+    }
+  ],
+  "hotspot": {
+    "lookupBytecodeBytes": 154,
+    "indexGetBytecodeBytes": 71,
+    "C1MaxInlineSize": 35,
+    "MaxInlineSize": 35,
+    "FreqInlineSize": 325,
+    "InlineSmallCode": 2500,
+    "lookupC2NmethodTotalBytesBeforeMenuHits": 2944,
+    "lookupC2NmethodTotalBytesAfterMenuHits": 4488,
+    "latestLookupCompileId": 9310
+  },
+  "sampleObservation": {
+    "totalExecutionSamples": 3516,
+    "samplesWithHookFrame": 19,
+    "notUsedAsInliningProof": true,
+    "notAPerformanceComparison": true
+  },
+  "correctnessProbe": {
+    "preReloadChecks": 279478272,
+    "postReloadChecks": 4000000,
+    "postResetChecks": 4000000,
+    "repeatedReloads": 32,
+    "totalChecks": 288526848,
+    "failures": 0,
+    "scenarios": [
+      "defaultHit",
+      "smallOverride",
+      "largeOverride",
+      "classMiss"
+    ],
+    "runtimeSource": "Same compiled Runtime classes from the actual synthesized game JAR, separate JVM",
+    "c2SuccessfulInlineDecisions": [
+      {
+        "time": "2026-11-15T11:33:57.302976326Z",
+        "compileId": "1765",
+        "compiler": "c2",
+        "level": "4",
+        "root": "InlineCorrectnessProbe::smallOverride()Ljava/lang/String;",
+        "rootSucceeded": "true",
+        "caller": "InlineCorrectnessProbe::smallOverride()Ljava/lang/String;",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "5",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:33:57.295831499Z",
+        "compileId": "1764",
+        "compiler": "c2",
+        "level": "4",
+        "root": "InlineCorrectnessProbe::defaultHit()Ljava/lang/String;",
+        "rootSucceeded": "true",
+        "caller": "InlineCorrectnessProbe::defaultHit()Ljava/lang/String;",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "5",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      },
+      {
+        "time": "2026-11-15T11:33:57.312427720Z",
+        "compileId": "1766",
+        "compiler": "c2",
+        "level": "4",
+        "root": "InlineCorrectnessProbe::largeOverride()Ljava/lang/String;",
+        "rootSucceeded": "true",
+        "caller": "InlineCorrectnessProbe::largeOverride()Ljava/lang/String;",
+        "callee": "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
+        "bci": "5",
+        "succeeded": "true",
+        "reason": "inline (hot)"
+      }
+    ]
+  },
+  "gameArtifact": {
+    "gameJarSha256": "20a71f3d55452edb587122ec55579f28c5dd738bb281175f4e703e1424226e11",
+    "runtimeCopies": 1,
+    "classes": 2937,
+    "instrumentation": {
+      "contentSha256": "93f414a2d77a073b2fb2d8d983e2509b9128d40c18dcb0a18115839397ac543c",
+      "inputSha256": "5d0f7ea6a72692c1b20048ac08785bde8f9635b3532852c82bf95991b3001bdd",
+      "projectId": "e0286ab391a7aed3731aaaa9ac48d86583badb0ee8ca266f843b82e3ce842343",
+      "stripSignatures": true,
+      "version": "1"
+    },
+    "mappingSha256": "21089e792de7a496f410081e5c166a4a01a0c2f373386962c25ff2d7d9ab977d",
+    "languagePackBytes": 172
+  },
+  "files": {
+    "game.jfr": {
+      "path": "SectorDevGradle/build/hook-game-2026-11-15/jfr-192453/game.jfr",
+      "bytes": 56952089,
+      "sha256": "0783801835cf290638198eef61279f336db0fb7dc7eb9890f540b495cc67c53f"
+    },
+    "correctness.jfr": {
+      "path": "SectorDevGradle/build/hook-game-2026-11-15/jfr-192453/correctness.jfr",
+      "bytes": 579872,
+      "sha256": "a3cc6c53ffe0aab22837b5ec24f9b16f618dc3cbe5d1accec0e56f362e067f5b"
+    },
+    "hook-inlining.jfc": {
+      "path": "SectorDevGradle/build/hook-game-2026-11-15/jfr-192453/hook-inlining.jfc",
+      "bytes": 35120,
+      "sha256": "3be9fc58c34dc64e1eaaf84ecdd3619c938a396220b2c8ca52e8021670cd3061"
+    },
+    "installed-code.txt": {
+      "path": "SectorDevGradle/build/hook-game-2026-11-15/jfr-192453/installed-code.txt",
+      "bytes": 1641776,
+      "sha256": "290ca4e3945c9691c72835702d5ce468e482b621f429c64e4a0f69e2229915b4"
+    },
+    "vm-flags.txt": {
+      "path": "SectorDevGradle/build/hook-game-2026-11-15/jfr-192453/vm-flags.txt",
+      "bytes": 87792,
+      "sha256": "b57fbe028055566a81aa41858370cd6267c54bd27af685adcb2fe682393276bd"
+    }
+  },
+  "limitations": [
+    "One-class smoke language pack; not representative of a full translated game",
+    "150-second startup/main-menu recording; not campaign gameplay",
+    "CompilerInlining and LogCompilation add diagnostic overhead; no FPS or nanosecond overhead claim",
+    "JFR contains repeated compile attempts and compiler retries; counts are not a runtime inlining hit rate"
+  ],
+  "conclusion": "C2 compiles lookup and performs real successful inlining at some call sites. Many calls remain due to bytecode/nmethod/caller-budget limits. Warmed default/ordinal lookups preserve reload/reset correctness.",
+  "compilationFailureInterpretation": {
+    "callersMayIncludeHookCalls": true,
+    "callerFailureMessages": {
+      "concurrent class loading": 1,
+      "retry without subsuming loads": 74,
+      "out of nodes during split": 1
+    },
+    "failuresForHookOwnCompileIds": [],
+    "noUnhookedControl": true
+  },
+  "runtimeClassSha256": "16f564844ea17a68329bde250f5f2f5ac7d098d7934ac99b65d5208f695e42b3",
+  "runtimeCopies": 1
+}

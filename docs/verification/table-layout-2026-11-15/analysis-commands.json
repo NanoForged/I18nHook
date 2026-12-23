@@ -1,0 +1,66 @@
+{
+  "analyzerSource": "E:\\Project\\NanoForged\\I18nHook\\tools\\analysis\\AnalyzeHookJfr.java",
+  "sourceSha256": "cab0b1a7f856fc41ec0a376951c85ec5eed592b54e99934a33419e2aae27a38e",
+  "commands": [
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+        "--release",
+        "17",
+        "-d",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\analysis-classes",
+        "E:\\Project\\NanoForged\\I18nHook\\tools\\analysis\\AnalyzeHookJfr.java"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compile-analyzer.log",
+      "elapsedSeconds": 0.8194987773895264
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+        "-cp",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\analysis-classes",
+        "AnalyzeHookJfr",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\probe\\probe.jfr",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\probe\\analysis"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\probe\\analyze.log",
+      "elapsedSeconds": 0.4132258892059326
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+        "-cp",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\analysis-classes",
+        "AnalyzeHookJfr",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\probe\\probe.jfr",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\probe\\analysis"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\probe\\analyze.log",
+      "elapsedSeconds": 0.35114479064941406
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+        "-cp",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\analysis-classes",
+        "AnalyzeHookJfr",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\probe\\probe.jfr",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\probe\\analysis"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\probe\\analyze.log",
+      "elapsedSeconds": 0.3680269718170166
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+        "-cp",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\analysis-classes",
+        "AnalyzeHookJfr",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\probe\\probe.jfr",
+        "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\probe\\analysis"
+      ],
+      "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\probe\\analyze.log",
+      "elapsedSeconds": 0.4499795436859131
+    }
+  ]
+}

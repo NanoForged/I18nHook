@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext", "moduleResolution": "Bundler", "jsx": "react-jsx",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"], "noEmit": true,
+    "paths": { "@i18nhook/data": ["../../packages/data/src/index.ts"] }
+  },
+  "include": ["src", "server", "vite.config.ts"]
+}

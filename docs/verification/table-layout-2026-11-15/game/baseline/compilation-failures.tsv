@@ -1,0 +1,25 @@
+time	compileId	message
+2026-11-15T14:29:20.105782019Z	2428	concurrent class loading
+2026-11-15T14:29:20.022441338Z	1734	Jvmti state change invalidated dependencies
+2026-11-15T14:29:20.076409853Z	1704	Jvmti state change invalidated dependencies
+2026-11-15T14:29:20.308739556Z	3023	concurrent class loading
+2026-11-15T14:29:20.079890766Z	1739	Jvmti state change invalidated dependencies
+2026-11-15T14:29:20.440590331Z	3419	concurrent class loading
+2026-11-15T14:29:20.130074727Z	1740	Jvmti state change invalidated dependencies
+2026-11-15T14:29:20.806073693Z	4524	concurrent class loading
+2026-11-15T14:29:20.256432033Z	1722	Jvmti state change invalidated dependencies
+2026-11-15T14:29:21.160483137Z	4830	retry without subsuming loads
+2026-11-15T14:29:21.244657379Z	5236	concurrent class loading
+2026-11-15T14:29:21.484167714Z	4830	concurrent class loading
+2026-11-15T14:29:21.484277530Z	4830	concurrent class loading
+2026-11-15T14:29:22.934543040Z	6161	concurrent class loading
+2026-11-15T14:29:23.387787142Z	6509	concurrent class loading
+2026-11-15T14:29:23.451550612Z	6610	concurrent class loading
+2026-11-15T14:29:23.538178423Z	6334	retry without subsuming loads
+2026-11-15T14:29:33.802014687Z	10633	out of virtual registers in linear scan
+2026-11-15T14:29:33.972111054Z	10777	too many stack slots used
+2026-11-15T14:29:33.982983826Z	10986	concurrent class loading
+2026-11-15T14:30:03.450767879Z	13043	retry without subsuming loads
+2026-11-15T14:30:04.768059937Z	13056	retry without subsuming loads
+2026-11-15T14:30:12.329300192Z	13127	retry without subsuming loads
+2026-11-15T14:30:49.036750682Z	13289	retry without subsuming loads

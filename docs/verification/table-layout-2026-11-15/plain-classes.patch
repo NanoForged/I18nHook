@@ -1,0 +1,25 @@
+--- baseline/I18nHook.java
++++ plain-classes/I18nHook.java
+@@ -104,8 +104,20 @@
+         if (in.unpackArrayHeader() != size) throw new IOException("Invalid " + kind + " record length");
+     }
+ 
+-    private record ClassTable(Index<Entry> entries) {}
+-    private record Entry(String fallback, int[] ordinals, String[] translations) {}
++    private static final class ClassTable {
++        private final Index<Entry> entries;
++        ClassTable(Index<Entry> entries) { this.entries = entries; }
++    }
++    private static final class Entry {
++        private final String fallback;
++        private final int[] ordinals;
++        private final String[] translations;
++        Entry(String fallback, int[] ordinals, String[] translations) {
++            this.fallback = fallback;
++            this.ordinals = ordinals;
++            this.translations = translations;
++        }
++    }
+ 
+     private static final class Index<T> {
+         private final String[] keys;

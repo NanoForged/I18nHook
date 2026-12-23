@@ -1,0 +1,1468 @@
+{
+  "date": "2026-12-19",
+  "java": "Temurin 17.0.20.1+1",
+  "jmh": "1.37",
+  "cpu": "Intel Core i7-11800H",
+  "os": "Windows x64",
+  "options": [
+    "-Xms512m",
+    "-Xmx512m",
+    "-Xverify:all"
+  ],
+  "profiler": "gc",
+  "threads": 1,
+  "forks": 3,
+  "warmupIterations": 3,
+  "measurementIterations": 5,
+  "iterationMilliseconds": 700,
+  "order": [
+    [
+      "baseline",
+      "current"
+    ],
+    [
+      "current",
+      "baseline"
+    ],
+    [
+      "baseline",
+      "current"
+    ]
+  ],
+  "corpusSha256": "749c0482b12bf771cdafcc814b88c8dfad2ce28cb52423e408a4d052dce82c20",
+  "gameKeys": 15079,
+  "queryCount": 4096,
+  "lookupTimeUnit": "ns/op",
+  "loadTimeUnit": "ms/op",
+  "measurements": {
+    "smokeClassMiss": {
+      "baseline": {
+        "forkMeans": [
+          20.953301308321404,
+          10.070787489919418,
+          9.18718628276455
+        ],
+        "iterations": [
+          [
+            29.96317431652488,
+            18.9773000638122,
+            17.407406463645504,
+            18.48808168005846,
+            19.93054401756598
+          ],
+          [
+            8.08332619272343,
+            10.905074591708761,
+            9.548723740968793,
+            10.628930138155015,
+            11.187882786041095
+          ],
+          [
+            8.241445682101167,
+            9.056335930206727,
+            8.744834152610395,
+            8.449020112946785,
+            11.444295535957677
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.00017521571541385464,
+          8.395544733285482e-05,
+          7.68236453822287e-05
+        ],
+        "mean": 13.403758360335123,
+        "medianOfForkMeans": 10.070787489919418
+      },
+      "current": {
+        "forkMeans": [
+          7.15236436242553,
+          5.415505803109875,
+          9.296124083327127
+        ],
+        "iterations": [
+          [
+            7.1360952040612675,
+            7.98691193417164,
+            7.8272267970525915,
+            7.239477394363376,
+            5.5721104824787755
+          ],
+          [
+            4.093610486065442,
+            3.814744661092408,
+            5.323351625580932,
+            8.140893488033148,
+            5.704928754777443
+          ],
+          [
+            10.705238794877525,
+            9.6436569144136,
+            8.318522049310419,
+            9.275765310058055,
+            8.537437347976038
+          ]
+        ],
+        "gcBytesPerOp": [
+          6.008412494092044e-05,
+          4.526433816982622e-05,
+          7.734667758923193e-05
+        ],
+        "mean": 7.287998082954178,
+        "medianOfForkMeans": 7.15236436242553
+      }
+    },
+    "smokeMixed99": {
+      "baseline": {
+        "forkMeans": [
+          14.44634193063664,
+          8.9939009046499,
+          15.221593636574648
+        ],
+        "iterations": [
+          [
+            24.034127140673963,
+            17.099979613837473,
+            11.897225434959608,
+            9.680049876999714,
+            9.520327586712447
+          ],
+          [
+            11.954256895833645,
+            8.63612814088357,
+            8.133918145976594,
+            8.22864331306613,
+            8.016558027489559
+          ],
+          [
+            18.93578729073623,
+            10.579042274294341,
+            11.317283764169655,
+            15.168447760822534,
+            20.107407092850483
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.00011998326216146413,
+          7.493028920044352e-05,
+          0.0001270309556596305
+        ],
+        "mean": 12.887278823953729,
+        "medianOfForkMeans": 14.44634193063664
+      },
+      "current": {
+        "forkMeans": [
+          9.860384582514211,
+          5.178306590071681,
+          7.9517632223330565
+        ],
+        "iterations": [
+          [
+            10.25262030425806,
+            8.634100128153317,
+            10.39285092461613,
+            11.999595432285243,
+            8.022756123258295
+          ],
+          [
+            4.874917682943155,
+            5.290194349611156,
+            5.2770737806071875,
+            5.285498340300277,
+            5.163848796896631
+          ],
+          [
+            6.286565634287527,
+            7.243793854459502,
+            7.263516749629585,
+            8.813954166170259,
+            10.150985707118409
+          ]
+        ],
+        "gcBytesPerOp": [
+          8.218008638044016e-05,
+          4.3113258513313206e-05,
+          6.643452121789726e-05
+        ],
+        "mean": 7.663484798306317,
+        "medianOfForkMeans": 7.9517632223330565
+      }
+    },
+    "fullDefaultOnly": {
+      "baseline": {
+        "forkMeans": [
+          110.92250059385383,
+          76.85489201367409,
+          91.49419763638544
+        ],
+        "iterations": [
+          [
+            93.97343726446661,
+            93.18882426411054,
+            94.94314772277014,
+            108.0993156995958,
+            164.40777801832604
+          ],
+          [
+            77.1553879782649,
+            74.87677179496484,
+            75.46689303904924,
+            75.68047545515041,
+            81.094931800941
+          ],
+          [
+            87.70490875138896,
+            96.2904752249989,
+            92.49781877800329,
+            90.22832791692899,
+            90.749457510607
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.0009324718137801596,
+          0.0006374849042373648,
+          0.0007635136235738887
+        ],
+        "mean": 93.09053008130445,
+        "medianOfForkMeans": 91.49419763638544
+      },
+      "current": {
+        "forkMeans": [
+          123.69308230332221,
+          70.30413015968585,
+          147.72885347278373
+        ],
+        "iterations": [
+          [
+            135.19171140872234,
+            115.64257338570432,
+            127.23377923799671,
+            125.44060200965997,
+            114.95674547452771
+          ],
+          [
+            68.45920225202873,
+            71.91268452209351,
+            66.26396984575956,
+            72.36737132635511,
+            72.51742285219241
+          ],
+          [
+            325.049670576401,
+            145.00091992126124,
+            103.4690853842348,
+            84.42842406832922,
+            80.6961674136924
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.00103719970617156,
+          0.0005888836481751075,
+          0.0012337862277118543
+        ],
+        "mean": 113.90868864526394,
+        "medianOfForkMeans": 123.69308230332221
+      }
+    },
+    "fullMixed": {
+      "baseline": {
+        "forkMeans": [
+          117.315031956493,
+          94.60259285427566,
+          212.08606961350225
+        ],
+        "iterations": [
+          [
+            110.70519591079831,
+            144.68794485343238,
+            104.33000304386601,
+            102.30290904811947,
+            124.54910692624885
+          ],
+          [
+            71.45780432887562,
+            71.38408420195239,
+            138.7870537067772,
+            103.1212857861713,
+            88.26273624760175
+          ],
+          [
+            85.7610457924289,
+            172.98763245843986,
+            217.44740864574948,
+            261.17088943072196,
+            323.0633717401712
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.000984880007258956,
+          0.0007859518862484316,
+          0.0017670219088159974
+        ],
+        "mean": 141.3345648080903,
+        "medianOfForkMeans": 117.315031956493
+      },
+      "current": {
+        "forkMeans": [
+          112.09255493484412,
+          69.48006829575164,
+          114.87968617484414
+        ],
+        "iterations": [
+          [
+            118.29921565438092,
+            96.21704655201488,
+            133.70153265857175,
+            118.11297755349271,
+            94.13200225576024
+          ],
+          [
+            69.6392997517303,
+            67.99176986352016,
+            65.83656427920859,
+            67.85222294441111,
+            76.08048463988801
+          ],
+          [
+            136.012917976212,
+            116.45659325347883,
+            91.97102161754522,
+            92.17276756216322,
+            137.78513046482146
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.0009406499503397959,
+          0.0005794021578998329,
+          0.0009605839265046457
+        ],
+        "mean": 98.81743646847997,
+        "medianOfForkMeans": 112.09255493484412
+      }
+    },
+    "fullLarge": {
+      "baseline": {
+        "forkMeans": [
+          107.91825530875698,
+          76.0926590635541,
+          268.12940110374086
+        ],
+        "iterations": [
+          [
+            90.28629656533828,
+            93.43227790066342,
+            103.37533451050786,
+            121.55762097198063,
+            130.93974659529476
+          ],
+          [
+            77.04201996495154,
+            72.48055488028062,
+            78.71988261823428,
+            79.67832937463852,
+            72.54250847966553
+          ],
+          [
+            163.1663179284184,
+            199.004551520817,
+            271.4970656860696,
+            377.28615624738705,
+            329.6929141360121
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.0009015292865736397,
+          0.0006322866443026875,
+          0.002246232133340838
+        ],
+        "mean": 150.7134384920173,
+        "medianOfForkMeans": 107.91825530875698
+      },
+      "current": {
+        "forkMeans": [
+          98.99246080117312,
+          80.30600600673122,
+          106.76607273144619
+        ],
+        "iterations": [
+          [
+            65.84625612593167,
+            142.69557923734396,
+            117.37462342165023,
+            78.78557446235152,
+            90.26027075858819
+          ],
+          [
+            107.39243892355752,
+            69.02198362180297,
+            73.71780756340256,
+            72.08482884117214,
+            79.3129710837209
+          ],
+          [
+            115.87634170661786,
+            116.31530368211835,
+            104.34643986350538,
+            105.02861935894782,
+            92.2636590460415
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.0008279564066130342,
+          0.0006727086757499554,
+          0.0008895249861504397
+        ],
+        "mean": 95.35484651311684,
+        "medianOfForkMeans": 98.99246080117312
+      }
+    },
+    "fullKeyMiss": {
+      "baseline": {
+        "forkMeans": [
+          66.10129432935392,
+          38.52497638216185,
+          114.66412228744585
+        ],
+        "iterations": [
+          [
+            46.30168603051378,
+            72.26902328042371,
+            74.77870149546546,
+            67.46202888354125,
+            69.69503195682532
+          ],
+          [
+            36.91898535217297,
+            37.595954300393046,
+            41.533247841104846,
+            38.12992214340604,
+            38.44677227373237
+          ],
+          [
+            124.32419257026194,
+            109.58407596451224,
+            122.54102578545108,
+            98.42876018359175,
+            118.4425569334122
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.0005535263887795882,
+          0.00032210784696444473,
+          0.0009578644466714722
+        ],
+        "mean": 73.09679766632054,
+        "medianOfForkMeans": 66.10129432935392
+      },
+      "current": {
+        "forkMeans": [
+          40.52028986801039,
+          33.300339822501435,
+          29.480455968812883
+        ],
+        "iterations": [
+          [
+            31.318260479162486,
+            28.635580877128728,
+            38.40980820956842,
+            58.69928969818143,
+            45.538510076010866
+          ],
+          [
+            37.353140644717584,
+            30.98405754082158,
+            30.60284255262992,
+            33.95838834421938,
+            33.6032700301187
+          ],
+          [
+            29.722056786457927,
+            29.186892211673463,
+            29.238923366509027,
+            29.00005650146679,
+            30.254350977957223
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.00033905443255670837,
+          0.00027741560067478496,
+          0.00024531509131759234
+        ],
+        "mean": 34.433695219774904,
+        "medianOfForkMeans": 33.300339822501435
+      }
+    },
+    "emptyReset": {
+      "baseline": {
+        "forkMeans": [
+          3.401852622023165,
+          3.615965858773298,
+          11.835606690198153
+        ],
+        "iterations": [
+          [
+            3.330196579652259,
+            3.356951686983985,
+            3.510743978832258,
+            3.3348836933532455,
+            3.47648717129408
+          ],
+          [
+            3.591419204532808,
+            3.517420916835206,
+            3.1681100883895392,
+            3.710236546451378,
+            4.092642537657558
+          ],
+          [
+            8.906223237419779,
+            12.85889299361507,
+            13.035432822928625,
+            14.049778048384848,
+            10.327706348642453
+          ]
+        ],
+        "gcBytesPerOp": [
+          2.8422150705167092e-05,
+          3.0132242204820513e-05,
+          9.741609361278461e-05
+        ],
+        "mean": 6.284475056998206,
+        "medianOfForkMeans": 3.615965858773298
+      },
+      "current": {
+        "forkMeans": [
+          3.3674221140309557,
+          1.924663848175154,
+          1.8323871239932181
+        ],
+        "iterations": [
+          [
+            3.354762619921641,
+            3.391743692277773,
+            3.1996359473910645,
+            3.341033895142429,
+            3.549934415421871
+          ],
+          [
+            1.851383165886714,
+            1.9560968828188634,
+            2.026730986577607,
+            1.950449476317774,
+            1.8386587292748113
+          ],
+          [
+            2.0200430451536175,
+            1.7373090943451661,
+            1.8265913173658623,
+            1.7862912772606199,
+            1.791700885840824
+          ]
+        ],
+        "gcBytesPerOp": [
+          2.8156255453169034e-05,
+          1.607923909677733e-05,
+          1.530870775862501e-05
+        ],
+        "mean": 2.3748243620664424,
+        "medianOfForkMeans": 1.924663848175154
+      }
+    },
+    "collisionMixed": {
+      "baseline": {
+        "forkMeans": [
+          83.9410004933681,
+          78.87683599421476,
+          216.34793430604364
+        ],
+        "iterations": [
+          [
+            79.08898491288706,
+            81.01887442178116,
+            82.60994914976419,
+            81.49084681245357,
+            95.4963471699545
+          ],
+          [
+            79.34183700630203,
+            80.76323934871924,
+            78.93616268939067,
+            76.30191917322972,
+            79.04102175343216
+          ],
+          [
+            528.8981490599086,
+            181.2094908639887,
+            131.17720832266644,
+            122.09272471676515,
+            118.36209856688924
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.0007027701652841756,
+          0.0006563791522320603,
+          0.0018013059045734851
+        ],
+        "mean": 126.38859026454216,
+        "medianOfForkMeans": 83.9410004933681
+      },
+      "current": {
+        "forkMeans": [
+          132.89759067612815,
+          115.08904217964701,
+          85.33491233460515
+        ],
+        "iterations": [
+          [
+            85.0308348745682,
+            160.64672451258642,
+            161.24421410151814,
+            129.58448520016722,
+            127.98169469180071
+          ],
+          [
+            108.99603106275335,
+            131.48026003380568,
+            120.89028453956816,
+            120.79308385906313,
+            93.28555140304479
+          ],
+          [
+            89.16882440781993,
+            69.47621874505997,
+            70.42674147432305,
+            102.16035598862854,
+            95.44242105719425
+          ]
+        ],
+        "gcBytesPerOp": [
+          0.0011094336509500987,
+          0.0009627288793746834,
+          0.0007157499056996807
+        ],
+        "mean": 111.10718173012677,
+        "medianOfForkMeans": 115.08904217964701
+      }
+    },
+    "loadPack": {
+      "baseline": {
+        "forkMeans": [
+          51.120145401709394,
+          55.2362328021978,
+          43.325358104575166
+        ],
+        "iterations": [
+          [
+            56.23506153846154,
+            56.466307692307694,
+            54.5413,
+            48.62398,
+            39.73407777777778
+          ],
+          [
+            57.187946153846156,
+            51.36575,
+            51.030142857142856,
+            56.3375,
+            60.259825
+          ],
+          [
+            41.665616666666665,
+            42.91852941176471,
+            46.315275,
+            45.098225,
+            40.62914444444444
+          ]
+        ],
+        "gcBytesPerOp": [
+          91633840.54017094,
+          91633885.003663,
+          91633783.5620915
+        ],
+        "mean": 49.89391210282745,
+        "medianOfForkMeans": 51.120145401709394
+      },
+      "current": {
+        "forkMeans": [
+          27.28719742514452,
+          24.783433356287528,
+          23.034939161838977
+        ],
+        "iterations": [
+          [
+            21.465976470588235,
+            21.661836363636365,
+            26.959676923076923,
+            38.77744736842105,
+            27.57105
+          ],
+          [
+            33.87814761904762,
+            22.749167741935484,
+            22.364546875,
+            22.064554545454545,
+            22.86075
+          ],
+          [
+            27.00561111111111,
+            21.55581515151515,
+            22.502033333333333,
+            22.919765625,
+            21.191470588235294
+          ]
+        ],
+        "gcBytesPerOp": [
+          25837713.60918545,
+          25837693.446851,
+          25837677.087274708
+        ],
+        "mean": 25.03518998109034,
+        "medianOfForkMeans": 24.783433356287528
+      }
+    }
+  },
+  "variants": {
+    "baseline": {
+      "runtimeSourceSha256LF": "c7ac4ce0d396ce9c98aee811fbf949924f0d6ea44b58ed54fc12cdd4a0294493",
+      "jit": [
+        {
+          "latestC2LookupMethods": {
+            "lookup": {
+              "method": "lookup",
+              "compileId": 2095,
+              "compiler": "c2",
+              "level": 4,
+              "bytecodeBytes": 154,
+              "nmethodTotalBytes": 6312,
+              "instructionSectionBytes": 3456,
+              "vmUptimeSeconds": 7.901
+            }
+          },
+          "lookupInlining": [
+            {
+              "compiler": "c1",
+              "succeeded": false,
+              "reason": "callee is too large",
+              "count": 42
+            },
+            {
+              "compiler": "c2",
+              "succeeded": true,
+              "reason": "inline (hot)",
+              "count": 1
+            },
+            {
+              "compiler": "c2",
+              "succeeded": false,
+              "reason": "already compiled into a big method",
+              "count": 19
+            }
+          ],
+          "constantCallerC2LookupDecisions": [
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            }
+          ],
+          "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+          "correctness": {
+            "assertions": 540724,
+            "reloads": 16,
+            "resetChecks": true,
+            "queryAllocationBytes": 0,
+            "failures": 0
+          },
+          "c2Timeline": [
+            {
+              "compileId": 1629,
+              "method": "lookup",
+              "instructionSectionBytes": 1600,
+              "vmUptimeSeconds": 4.517
+            },
+            {
+              "compileId": 2095,
+              "method": "lookup",
+              "instructionSectionBytes": 3456,
+              "vmUptimeSeconds": 7.901
+            },
+            {
+              "compileId": 2104,
+              "method": "constantDefault",
+              "instructionSectionBytes": 128,
+              "vmUptimeSeconds": 10.857
+            },
+            {
+              "compileId": 2105,
+              "method": "constantSmall",
+              "instructionSectionBytes": 128,
+              "vmUptimeSeconds": 10.858
+            },
+            {
+              "compileId": 2106,
+              "method": "constantLarge",
+              "instructionSectionBytes": 128,
+              "vmUptimeSeconds": 10.859
+            },
+            {
+              "compileId": 2107,
+              "method": "constantMiss",
+              "instructionSectionBytes": 96,
+              "vmUptimeSeconds": 10.86
+            }
+          ]
+        },
+        {
+          "latestC2LookupMethods": {
+            "lookup": {
+              "method": "lookup",
+              "compileId": 2130,
+              "compiler": "c2",
+              "level": 4,
+              "bytecodeBytes": 154,
+              "nmethodTotalBytes": 6104,
+              "instructionSectionBytes": 3328,
+              "vmUptimeSeconds": 4.79
+            }
+          },
+          "lookupInlining": [
+            {
+              "compiler": "c2",
+              "succeeded": true,
+              "reason": "inline (hot)",
+              "count": 2
+            },
+            {
+              "compiler": "c1",
+              "succeeded": false,
+              "reason": "callee is too large",
+              "count": 42
+            },
+            {
+              "compiler": "c2",
+              "succeeded": false,
+              "reason": "already compiled into a big method",
+              "count": 18
+            }
+          ],
+          "constantCallerC2LookupDecisions": [
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            }
+          ],
+          "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+          "correctness": {
+            "assertions": 540724,
+            "reloads": 16,
+            "resetChecks": true,
+            "queryAllocationBytes": 0,
+            "failures": 0
+          },
+          "c2Timeline": [
+            {
+              "compileId": 1668,
+              "method": "lookup",
+              "instructionSectionBytes": 1600,
+              "vmUptimeSeconds": 1.588
+            },
+            {
+              "compileId": 2130,
+              "method": "lookup",
+              "instructionSectionBytes": 3328,
+              "vmUptimeSeconds": 4.79
+            },
+            {
+              "compileId": 2139,
+              "method": "constantDefault",
+              "instructionSectionBytes": 128,
+              "vmUptimeSeconds": 7.773
+            },
+            {
+              "compileId": 2140,
+              "method": "constantSmall",
+              "instructionSectionBytes": 128,
+              "vmUptimeSeconds": 7.773
+            },
+            {
+              "compileId": 2141,
+              "method": "constantLarge",
+              "instructionSectionBytes": 128,
+              "vmUptimeSeconds": 7.773
+            },
+            {
+              "compileId": 2142,
+              "method": "constantMiss",
+              "instructionSectionBytes": 96,
+              "vmUptimeSeconds": 7.773
+            }
+          ]
+        }
+      ],
+      "memory": {
+        "correctnessChecks": 90112,
+        "workloads": 11,
+        "packs": {
+          "fullMixed": {
+            "packBytes": 2753746,
+            "loadAllocationBytesPerLoad": 21725672.0,
+            "loadAllocationMeasurementCount": 10,
+            "reachableObjects": 194119,
+            "reachableBytes": 7264944,
+            "queryAllocationBytes": 0,
+            "queryAllocationLookups": 1000000,
+            "objectCounts": {
+              "[B": {
+                "objects": 71547,
+                "bytes": 3904240
+              },
+              "[I": {
+                "objects": 15082,
+                "bytes": 442392
+              },
+              "[Ljava.lang.Object;": {
+                "objects": 1445,
+                "bytes": 169520
+              },
+              "[Ljava.lang.String;": {
+                "objects": 16527,
+                "bytes": 611912
+              },
+              "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+                "objects": 1444,
+                "bytes": 23104
+              },
+              "io.github.nanoforged.i18nhook.I18nHook$Entry": {
+                "objects": 15082,
+                "bytes": 361968
+              },
+              "io.github.nanoforged.i18nhook.I18nHook$Index": {
+                "objects": 1445,
+                "bytes": 34680
+              },
+              "java.lang.String": {
+                "objects": 71547,
+                "bytes": 1717128
+              }
+            }
+          },
+          "fullDefaultOnly": {
+            "packBytes": 953704,
+            "loadAllocationBytesPerLoad": 9399192.0,
+            "loadAllocationMeasurementCount": 10,
+            "reachableObjects": 113687,
+            "reachableBytes": 3490224,
+            "queryAllocationBytes": 0,
+            "queryAllocationLookups": 1000000,
+            "objectCounts": {
+              "[B": {
+                "objects": 31331,
+                "bytes": 1496864
+              },
+              "[I": {
+                "objects": 15082,
+                "bytes": 241312
+              },
+              "[Ljava.lang.Object;": {
+                "objects": 1445,
+                "bytes": 169520
+              },
+              "[Ljava.lang.String;": {
+                "objects": 16527,
+                "bytes": 410832
+              },
+              "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+                "objects": 1444,
+                "bytes": 23104
+              },
+              "io.github.nanoforged.i18nhook.I18nHook$Entry": {
+                "objects": 15082,
+                "bytes": 361968
+              },
+              "io.github.nanoforged.i18nhook.I18nHook$Index": {
+                "objects": 1445,
+                "bytes": 34680
+              },
+              "java.lang.String": {
+                "objects": 31331,
+                "bytes": 751944
+              }
+            }
+          }
+        },
+        "failures": 0
+      }
+    },
+    "current": {
+      "runtimeSourceSha256LF": "5e7b6765ab57fe01813f03d517684397499ca84e0883b390a7fe70f08c2f7b83",
+      "jit": [
+        {
+          "latestC2LookupMethods": {
+            "lookup": {
+              "method": "lookup",
+              "compileId": 2166,
+              "compiler": "c2",
+              "level": 4,
+              "bytecodeBytes": 23,
+              "nmethodTotalBytes": 4592,
+              "instructionSectionBytes": 2496,
+              "vmUptimeSeconds": 11.005
+            }
+          },
+          "lookupInlining": [
+            {
+              "compiler": "c1",
+              "succeeded": true,
+              "reason": "inline",
+              "count": 42
+            },
+            {
+              "compiler": "c2",
+              "succeeded": true,
+              "reason": "inline (hot)",
+              "count": 20
+            }
+          ],
+          "constantCallerC2LookupDecisions": [
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+              "succeeded": true,
+              "reason": "inline (hot)"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+              "succeeded": true,
+              "reason": "inline (hot)"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+              "succeeded": true,
+              "reason": "inline (hot)"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+              "succeeded": true,
+              "reason": "inline (hot)"
+            }
+          ],
+          "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+          "correctness": {
+            "assertions": 540724,
+            "reloads": 16,
+            "resetChecks": true,
+            "queryAllocationBytes": 0,
+            "failures": 0
+          },
+          "c2Timeline": [
+            {
+              "compileId": 1669,
+              "method": "lookup",
+              "instructionSectionBytes": 768,
+              "vmUptimeSeconds": 1.595
+            },
+            {
+              "compileId": 2124,
+              "method": "lookup",
+              "instructionSectionBytes": 2464,
+              "vmUptimeSeconds": 4.901
+            },
+            {
+              "compileId": 2130,
+              "method": "constantDefault",
+              "instructionSectionBytes": 1696,
+              "vmUptimeSeconds": 7.854
+            },
+            {
+              "compileId": 2131,
+              "method": "constantSmall",
+              "instructionSectionBytes": 1696,
+              "vmUptimeSeconds": 7.871
+            },
+            {
+              "compileId": 2132,
+              "method": "constantLarge",
+              "instructionSectionBytes": 1696,
+              "vmUptimeSeconds": 7.887
+            },
+            {
+              "compileId": 2133,
+              "method": "constantMiss",
+              "instructionSectionBytes": 1536,
+              "vmUptimeSeconds": 7.903
+            },
+            {
+              "compileId": 2166,
+              "method": "lookup",
+              "instructionSectionBytes": 2496,
+              "vmUptimeSeconds": 11.005
+            }
+          ]
+        },
+        {
+          "latestC2LookupMethods": {
+            "lookup": {
+              "method": "lookup",
+              "compileId": 2164,
+              "compiler": "c2",
+              "level": 4,
+              "bytecodeBytes": 23,
+              "nmethodTotalBytes": 4536,
+              "instructionSectionBytes": 2464,
+              "vmUptimeSeconds": 10.496
+            }
+          },
+          "lookupInlining": [
+            {
+              "compiler": "c2",
+              "succeeded": true,
+              "reason": "inline (hot)",
+              "count": 6
+            },
+            {
+              "compiler": "c1",
+              "succeeded": true,
+              "reason": "inline",
+              "count": 42
+            },
+            {
+              "compiler": "c2",
+              "succeeded": false,
+              "reason": "already compiled into a big method",
+              "count": 14
+            }
+          ],
+          "constantCallerC2LookupDecisions": [
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            },
+            {
+              "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+              "succeeded": false,
+              "reason": "already compiled into a big method"
+            }
+          ],
+          "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+          "correctness": {
+            "assertions": 540724,
+            "reloads": 16,
+            "resetChecks": true,
+            "queryAllocationBytes": 0,
+            "failures": 0
+          },
+          "c2Timeline": [
+            {
+              "compileId": 1674,
+              "method": "lookup",
+              "instructionSectionBytes": 832,
+              "vmUptimeSeconds": 1.155
+            },
+            {
+              "compileId": 2121,
+              "method": "lookup",
+              "instructionSectionBytes": 2528,
+              "vmUptimeSeconds": 4.381
+            },
+            {
+              "compileId": 2127,
+              "method": "constantDefault",
+              "instructionSectionBytes": 128,
+              "vmUptimeSeconds": 7.34
+            },
+            {
+              "compileId": 2128,
+              "method": "constantSmall",
+              "instructionSectionBytes": 128,
+              "vmUptimeSeconds": 7.341
+            },
+            {
+              "compileId": 2129,
+              "method": "constantLarge",
+              "instructionSectionBytes": 128,
+              "vmUptimeSeconds": 7.341
+            },
+            {
+              "compileId": 2130,
+              "method": "constantMiss",
+              "instructionSectionBytes": 96,
+              "vmUptimeSeconds": 7.342
+            },
+            {
+              "compileId": 2164,
+              "method": "lookup",
+              "instructionSectionBytes": 2464,
+              "vmUptimeSeconds": 10.496
+            }
+          ]
+        }
+      ],
+      "memory": {
+        "correctnessChecks": 90112,
+        "workloads": 11,
+        "packs": {
+          "fullMixed": {
+            "packBytes": 2753746,
+            "loadAllocationBytesPerLoad": 6660488.0,
+            "loadAllocationMeasurementCount": 10,
+            "reachableObjects": 157481,
+            "reachableBytes": 6632984,
+            "queryAllocationBytes": 0,
+            "queryAllocationLookups": 1000000,
+            "objectCounts": {
+              "[B": {
+                "objects": 71547,
+                "bytes": 3904240
+              },
+              "[Lio.github.nanoforged.i18nhook.I18nHook$ClassTable;": {
+                "objects": 1,
+                "bytes": 16400
+              },
+              "[Ljava.lang.Object;": {
+                "objects": 1444,
+                "bytes": 192992
+              },
+              "[Ljava.lang.String;": {
+                "objects": 11498,
+                "bytes": 756016
+              },
+              "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+                "objects": 1444,
+                "bytes": 46208
+              },
+              "java.lang.String": {
+                "objects": 71547,
+                "bytes": 1717128
+              }
+            }
+          },
+          "fullDefaultOnly": {
+            "packBytes": 953704,
+            "loadAllocationBytesPerLoad": 2716344.0,
+            "loadAllocationMeasurementCount": 10,
+            "reachableObjects": 66995,
+            "reachableBytes": 2697400,
+            "queryAllocationBytes": 0,
+            "queryAllocationLookups": 1000000,
+            "objectCounts": {
+              "[B": {
+                "objects": 31331,
+                "bytes": 1496864
+              },
+              "[Lio.github.nanoforged.i18nhook.I18nHook$ClassTable;": {
+                "objects": 1,
+                "bytes": 16400
+              },
+              "[Ljava.lang.Object;": {
+                "objects": 1444,
+                "bytes": 192992
+              },
+              "[Ljava.lang.String;": {
+                "objects": 1444,
+                "bytes": 192992
+              },
+              "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+                "objects": 1444,
+                "bytes": 46208
+              },
+              "java.lang.String": {
+                "objects": 31331,
+                "bytes": 751944
+              }
+            }
+          }
+        },
+        "failures": 0
+      }
+    }
+  },
+  "followup": {
+    "order": [
+      [
+        "current",
+        "baseline"
+      ],
+      [
+        "baseline",
+        "current"
+      ],
+      [
+        "current",
+        "baseline"
+      ]
+    ],
+    "reason": "Separate runs of the two workloads where the initial median increased.",
+    "fullDefaultOnly": {
+      "baseline": {
+        "iterations": [
+          [
+            452.5068036052819,
+            417.95899698665517,
+            478.248474202784,
+            394.06915579619886,
+            293.22901532243054
+          ],
+          [
+            189.75722654033433,
+            260.40630446987257,
+            183.37808998708954,
+            248.30580836323173,
+            231.21510980620116
+          ],
+          [
+            118.40319309333086,
+            108.66148356793724,
+            99.17305935466645,
+            84.345021006247,
+            88.08764936281962
+          ]
+        ],
+        "forkMeans": [
+          407.2024891826701,
+          222.61250783334586,
+          99.73408127700023
+        ],
+        "mean": 243.18302609767207,
+        "medianOfForkMeans": 222.61250783334586
+      },
+      "current": {
+        "iterations": [
+          [
+            185.32808605904563,
+            101.32577098986835,
+            110.42587446967924,
+            114.02760037422925,
+            124.94929644706926
+          ],
+          [
+            90.84980667681914,
+            101.29594683840222,
+            106.06426555586678,
+            129.44847714026878,
+            128.60351915886883
+          ],
+          [
+            102.37680963073322,
+            85.94839721129162,
+            89.03589527823006,
+            87.93350108023607,
+            75.4288575510513
+          ]
+        ],
+        "forkMeans": [
+          127.21132566797834,
+          111.25240307404515,
+          88.14469215030844
+        ],
+        "mean": 108.8694736307773,
+        "medianOfForkMeans": 111.25240307404515
+      }
+    },
+    "collisionMixed": {
+      "baseline": {
+        "iterations": [
+          [
+            76.25529396793902,
+            88.82876868972795,
+            103.77995081977073,
+            102.34430254689157,
+            75.11790433662556
+          ],
+          [
+            72.56979304280203,
+            74.52688704433464,
+            72.4502049158905,
+            71.81197304922114,
+            74.98876177216243
+          ],
+          [
+            103.0687108905074,
+            145.6107085481211,
+            99.11818523109177,
+            90.42748282470461,
+            86.73699993174739
+          ]
+        ],
+        "forkMeans": [
+          89.26524407219097,
+          73.26952396488215,
+          104.99241748523445
+        ],
+        "mean": 89.17572850743586,
+        "medianOfForkMeans": 89.26524407219097
+      },
+      "current": {
+        "iterations": [
+          [
+            75.03395694725853,
+            77.4185178345092,
+            73.73366769483914,
+            70.70247050771518,
+            70.25611772359716
+          ],
+          [
+            128.7590649112591,
+            144.34891942238758,
+            90.19067716022452,
+            85.9818797198689,
+            89.96165651278787
+          ],
+          [
+            66.76772728268871,
+            65.90076212322252,
+            67.01744304974783,
+            71.41544384579974,
+            76.47148931554891
+          ]
+        ],
+        "forkMeans": [
+          73.42894614158384,
+          107.84843954530558,
+          69.51457312340155
+        ],
+        "mean": 83.59731960343032,
+        "medianOfForkMeans": 73.42894614158384
+      }
+    }
+  }
+}

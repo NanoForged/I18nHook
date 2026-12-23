@@ -1,0 +1,46 @@
+{
+  "correctnessChecks": 90112,
+  "workloads": 11,
+  "packs": {
+    "fullMixed": {
+      "packBytes": 2753746,
+      "loadAllocationBytesPerLoad": 2.1497496E7,
+      "loadAllocationMeasurementCount": 10,
+      "reachableObjects": 170425,
+      "reachableBytes": 7036768,
+      "queryAllocationBytes": 0,
+      "queryAllocationLookups": 1_000_000,
+      "objectCounts": {
+        "[B": {"objects": 71547, "bytes": 3904240},
+        "[I": {"objects": 10054, "bytes": 361944},
+        "[Ljava.lang.Object;": {"objects": 1, "bytes": 16400},
+        "[Ljava.lang.String;": {"objects": 12943, "bytes": 684584},
+        "[[I": {"objects": 1444, "bytes": 153120},
+        "[[Ljava.lang.String;": {"objects": 1444, "bytes": 153120},
+        "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {"objects": 1444, "bytes": 46208},
+        "io.github.nanoforged.i18nhook.I18nHook$Index": {"objects": 1, "bytes": 24},
+        "java.lang.String": {"objects": 71547, "bytes": 1717128}
+      }
+    },
+    "fullDefaultOnly": {
+      "packBytes": 953704,
+      "loadAllocationBytesPerLoad": 8849288.0,
+      "loadAllocationMeasurementCount": 10,
+      "reachableObjects": 69885,
+      "reachableBytes": 2940320,
+      "queryAllocationBytes": 0,
+      "queryAllocationLookups": 1_000_000,
+      "objectCounts": {
+        "[B": {"objects": 31331, "bytes": 1496864},
+        "[Ljava.lang.Object;": {"objects": 1, "bytes": 16400},
+        "[Ljava.lang.String;": {"objects": 2889, "bytes": 322640},
+        "[[I": {"objects": 1444, "bytes": 153120},
+        "[[Ljava.lang.String;": {"objects": 1444, "bytes": 153120},
+        "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {"objects": 1444, "bytes": 46208},
+        "io.github.nanoforged.i18nhook.I18nHook$Index": {"objects": 1, "bytes": 24},
+        "java.lang.String": {"objects": 31331, "bytes": 751944}
+      }
+    }
+  },
+  "failures": 0
+}

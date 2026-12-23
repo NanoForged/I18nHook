@@ -1,0 +1,9 @@
+event	name	value
+jdk.CompilerInlining	enabled	true
+jdk.ExecutionSample	enabled	true
+jdk.ExecutionSample	period	10 ms
+jdk.NativeMethodSample	enabled	true
+jdk.NativeMethodSample	period	20 ms
+jdk.ObjectAllocationSample	enabled	true
+jdk.ObjectAllocationSample	stackTrace	true
+jdk.ObjectAllocationSample	throttle	300/s

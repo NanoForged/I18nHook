@@ -1,0 +1,36 @@
+plugins {
+    id 'base'
+    id 'com.gradleup.shadow' version '9.2.2' apply false
+}
+
+subprojects {
+    apply plugin: 'java-library'
+    group = rootProject.property('group')
+    version = rootProject.property('version')
+    repositories { mavenCentral() }
+    java {
+        toolchain { languageVersion = JavaLanguageVersion.of(17) }
+        withSourcesJar()
+    }
+    tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+    tasks.withType(Javadoc).configureEach { options.encoding = 'UTF-8' }
+    tasks.withType(AbstractArchiveTask).configureEach {
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+    }
+    dependencies {
+        testImplementation platform('org.junit:junit-bom:5.13.4')
+        testImplementation 'org.junit.jupiter:junit-jupiter'
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    }
+    tasks.withType(Test).configureEach {
+        useJUnitPlatform()
+        jvmArgs '-Xverify:all'
+        def testTmp = layout.buildDirectory.dir('tmp/jvm-tests')
+        systemProperty 'java.io.tmpdir', testTmp.get().asFile.absolutePath
+        doFirst { testTmp.get().asFile.mkdirs() }
+    }
+}
+tasks.named('build') { dependsOn subprojects.collect { it.path + ':build' } }
+
+apply from: 'gradle/publishing.gradle'

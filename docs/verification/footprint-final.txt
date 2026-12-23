@@ -1,0 +1,8 @@
+# WARNING: Unable to get Instrumentation. Dynamic Attach failed. You may add this JAR as -javaagent manually, or supply -Djdk.attach.allowAttachSelf
+metric,bytes
+languagePack,5879827
+immutableTable,29769784
+hashMapTable,44482768
+classes,2048
+keys,65536
+overrides,262144

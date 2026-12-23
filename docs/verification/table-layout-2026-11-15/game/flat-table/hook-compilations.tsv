@@ -1,0 +1,14 @@
+time	compileId	compiler	level	method	succeeded	osr	durationNanos	codeBytes	inlinedBytes
+2026-11-15T14:33:04.896570577Z	4923	c1	3	io.github.nanoforged.i18nhook.I18nHook::load(Ljava/io/InputStream;)V	true	false	2069428	20776	275
+2026-11-15T14:33:04.905054524Z	4934	c1	3	io.github.nanoforged.i18nhook.I18nHook$Index::put(Ljava/lang/String;Ljava/lang/Object;)V	true	false	381592	2704	12
+2026-11-15T14:33:04.896539791Z	4922	c1	3	io.github.nanoforged.i18nhook.I18nHook$Index::<init>(I)V	true	false	201205	1184	1
+2026-11-15T14:33:04.904663343Z	4931	c1	3	io.github.nanoforged.i18nhook.I18nHook$ClassTable::<init>(I)V	true	false	234359	1544	1
+2026-11-15T14:33:04.904931826Z	4933	c1	3	io.github.nanoforged.i18nhook.I18nHook$ClassTable::put(Ljava/lang/String;Ljava/lang/String;[I[Ljava/lang/String;)V	true	false	457370	3704	12
+2026-11-15T14:33:04.949019042Z	4988	c1	3	io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;	true	false	383258	1840	12
+2026-11-15T14:33:04.949036773Z	4989	c1	3	io.github.nanoforged.i18nhook.I18nHook$ClassTable::lookup(Ljava/lang/String;I)Ljava/lang/String;	true	false	601501	3776	12
+2026-11-15T14:33:05.435211819Z	5847	c2	4	io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;	true	false	8228270	3888	318
+2026-11-15T14:33:05.432244874Z	5838	c1	3	io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;	true	false	169432	1072	0
+2026-11-15T14:33:06.730925788Z	6201	c2	4	io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;	true	false	569695	512	0
+2026-11-15T14:33:17.923458805Z	10775	c2	4	io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;	true	false	8711166	4864	389
+2026-11-15T14:33:18.119903588Z	11050	c1	3	io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;	true	false	413334	1840	12
+2026-11-15T14:33:19.233709856Z	11645	c2	4	io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;	true	false	6974476	3272	318

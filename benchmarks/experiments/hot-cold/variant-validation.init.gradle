@@ -1,0 +1,16 @@
+gradle.projectsEvaluated {
+    def properties = gradle.startParameter.projectProperties
+    def source = new File(properties.get('hookVariantSource'))
+    def output = new File(properties.get('hookVariantBuild'))
+    if (!source.isDirectory() || !source.toPath().isAbsolute() || !output.toPath().isAbsolute()) {
+        throw new GradleException('Provide absolute hookVariantSource and hookVariantBuild paths')
+    }
+    def runtime = gradle.rootProject.project(':runtime')
+    runtime.sourceSets.main.java.setSrcDirs([source])
+    runtime.layout.buildDirectory.set(output)
+    if (properties.get('hookHelperDontInline') == 'true') {
+        runtime.tasks.named('test') {
+            jvmArgs '-XX:CompileCommand=dontinline,io.github.nanoforged.i18nhook.I18nHook::lookupTranslated'
+        }
+    }
+}

@@ -1,0 +1,9 @@
+plugins { id 'application' }
+dependencies {
+    implementation project(':runtime')
+    implementation 'org.openjdk.jmh:jmh-core:1.37'
+    annotationProcessor 'org.openjdk.jmh:jmh-generator-annprocess:1.37'
+    implementation 'org.msgpack:msgpack-core:0.9.12'
+    implementation 'org.openjdk.jol:jol-core:0.17'
+}
+application { mainClass = 'org.openjdk.jmh.Main' }

@@ -1,0 +1,13 @@
+time	compileId	compiler	level	method	succeeded	osr	durationNanos	codeBytes	inlinedBytes
+2026-11-15T14:29:21.014188076Z	4927	c1	3	io.github.nanoforged.i18nhook.I18nHook$Index::<init>(I)V	true	false	273505	1184	1
+2026-11-15T14:29:21.014230405Z	4928	c1	3	io.github.nanoforged.i18nhook.I18nHook::load(Ljava/io/InputStream;)V	true	false	2306896	20968	275
+2026-11-15T14:29:21.023517726Z	4937	c1	3	io.github.nanoforged.i18nhook.I18nHook$Index::put(Ljava/lang/String;Ljava/lang/Object;)V	true	false	520303	2704	12
+2026-11-15T14:29:21.181031814Z	5130	c1	3	io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;	true	false	470254	1840	12
+2026-11-15T14:29:21.181008316Z	5129	c1	3	io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;	true	false	532900	2920	0
+2026-11-15T14:29:21.586380753Z	5847	c2	4	io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;	true	false	8581037	3888	318
+2026-11-15T14:29:21.586140092Z	5846	c2	4	io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;	true	false	8884288	4336	389
+2026-11-15T14:29:33.837199433Z	10771	c1	3	io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;	true	false	379041	1840	12
+2026-11-15T14:29:33.835162476Z	10767	c1	3	io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;	true	false	589996	2920	0
+2026-11-15T14:29:33.837295297Z	10772	c2	4	io.github.nanoforged.i18nhook.I18nHook$Index::hash(Ljava/lang/String;)I	true	false	4677037	1576	214
+2026-11-15T14:29:34.288726399Z	11196	c2	4	io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;	true	false	15646194	3272	318
+2026-11-15T14:29:34.288367233Z	11195	c2	4	io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;	true	false	23948008	5200	389

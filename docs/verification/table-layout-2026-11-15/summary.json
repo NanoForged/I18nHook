@@ -1,0 +1,1949 @@
+{
+  "date": "2026-11-15",
+  "unit": "ns/op",
+  "experimentManifest": {
+    "date": "2026-11-15",
+    "javaHome": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot",
+    "canonicalRuntimeSource": "E:\\Project\\NanoForged\\I18nHook\\runtime\\src\\main\\java\\io\\github\\nanoforged\\i18nhook\\I18nHook.java",
+    "canonicalRuntimeSourceSha256": "c7ac4ce0d396ce9c98aee811fbf949924f0d6ea44b58ed54fc12cdd4a0294493",
+    "referenceExperiment": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\hot-cold-2026-11-15-01",
+    "corpus": {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\corpus.tsv",
+      "sha256": "749c0482b12bf771cdafcc814b88c8dfad2ce28cb52423e408a4d052dce82c20",
+      "perClassKeys": 15079,
+      "gameProjectId": "e352e0673cefbe7fc7382e61a17513d710cdfdb3b6deb7700a0041328b7f9808",
+      "overrides": "Synthetic counts 0,2,8 assigned cyclically; not a real translated pack"
+    },
+    "libraries": [
+      {
+        "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+        "sha256": "261e78e32227d298f25c328aecd532a789d487d8073f97ba9b6aa6dbe41a2be3"
+      },
+      {
+        "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar",
+        "sha256": "dc0eaf2bbf0036a70b60798c785d6e03a9daf06b68b8edb0f1ba9eb3421baeb3"
+      },
+      {
+        "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar",
+        "sha256": "6a5604b5b804e0daca1145df1077609321687734a8b49387e49f10557c186c77"
+      },
+      {
+        "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar",
+        "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+      },
+      {
+        "path": "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+        "sha256": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+      }
+    ],
+    "variants": {
+      "baseline": {
+        "sourceSha256": "2610fec41cbab772f570144a17cff1deaf2fe41f7576c9644cfa7cfb768949cb",
+        "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\classes",
+        "jvmArgs": [],
+        "mainClassSha256": "7d8a2d5c2e4fa2f68cba86477790bd3730ab2e75902e0588a2af4eb7c2bba638"
+      },
+      "plain-classes": {
+        "sourceSha256": "12abdf40f47ec43196f26e2b8de875e72ecd8a860063abac1f55cc46ce6b8f72",
+        "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\classes",
+        "jvmArgs": [],
+        "mainClassSha256": "7d8a2d5c2e4fa2f68cba86477790bd3730ab2e75902e0588a2af4eb7c2bba638"
+      },
+      "compact-defaults": {
+        "sourceSha256": "4e3a7f15eb54e67d181c09c0539e6b5dce01425351dc7fac0c333bad6fa6ca97",
+        "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\classes",
+        "jvmArgs": [],
+        "mainClassSha256": "6397a8661ff84bf1610a3e311f6094116f7026a32e31aa0f271c1697a29b99f0"
+      },
+      "flat-table": {
+        "sourceSha256": "6b55d57706a1435969823eb5e873dc4b0e23887cbd926fd52048903c9488df2a",
+        "classes": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\classes",
+        "jvmArgs": [],
+        "mainClassSha256": "ebc78ea15c5280331d759ee01f832f2d8104eeca949e0e11ded27a39e133ee48"
+      }
+    },
+    "confirm": {
+      "independentRounds": 3,
+      "forksPerRound": 1,
+      "warmupIterations": 3,
+      "measurementIterations": 5,
+      "iterationSeconds": 1,
+      "workloads": [
+        "smokeClassMiss",
+        "fullDefaultOnly",
+        "fullMixed",
+        "fullLarge",
+        "fullKeyMiss"
+      ]
+    },
+    "prepareCommands": [
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+          "--release",
+          "17",
+          "-g",
+          "-cp",
+          "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+          "-d",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\classes",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\src\\io\\github\\nanoforged\\i18nhook\\I18nHook.java"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\compile.log",
+        "elapsedSeconds": 0.8974757194519043
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javap.exe",
+          "-c",
+          "-p",
+          "-classpath",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\classes",
+          "io.github.nanoforged.i18nhook.I18nHook"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\bytecode.txt",
+        "elapsedSeconds": 0.43706607818603516
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+          "--release",
+          "17",
+          "-g",
+          "-cp",
+          "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+          "-d",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\classes",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\src\\io\\github\\nanoforged\\i18nhook\\I18nHook.java"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\compile.log",
+        "elapsedSeconds": 0.7713515758514404
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javap.exe",
+          "-c",
+          "-p",
+          "-classpath",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\classes",
+          "io.github.nanoforged.i18nhook.I18nHook"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\bytecode.txt",
+        "elapsedSeconds": 0.3029601573944092
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+          "--release",
+          "17",
+          "-g",
+          "-cp",
+          "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+          "-d",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\classes",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\src\\io\\github\\nanoforged\\i18nhook\\I18nHook.java"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\compile.log",
+        "elapsedSeconds": 0.7410256862640381
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javap.exe",
+          "-c",
+          "-p",
+          "-classpath",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\classes",
+          "io.github.nanoforged.i18nhook.I18nHook"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\bytecode.txt",
+        "elapsedSeconds": 0.3342733383178711
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+          "--release",
+          "17",
+          "-g",
+          "-cp",
+          "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar",
+          "-d",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\classes",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\src\\io\\github\\nanoforged\\i18nhook\\I18nHook.java"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\compile.log",
+        "elapsedSeconds": 0.7097351551055908
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javap.exe",
+          "-c",
+          "-p",
+          "-classpath",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\classes",
+          "io.github.nanoforged.i18nhook.I18nHook"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\bytecode.txt",
+        "elapsedSeconds": 0.31858158111572266
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\javac.exe",
+          "--release",
+          "17",
+          "-g",
+          "-cp",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\classes;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.msgpack\\msgpack-core\\0.9.12\\7ed93230c1d5ded2eab11908031132fa3649a30b\\msgpack-core-0.9.12.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\net.sf.jopt-simple\\jopt-simple\\5.0.4\\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\\jopt-simple-5.0.4.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-math3\\3.6.1\\e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf\\commons-math3-3.6.1.jar",
+          "-processorpath",
+          "E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-core\\1.37\\896f27e49105b35ea1964319c83d12082e7a79ef\\jmh-core-1.37.jar;E:\\Project\\NanoForged\\I18nHook\\.gradle-user-home\\caches\\modules-2\\files-2.1\\org.openjdk.jmh\\jmh-generator-annprocess\\1.37\\da93888682df163144edf9b13d2b78e54166063a\\jmh-generator-annprocess-1.37.jar",
+          "-s",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\generated",
+          "-d",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\benchmark-classes",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\fixture-src\\HookWorkload.java",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\fixture-src\\HotColdJitProbe.java",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\fixture-src\\HotColdLookupBenchmark.java",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\fixture-src\\TableLayoutProbe.java"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compile-benchmarks.log",
+        "elapsedSeconds": 1.6727712154388428
+      },
+      {
+        "command": [
+          "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\jar.exe",
+          "--create",
+          "--file",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\size-agent.jar",
+          "--manifest",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\agent-manifest.mf",
+          "-C",
+          "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\benchmark-classes",
+          "io/github/nanoforged/i18nhook/experiment/TableLayoutProbe.class"
+        ],
+        "log": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\agent-build.log",
+        "elapsedSeconds": 0.2607462406158447
+      }
+    ],
+    "harnessSources": {
+      "HookWorkload.java": "e097664fbfc6fed847f691538c5af314c495e004d5ebc74373def96908c031b7",
+      "HotColdJitProbe.java": "417f4722a325b452513624707d9e7487b6ac060c912d248348f56b42c2162103",
+      "HotColdLookupBenchmark.java": "f321b9cb8e0e8273eb64bfd658f87aafe9ac78dbd328eaf8c6d8c90dce4ec74e",
+      "TableLayoutProbe.java": "e9cd5b46ed45a6b71e727fec99f18466425c6fe46a8a993bc0236e2706846395"
+    }
+  },
+  "confirmation": {
+    "fullDefaultOnly": {
+      "baseline": {
+        "meanNsPerOp": 74.01131004201298,
+        "forkMeansNsPerOp": [
+          77.49394224514853,
+          72.1686023054283,
+          72.37138557546211
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 7.496510900717483,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          0.00045090046943718044,
+          0.00041941071849188794,
+          0.000421034709556386
+        ]
+      },
+      "plain-classes": {
+        "meanNsPerOp": 77.04052898980105,
+        "forkMeansNsPerOp": [
+          84.11863401021341,
+          71.46894404608042,
+          75.53400891310929
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 16.042580980625562,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": -4.09291356424919,
+        "allocationProfilerBytesPerOp": [
+          0.0004897137330676272,
+          0.00041581155615827545,
+          0.0004390356252542707
+        ]
+      },
+      "compact-defaults": {
+        "meanNsPerOp": 76.72591306982602,
+        "forkMeansNsPerOp": [
+          75.51950588106804,
+          72.14149304846212,
+          82.5167402799479
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 13.145525972475436,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": -3.667821885968614,
+        "allocationProfilerBytesPerOp": [
+          0.0004383422412090857,
+          0.0004187869591649422,
+          0.0004801722336244536
+        ]
+      },
+      "flat-table": {
+        "meanNsPerOp": 67.45740942810367,
+        "forkMeansNsPerOp": [
+          67.69454438582179,
+          68.8899832595562,
+          65.78770063893305
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 3.886873135692068,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 8.855269026029866,
+        "allocationProfilerBytesPerOp": [
+          0.0003934328752689152,
+          0.00040103601584211333,
+          0.0003827477373941384
+        ]
+      }
+    },
+    "fullKeyMiss": {
+      "baseline": {
+        "meanNsPerOp": 36.48291340119106,
+        "forkMeansNsPerOp": [
+          36.50346644291519,
+          37.69599434801209,
+          35.249279412645905
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 3.0393100699653908,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          0.00021223256950845905,
+          0.0002190809384174379,
+          0.00020464055718606068
+        ]
+      },
+      "plain-classes": {
+        "meanNsPerOp": 40.40692379083061,
+        "forkMeansNsPerOp": [
+          41.09225934025041,
+          42.71017147364035,
+          37.418340558601074
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 6.736151646222447,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": -10.755748441711454,
+        "allocationProfilerBytesPerOp": [
+          0.00023911316834705374,
+          0.0002480201297925126,
+          0.00021769610223442652
+        ]
+      },
+      "compact-defaults": {
+        "meanNsPerOp": 37.37244221005417,
+        "forkMeansNsPerOp": [
+          35.08372400659715,
+          41.733786184871555,
+          35.29981643869379
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 9.386512456714987,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": -2.438206617660277,
+        "allocationProfilerBytesPerOp": [
+          0.00020409274300331034,
+          0.00024317455521657034,
+          0.00020542073022656687
+        ]
+      },
+      "flat-table": {
+        "meanNsPerOp": 32.94794404679266,
+        "forkMeansNsPerOp": [
+          33.06231876676427,
+          32.246635205695455,
+          33.534878167918244
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 1.618894964597736,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 9.689383398539109,
+        "allocationProfilerBytesPerOp": [
+          0.0001924354941754487,
+          0.00018759730138527694,
+          0.00019510442496602188
+        ]
+      }
+    },
+    "fullLarge": {
+      "baseline": {
+        "meanNsPerOp": 74.96545117656139,
+        "forkMeansNsPerOp": [
+          76.58676242616924,
+          74.40011598744036,
+          73.90947511607457
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 3.540806748105595,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          0.0004456953054576411,
+          0.0004324209496748449,
+          0.00042956328441353205
+        ]
+      },
+      "plain-classes": {
+        "meanNsPerOp": 77.34317805871547,
+        "forkMeansNsPerOp": [
+          73.84612377474798,
+          82.17808457626202,
+          76.0053258251364
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 10.741642167961015,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": -3.1717635855401882,
+        "allocationProfilerBytesPerOp": [
+          0.0004292006684234001,
+          0.00047785480090105673,
+          0.00044231498974021884
+        ]
+      },
+      "compact-defaults": {
+        "meanNsPerOp": 74.55235501569439,
+        "forkMeansNsPerOp": [
+          75.59444863383423,
+          75.57199209868759,
+          72.49062431456134
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 4.435543315739648,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 0.5510487222894933,
+        "allocationProfilerBytesPerOp": [
+          0.00043939675509599093,
+          0.0004396869433362877,
+          0.0004212907146168974
+        ]
+      },
+      "flat-table": {
+        "meanNsPerOp": 69.7968195402858,
+        "forkMeansNsPerOp": [
+          70.52682462878946,
+          71.23008912861752,
+          67.6335448634504
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 4.735175206545808,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 6.894684891713975,
+        "allocationProfilerBytesPerOp": [
+          0.00040995613524718406,
+          0.0004143931635363871,
+          0.00039349743013734624
+        ]
+      }
+    },
+    "fullMixed": {
+      "baseline": {
+        "meanNsPerOp": 70.52859533082868,
+        "forkMeansNsPerOp": [
+          67.9770328781741,
+          71.82254486313782,
+          71.78620825117412
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 5.489429113157952,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          0.0003955763993170767,
+          0.00041792992734558264,
+          0.0004176659320184391
+        ]
+      },
+      "plain-classes": {
+        "meanNsPerOp": 70.13947724269944,
+        "forkMeansNsPerOp": [
+          74.08920934461774,
+          69.11912904905648,
+          67.2100933344241
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 8.821799482678484,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 0.5517167700618497,
+        "allocationProfilerBytesPerOp": [
+          0.00043119178210570863,
+          0.00040214610301171654,
+          0.0003898633045426927
+        ]
+      },
+      "compact-defaults": {
+        "meanNsPerOp": 67.71731162265355,
+        "forkMeansNsPerOp": [
+          67.33641298641412,
+          67.83942925716752,
+          67.97609262437902
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 0.8368338690708788,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 3.9860197058912417,
+        "allocationProfilerBytesPerOp": [
+          0.00039178919948164575,
+          0.00039432059906829994,
+          0.0003963699762000664
+        ]
+      },
+      "flat-table": {
+        "meanNsPerOp": 63.76029557314445,
+        "forkMeansNsPerOp": [
+          63.753720466486435,
+          64.48806015888735,
+          63.03910609405956
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 1.799756305604752,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 9.596532762259269,
+        "allocationProfilerBytesPerOp": [
+          0.0003701554609473521,
+          0.0003751873989542144,
+          0.0003672174851870819
+        ]
+      }
+    },
+    "smokeClassMiss": {
+      "baseline": {
+        "meanNsPerOp": 7.447163011218584,
+        "forkMeansNsPerOp": [
+          7.6270667514888615,
+          7.198492334670805,
+          7.515929947496085
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 0.5524940987735637,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 0.0,
+        "allocationProfilerBytesPerOp": [
+          4.43815971955506e-05,
+          4.183960296480352e-05,
+          4.369512844404772e-05
+        ]
+      },
+      "plain-classes": {
+        "meanNsPerOp": 7.405262578567197,
+        "forkMeansNsPerOp": [
+          7.330512099145151,
+          7.360513511798786,
+          7.524762124757656
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 0.2597691602428663,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": 0.5626361688104153,
+        "allocationProfilerBytesPerOp": [
+          4.265354959388717e-05,
+          4.2832972550270195e-05,
+          4.379414768416224e-05
+        ]
+      },
+      "compact-defaults": {
+        "meanNsPerOp": 7.688452177594224,
+        "forkMeansNsPerOp": [
+          7.60679417383634,
+          7.448429256912695,
+          8.010133102033636
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 0.7194520193784287,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": -3.2400145667841107,
+        "allocationProfilerBytesPerOp": [
+          4.4278492404137496e-05,
+          4.333880386810863e-05,
+          4.660220954538789e-05
+        ]
+      },
+      "flat-table": {
+        "meanNsPerOp": 7.491950065427315,
+        "forkMeansNsPerOp": [
+          7.083812768551733,
+          7.521896815235256,
+          7.870140612494955
+        ],
+        "independentForks": 3,
+        "confidence95HalfWidthAcrossForkMeans": 0.978795890533737,
+        "confidenceMethod": "Student t, df=2, on three independent fork means",
+        "meanTimeReductionPercent": -0.6013975273706729,
+        "allocationProfilerBytesPerOp": [
+          4.1214953004943646e-05,
+          4.3661254971630846e-05,
+          4.579741133330363e-05
+        ]
+      }
+    }
+  },
+  "layouts": {
+    "baseline": {
+      "correctnessChecks": 90112,
+      "workloads": 11,
+      "packs": {
+        "fullMixed": {
+          "packBytes": 2753746,
+          "loadAllocationBytesPerLoad": 21725672.0,
+          "loadAllocationMeasurementCount": 10,
+          "reachableObjects": 194119,
+          "reachableBytes": 7264944,
+          "queryAllocationBytes": 0,
+          "queryAllocationLookups": 1000000,
+          "objectCounts": {
+            "[B": {
+              "objects": 71547,
+              "bytes": 3904240
+            },
+            "[I": {
+              "objects": 15082,
+              "bytes": 442392
+            },
+            "[Ljava.lang.Object;": {
+              "objects": 1445,
+              "bytes": 169520
+            },
+            "[Ljava.lang.String;": {
+              "objects": 16527,
+              "bytes": 611912
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+              "objects": 1444,
+              "bytes": 23104
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Entry": {
+              "objects": 15082,
+              "bytes": 361968
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Index": {
+              "objects": 1445,
+              "bytes": 34680
+            },
+            "java.lang.String": {
+              "objects": 71547,
+              "bytes": 1717128
+            }
+          }
+        },
+        "fullDefaultOnly": {
+          "packBytes": 953704,
+          "loadAllocationBytesPerLoad": 9399192.0,
+          "loadAllocationMeasurementCount": 10,
+          "reachableObjects": 113687,
+          "reachableBytes": 3490224,
+          "queryAllocationBytes": 0,
+          "queryAllocationLookups": 1000000,
+          "objectCounts": {
+            "[B": {
+              "objects": 31331,
+              "bytes": 1496864
+            },
+            "[I": {
+              "objects": 15082,
+              "bytes": 241312
+            },
+            "[Ljava.lang.Object;": {
+              "objects": 1445,
+              "bytes": 169520
+            },
+            "[Ljava.lang.String;": {
+              "objects": 16527,
+              "bytes": 410832
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+              "objects": 1444,
+              "bytes": 23104
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Entry": {
+              "objects": 15082,
+              "bytes": 361968
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Index": {
+              "objects": 1445,
+              "bytes": 34680
+            },
+            "java.lang.String": {
+              "objects": 31331,
+              "bytes": 751944
+            }
+          }
+        }
+      },
+      "failures": 0
+    },
+    "plain-classes": {
+      "correctnessChecks": 90112,
+      "workloads": 11,
+      "packs": {
+        "fullMixed": {
+          "packBytes": 2753746,
+          "loadAllocationBytesPerLoad": 21725672.0,
+          "loadAllocationMeasurementCount": 10,
+          "reachableObjects": 194119,
+          "reachableBytes": 7264944,
+          "queryAllocationBytes": 0,
+          "queryAllocationLookups": 1000000,
+          "objectCounts": {
+            "[B": {
+              "objects": 71547,
+              "bytes": 3904240
+            },
+            "[I": {
+              "objects": 15082,
+              "bytes": 442392
+            },
+            "[Ljava.lang.Object;": {
+              "objects": 1445,
+              "bytes": 169520
+            },
+            "[Ljava.lang.String;": {
+              "objects": 16527,
+              "bytes": 611912
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+              "objects": 1444,
+              "bytes": 23104
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Entry": {
+              "objects": 15082,
+              "bytes": 361968
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Index": {
+              "objects": 1445,
+              "bytes": 34680
+            },
+            "java.lang.String": {
+              "objects": 71547,
+              "bytes": 1717128
+            }
+          }
+        },
+        "fullDefaultOnly": {
+          "packBytes": 953704,
+          "loadAllocationBytesPerLoad": 9399192.0,
+          "loadAllocationMeasurementCount": 10,
+          "reachableObjects": 113687,
+          "reachableBytes": 3490224,
+          "queryAllocationBytes": 0,
+          "queryAllocationLookups": 1000000,
+          "objectCounts": {
+            "[B": {
+              "objects": 31331,
+              "bytes": 1496864
+            },
+            "[I": {
+              "objects": 15082,
+              "bytes": 241312
+            },
+            "[Ljava.lang.Object;": {
+              "objects": 1445,
+              "bytes": 169520
+            },
+            "[Ljava.lang.String;": {
+              "objects": 16527,
+              "bytes": 410832
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+              "objects": 1444,
+              "bytes": 23104
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Entry": {
+              "objects": 15082,
+              "bytes": 361968
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Index": {
+              "objects": 1445,
+              "bytes": 34680
+            },
+            "java.lang.String": {
+              "objects": 31331,
+              "bytes": 751944
+            }
+          }
+        }
+      },
+      "failures": 0
+    },
+    "compact-defaults": {
+      "correctnessChecks": 90112,
+      "workloads": 11,
+      "packs": {
+        "fullMixed": {
+          "packBytes": 2753746,
+          "loadAllocationBytesPerLoad": 21444104.0,
+          "loadAllocationMeasurementCount": 10,
+          "reachableObjects": 179035,
+          "reachableBytes": 6983376,
+          "queryAllocationBytes": 0,
+          "queryAllocationLookups": 1000000,
+          "objectCounts": {
+            "[B": {
+              "objects": 71547,
+              "bytes": 3904240
+            },
+            "[I": {
+              "objects": 10054,
+              "bytes": 361944
+            },
+            "[Ljava.lang.Object;": {
+              "objects": 1445,
+              "bytes": 169520
+            },
+            "[Ljava.lang.String;": {
+              "objects": 11499,
+              "bytes": 531464
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+              "objects": 1444,
+              "bytes": 23104
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Entry": {
+              "objects": 10054,
+              "bytes": 241296
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Index": {
+              "objects": 1445,
+              "bytes": 34680
+            },
+            "java.lang.String": {
+              "objects": 71547,
+              "bytes": 1717128
+            }
+          }
+        },
+        "fullDefaultOnly": {
+          "packBytes": 953704,
+          "loadAllocationBytesPerLoad": 8554600.0,
+          "loadAllocationMeasurementCount": 10,
+          "reachableObjects": 68441,
+          "reachableBytes": 2645632,
+          "queryAllocationBytes": 0,
+          "queryAllocationLookups": 1000000,
+          "objectCounts": {
+            "[B": {
+              "objects": 31331,
+              "bytes": 1496864
+            },
+            "[Ljava.lang.Object;": {
+              "objects": 1445,
+              "bytes": 169520
+            },
+            "[Ljava.lang.String;": {
+              "objects": 1445,
+              "bytes": 169520
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+              "objects": 1444,
+              "bytes": 23104
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Index": {
+              "objects": 1445,
+              "bytes": 34680
+            },
+            "java.lang.String": {
+              "objects": 31331,
+              "bytes": 751944
+            }
+          }
+        }
+      },
+      "failures": 0
+    },
+    "flat-table": {
+      "correctnessChecks": 90112,
+      "workloads": 11,
+      "packs": {
+        "fullMixed": {
+          "packBytes": 2753746,
+          "loadAllocationBytesPerLoad": 21497496.0,
+          "loadAllocationMeasurementCount": 10,
+          "reachableObjects": 170425,
+          "reachableBytes": 7036768,
+          "queryAllocationBytes": 0,
+          "queryAllocationLookups": 1000000,
+          "objectCounts": {
+            "[B": {
+              "objects": 71547,
+              "bytes": 3904240
+            },
+            "[I": {
+              "objects": 10054,
+              "bytes": 361944
+            },
+            "[Ljava.lang.Object;": {
+              "objects": 1,
+              "bytes": 16400
+            },
+            "[Ljava.lang.String;": {
+              "objects": 12943,
+              "bytes": 684584
+            },
+            "[[I": {
+              "objects": 1444,
+              "bytes": 153120
+            },
+            "[[Ljava.lang.String;": {
+              "objects": 1444,
+              "bytes": 153120
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+              "objects": 1444,
+              "bytes": 46208
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Index": {
+              "objects": 1,
+              "bytes": 24
+            },
+            "java.lang.String": {
+              "objects": 71547,
+              "bytes": 1717128
+            }
+          }
+        },
+        "fullDefaultOnly": {
+          "packBytes": 953704,
+          "loadAllocationBytesPerLoad": 8849288.0,
+          "loadAllocationMeasurementCount": 10,
+          "reachableObjects": 69885,
+          "reachableBytes": 2940320,
+          "queryAllocationBytes": 0,
+          "queryAllocationLookups": 1000000,
+          "objectCounts": {
+            "[B": {
+              "objects": 31331,
+              "bytes": 1496864
+            },
+            "[Ljava.lang.Object;": {
+              "objects": 1,
+              "bytes": 16400
+            },
+            "[Ljava.lang.String;": {
+              "objects": 2889,
+              "bytes": 322640
+            },
+            "[[I": {
+              "objects": 1444,
+              "bytes": 153120
+            },
+            "[[Ljava.lang.String;": {
+              "objects": 1444,
+              "bytes": 153120
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$ClassTable": {
+              "objects": 1444,
+              "bytes": 46208
+            },
+            "io.github.nanoforged.i18nhook.I18nHook$Index": {
+              "objects": 1,
+              "bytes": 24
+            },
+            "java.lang.String": {
+              "objects": 31331,
+              "bytes": 751944
+            }
+          }
+        }
+      },
+      "failures": 0
+    }
+  },
+  "jitProbes": {
+    "baseline": {
+      "latestC2LookupMethods": {
+        "lookup": {
+          "method": "lookup",
+          "compileId": 2140,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 6504,
+          "instructionSectionBytes": 3488,
+          "vmUptimeSeconds": 3.853
+        }
+      },
+      "allOwnNmethods": [
+        {
+          "method": "lookup",
+          "compileId": 1624,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 3024,
+          "instructionSectionBytes": 1760,
+          "vmUptimeSeconds": 0.655
+        },
+        {
+          "method": "lookup",
+          "compileId": 1682,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 2952,
+          "instructionSectionBytes": 1600,
+          "vmUptimeSeconds": 0.679
+        },
+        {
+          "method": "array",
+          "compileId": 2044,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1416,
+          "instructionSectionBytes": 544,
+          "vmUptimeSeconds": 3.79
+        },
+        {
+          "method": "count",
+          "compileId": 2059,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1280,
+          "instructionSectionBytes": 512,
+          "vmUptimeSeconds": 3.792
+        },
+        {
+          "method": "array",
+          "compileId": 2085,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1560,
+          "instructionSectionBytes": 416,
+          "vmUptimeSeconds": 3.809
+        },
+        {
+          "method": "count",
+          "compileId": 2102,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1464,
+          "instructionSectionBytes": 352,
+          "vmUptimeSeconds": 3.812
+        },
+        {
+          "method": "load",
+          "compileId": 2128,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 31368,
+          "instructionSectionBytes": 16512,
+          "vmUptimeSeconds": 3.829
+        },
+        {
+          "method": "lookup",
+          "compileId": 2133,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 3200,
+          "instructionSectionBytes": 1888,
+          "vmUptimeSeconds": 3.83
+        },
+        {
+          "method": "lookup",
+          "compileId": 2140,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 6504,
+          "instructionSectionBytes": 3488,
+          "vmUptimeSeconds": 3.853
+        },
+        {
+          "method": "load",
+          "compileId": 2167,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 27608,
+          "instructionSectionBytes": 13792,
+          "vmUptimeSeconds": 9.868
+        },
+        {
+          "method": "load",
+          "compileId": 2173,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 28936,
+          "instructionSectionBytes": 16576,
+          "vmUptimeSeconds": 9.992
+        },
+        {
+          "method": "load",
+          "compileId": 2195,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 52680,
+          "instructionSectionBytes": 31872,
+          "vmUptimeSeconds": 10.226
+        },
+        {
+          "method": "load",
+          "compileId": 2212,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 62760,
+          "instructionSectionBytes": 39232,
+          "vmUptimeSeconds": 10.466
+        }
+      ],
+      "lookupInlining": [
+        {
+          "compiler": "c2",
+          "succeeded": true,
+          "reason": "inline (hot)",
+          "count": 2
+        },
+        {
+          "compiler": "c1",
+          "succeeded": false,
+          "reason": "callee is too large",
+          "count": 34
+        },
+        {
+          "compiler": "c2",
+          "succeeded": false,
+          "reason": "already compiled into a big method",
+          "count": 19
+        }
+      ],
+      "constantCallerC2LookupDecisions": [
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        }
+      ],
+      "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+      "correctness": {
+        "assertions": 540724,
+        "reloads": 16,
+        "resetChecks": true,
+        "queryAllocationBytes": 0,
+        "failures": 0
+      },
+      "latestC2OwnLookupMethods": {
+        "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;": {
+          "compileId": 2137,
+          "bytecodeBytes": 71,
+          "instructionSectionBytes": 1216,
+          "nmethodTotalBytes": 2400,
+          "vmUptimeSeconds": 3.838
+        },
+        "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;": {
+          "compileId": 2140,
+          "bytecodeBytes": 154,
+          "instructionSectionBytes": 3488,
+          "nmethodTotalBytes": 6504,
+          "vmUptimeSeconds": 3.853
+        },
+        "io.github.nanoforged.i18nhook.I18nHook$Index::hash(Ljava/lang/String;)I": {
+          "compileId": 2134,
+          "bytecodeBytes": 12,
+          "instructionSectionBytes": 512,
+          "nmethodTotalBytes": 1280,
+          "vmUptimeSeconds": 3.832
+        }
+      }
+    },
+    "plain-classes": {
+      "latestC2LookupMethods": {
+        "lookup": {
+          "method": "lookup",
+          "compileId": 2126,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 6512,
+          "instructionSectionBytes": 3520,
+          "vmUptimeSeconds": 3.903
+        }
+      },
+      "allOwnNmethods": [
+        {
+          "method": "lookup",
+          "compileId": 1612,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 3712,
+          "instructionSectionBytes": 2016,
+          "vmUptimeSeconds": 0.751
+        },
+        {
+          "method": "lookup",
+          "compileId": 1662,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 2976,
+          "instructionSectionBytes": 1600,
+          "vmUptimeSeconds": 0.77
+        },
+        {
+          "method": "array",
+          "compileId": 2025,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1416,
+          "instructionSectionBytes": 544,
+          "vmUptimeSeconds": 3.846
+        },
+        {
+          "method": "count",
+          "compileId": 2037,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1280,
+          "instructionSectionBytes": 512,
+          "vmUptimeSeconds": 3.847
+        },
+        {
+          "method": "array",
+          "compileId": 2073,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1560,
+          "instructionSectionBytes": 416,
+          "vmUptimeSeconds": 3.864
+        },
+        {
+          "method": "count",
+          "compileId": 2080,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1464,
+          "instructionSectionBytes": 352,
+          "vmUptimeSeconds": 3.866
+        },
+        {
+          "method": "load",
+          "compileId": 2114,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 31112,
+          "instructionSectionBytes": 16320,
+          "vmUptimeSeconds": 3.882
+        },
+        {
+          "method": "lookup",
+          "compileId": 2119,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 3296,
+          "instructionSectionBytes": 1920,
+          "vmUptimeSeconds": 3.883
+        },
+        {
+          "method": "lookup",
+          "compileId": 2126,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 154,
+          "nmethodTotalBytes": 6512,
+          "instructionSectionBytes": 3520,
+          "vmUptimeSeconds": 3.903
+        },
+        {
+          "method": "load",
+          "compileId": 2158,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 27312,
+          "instructionSectionBytes": 13600,
+          "vmUptimeSeconds": 9.914
+        },
+        {
+          "method": "load",
+          "compileId": 2168,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 28808,
+          "instructionSectionBytes": 16608,
+          "vmUptimeSeconds": 10.01
+        },
+        {
+          "method": "load",
+          "compileId": 2188,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 493,
+          "nmethodTotalBytes": 62880,
+          "instructionSectionBytes": 39200,
+          "vmUptimeSeconds": 10.21
+        }
+      ],
+      "lookupInlining": [
+        {
+          "compiler": "c1",
+          "succeeded": false,
+          "reason": "callee is too large",
+          "count": 42
+        },
+        {
+          "compiler": "c2",
+          "succeeded": true,
+          "reason": "inline (hot)",
+          "count": 2
+        },
+        {
+          "compiler": "c2",
+          "succeeded": false,
+          "reason": "already compiled into a big method",
+          "count": 18
+        }
+      ],
+      "constantCallerC2LookupDecisions": [
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        }
+      ],
+      "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+      "correctness": {
+        "assertions": 540724,
+        "reloads": 16,
+        "resetChecks": true,
+        "queryAllocationBytes": 0,
+        "failures": 0
+      },
+      "latestC2OwnLookupMethods": {
+        "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;": {
+          "compileId": 2123,
+          "bytecodeBytes": 71,
+          "instructionSectionBytes": 1216,
+          "nmethodTotalBytes": 2400,
+          "vmUptimeSeconds": 3.891
+        },
+        "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;": {
+          "compileId": 2126,
+          "bytecodeBytes": 154,
+          "instructionSectionBytes": 3520,
+          "nmethodTotalBytes": 6512,
+          "vmUptimeSeconds": 3.903
+        },
+        "io.github.nanoforged.i18nhook.I18nHook$Index::hash(Ljava/lang/String;)I": {
+          "compileId": 2040,
+          "bytecodeBytes": 12,
+          "instructionSectionBytes": 512,
+          "nmethodTotalBytes": 1280,
+          "vmUptimeSeconds": 3.85
+        }
+      }
+    },
+    "compact-defaults": {
+      "latestC2LookupMethods": {
+        "lookup": {
+          "method": "lookup",
+          "compileId": 2111,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 176,
+          "nmethodTotalBytes": 6512,
+          "instructionSectionBytes": 3520,
+          "vmUptimeSeconds": 3.802
+        }
+      },
+      "allOwnNmethods": [
+        {
+          "method": "lookup",
+          "compileId": 1594,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 176,
+          "nmethodTotalBytes": 4352,
+          "instructionSectionBytes": 2592,
+          "vmUptimeSeconds": 0.636
+        },
+        {
+          "method": "lookup",
+          "compileId": 1652,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 176,
+          "nmethodTotalBytes": 2984,
+          "instructionSectionBytes": 1600,
+          "vmUptimeSeconds": 0.653
+        },
+        {
+          "method": "array",
+          "compileId": 2020,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1416,
+          "instructionSectionBytes": 544,
+          "vmUptimeSeconds": 3.745
+        },
+        {
+          "method": "count",
+          "compileId": 2032,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1280,
+          "instructionSectionBytes": 512,
+          "vmUptimeSeconds": 3.746
+        },
+        {
+          "method": "array",
+          "compileId": 2056,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1560,
+          "instructionSectionBytes": 416,
+          "vmUptimeSeconds": 3.761
+        },
+        {
+          "method": "count",
+          "compileId": 2073,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1464,
+          "instructionSectionBytes": 352,
+          "vmUptimeSeconds": 3.763
+        },
+        {
+          "method": "load",
+          "compileId": 2101,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 521,
+          "nmethodTotalBytes": 31656,
+          "instructionSectionBytes": 16768,
+          "vmUptimeSeconds": 3.779
+        },
+        {
+          "method": "lookup",
+          "compileId": 2105,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 176,
+          "nmethodTotalBytes": 3808,
+          "instructionSectionBytes": 2432,
+          "vmUptimeSeconds": 3.78
+        },
+        {
+          "method": "lookup",
+          "compileId": 2111,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 176,
+          "nmethodTotalBytes": 6512,
+          "instructionSectionBytes": 3520,
+          "vmUptimeSeconds": 3.802
+        },
+        {
+          "method": "load",
+          "compileId": 2144,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 521,
+          "nmethodTotalBytes": 28168,
+          "instructionSectionBytes": 14080,
+          "vmUptimeSeconds": 9.82
+        },
+        {
+          "method": "load",
+          "compileId": 2150,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 521,
+          "nmethodTotalBytes": 28528,
+          "instructionSectionBytes": 16288,
+          "vmUptimeSeconds": 9.946
+        },
+        {
+          "method": "load",
+          "compileId": 2174,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 521,
+          "nmethodTotalBytes": 62488,
+          "instructionSectionBytes": 38944,
+          "vmUptimeSeconds": 10.192
+        }
+      ],
+      "lookupInlining": [
+        {
+          "compiler": "c2",
+          "succeeded": true,
+          "reason": "inline (hot)",
+          "count": 2
+        },
+        {
+          "compiler": "c1",
+          "succeeded": false,
+          "reason": "callee is too large",
+          "count": 34
+        },
+        {
+          "compiler": "c2",
+          "succeeded": false,
+          "reason": "already compiled into a big method",
+          "count": 19
+        }
+      ],
+      "constantCallerC2LookupDecisions": [
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        }
+      ],
+      "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+      "correctness": {
+        "assertions": 540724,
+        "reloads": 16,
+        "resetChecks": true,
+        "queryAllocationBytes": 0,
+        "failures": 0
+      },
+      "latestC2OwnLookupMethods": {
+        "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;": {
+          "compileId": 2108,
+          "bytecodeBytes": 71,
+          "instructionSectionBytes": 1248,
+          "nmethodTotalBytes": 2432,
+          "vmUptimeSeconds": 3.787
+        },
+        "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;": {
+          "compileId": 2111,
+          "bytecodeBytes": 176,
+          "instructionSectionBytes": 3520,
+          "nmethodTotalBytes": 6512,
+          "vmUptimeSeconds": 3.802
+        },
+        "io.github.nanoforged.i18nhook.I18nHook$Index::hash(Ljava/lang/String;)I": {
+          "compileId": 2100,
+          "bytecodeBytes": 12,
+          "instructionSectionBytes": 512,
+          "nmethodTotalBytes": 1280,
+          "vmUptimeSeconds": 3.778
+        }
+      }
+    },
+    "flat-table": {
+      "latestC2LookupMethods": {
+        "lookup": {
+          "method": "lookup",
+          "compileId": 2127,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 26,
+          "nmethodTotalBytes": 6904,
+          "instructionSectionBytes": 3680,
+          "vmUptimeSeconds": 3.979
+        }
+      },
+      "allOwnNmethods": [
+        {
+          "method": "lookup",
+          "compileId": 1603,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 26,
+          "nmethodTotalBytes": 1400,
+          "instructionSectionBytes": 608,
+          "vmUptimeSeconds": 0.75
+        },
+        {
+          "method": "lookup",
+          "compileId": 1665,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 26,
+          "nmethodTotalBytes": 2920,
+          "instructionSectionBytes": 1600,
+          "vmUptimeSeconds": 0.767
+        },
+        {
+          "method": "array",
+          "compileId": 2013,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1416,
+          "instructionSectionBytes": 544,
+          "vmUptimeSeconds": 3.88
+        },
+        {
+          "method": "count",
+          "compileId": 2033,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1280,
+          "instructionSectionBytes": 512,
+          "vmUptimeSeconds": 3.883
+        },
+        {
+          "method": "array",
+          "compileId": 2067,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 23,
+          "nmethodTotalBytes": 1560,
+          "instructionSectionBytes": 416,
+          "vmUptimeSeconds": 3.899
+        },
+        {
+          "method": "count",
+          "compileId": 2075,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 27,
+          "nmethodTotalBytes": 1464,
+          "instructionSectionBytes": 352,
+          "vmUptimeSeconds": 3.901
+        },
+        {
+          "method": "lookup",
+          "compileId": 2116,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 26,
+          "nmethodTotalBytes": 1400,
+          "instructionSectionBytes": 608,
+          "vmUptimeSeconds": 3.923
+        },
+        {
+          "method": "load",
+          "compileId": 2112,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 497,
+          "nmethodTotalBytes": 29832,
+          "instructionSectionBytes": 15520,
+          "vmUptimeSeconds": 3.923
+        },
+        {
+          "method": "lookup",
+          "compileId": 2127,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 26,
+          "nmethodTotalBytes": 6904,
+          "instructionSectionBytes": 3680,
+          "vmUptimeSeconds": 3.979
+        },
+        {
+          "method": "load",
+          "compileId": 2156,
+          "compiler": "c1",
+          "level": 3,
+          "bytecodeBytes": 497,
+          "nmethodTotalBytes": 26392,
+          "instructionSectionBytes": 12896,
+          "vmUptimeSeconds": 9.952
+        },
+        {
+          "method": "load",
+          "compileId": 2162,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 497,
+          "nmethodTotalBytes": 27400,
+          "instructionSectionBytes": 15552,
+          "vmUptimeSeconds": 10.08
+        },
+        {
+          "method": "load",
+          "compileId": 2188,
+          "compiler": "c2",
+          "level": 4,
+          "bytecodeBytes": 497,
+          "nmethodTotalBytes": 59104,
+          "instructionSectionBytes": 36736,
+          "vmUptimeSeconds": 10.27
+        }
+      ],
+      "lookupInlining": [
+        {
+          "compiler": "c2",
+          "succeeded": true,
+          "reason": "inline (hot)",
+          "count": 3
+        },
+        {
+          "compiler": "c1",
+          "succeeded": true,
+          "reason": "inline",
+          "count": 42
+        },
+        {
+          "compiler": "c2",
+          "succeeded": false,
+          "reason": "already compiled into a big method",
+          "count": 17
+        }
+      ],
+      "constantCallerC2LookupDecisions": [
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantMiss()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantSmall()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantLarge()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        },
+        {
+          "root": "io.github.nanoforged.i18nhook.experiment.HotColdJitProbe::constantDefault()Ljava/lang/String;",
+          "succeeded": false,
+          "reason": "already compiled into a big method"
+        }
+      ],
+      "interpretation": "Separate diagnostic probe; decision counts are not invocation rates",
+      "correctness": {
+        "assertions": 540724,
+        "reloads": 16,
+        "resetChecks": true,
+        "queryAllocationBytes": 0,
+        "failures": 0
+      },
+      "latestC2OwnLookupMethods": {
+        "io.github.nanoforged.i18nhook.I18nHook$Index::get(Ljava/lang/String;)Ljava/lang/Object;": {
+          "compileId": 2123,
+          "bytecodeBytes": 71,
+          "instructionSectionBytes": 1248,
+          "nmethodTotalBytes": 2432,
+          "vmUptimeSeconds": 3.933
+        },
+        "io.github.nanoforged.i18nhook.I18nHook::lookup(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;": {
+          "compileId": 2127,
+          "bytecodeBytes": 26,
+          "instructionSectionBytes": 3680,
+          "nmethodTotalBytes": 6904,
+          "vmUptimeSeconds": 3.979
+        },
+        "io.github.nanoforged.i18nhook.I18nHook$Index::hash(Ljava/lang/String;)I": {
+          "compileId": 2111,
+          "bytecodeBytes": 12,
+          "instructionSectionBytes": 512,
+          "nmethodTotalBytes": 1280,
+          "vmUptimeSeconds": 3.922
+        },
+        "io.github.nanoforged.i18nhook.I18nHook$ClassTable::lookup(Ljava/lang/String;I)Ljava/lang/String;": {
+          "compileId": 2122,
+          "bytecodeBytes": 192,
+          "instructionSectionBytes": 2016,
+          "nmethodTotalBytes": 4184,
+          "vmUptimeSeconds": 3.936
+        }
+      }
+    }
+  },
+  "runtimeTests": {
+    "baseline": {
+      "tests": 6,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0
+    },
+    "plain-classes": {
+      "tests": 6,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0
+    },
+    "compact-defaults": {
+      "tests": 6,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0
+    },
+    "flat-table": {
+      "tests": 6,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0
+    }
+  },
+  "rawFiles": [
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round0-baseline.json",
+      "sha256": "febdd56a806f12495fc9a16f670c37e2b5bbaa742b0a5cc35e3f56dd54db1a4c"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round0-compact-defaults.json",
+      "sha256": "ff89aa8b5dcba2b1260dc56aeae075ccb77f2037534a84f649b690762f2d12be"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round0-flat-table.json",
+      "sha256": "ffc08405ccf8f3e98eba4b7d8e2c2995cb276fb061562e27e5f57f1eb026515e"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round0-plain-classes.json",
+      "sha256": "d20d3d86faf1bb6d34dbf51bd45d8eb73abe3d1e5c771bc0e0df51647a80efc8"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round1-baseline.json",
+      "sha256": "6bedf26f6226441ba7f04a76a91d8d8cbde8f57c4378351ddc323bb20da8b294"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round1-compact-defaults.json",
+      "sha256": "623dd853da64350824baa7e54aaab75a4c8be47567715e08dec85cd20a114d22"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round1-flat-table.json",
+      "sha256": "5aa24b9e6bbbd40b911ae36cfca5cca13477c83f091c3d7c346e47dc54aef996"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round1-plain-classes.json",
+      "sha256": "3cb0f980e89bedc1bf1f470ed28909e6428f287530d45407972cd9de9550703c"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round2-baseline.json",
+      "sha256": "3f057b3de9fed3227477783f5abb94a8062a9f634643755a96db33d9175fb791"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round2-compact-defaults.json",
+      "sha256": "78f23ed5b9d6ca33d1f1e1c6e21ebc0846c22f2be1272170553508e1d9d021ef"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round2-flat-table.json",
+      "sha256": "d6e60577dc85fc8150c2f00c6d823199c9bf519a75aab24cca3a39a93cc93de6"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\confirm\\round2-plain-classes.json",
+      "sha256": "d1a79f5af35d1b837e51704aeffd6cc2846e17e3cf348894c676651efdc696f8"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\probe\\probe.jfr",
+      "sha256": "b56e743a0d50ab3d494cc289487fcd0149f32b5c3c765a705e772dc126ce4a3d",
+      "bytes": 1042373
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\probe\\hotspot.xml",
+      "sha256": "011489d066716d8eecba73d0005d14d0f42d8559399516d6c1df2fcfdba012d9",
+      "bytes": 12951834
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\probe\\probe.jfr",
+      "sha256": "5bad97ee64cad966bcf045b4189c60cd432b5aa37cbb8e704c148c58ab6e4341",
+      "bytes": 1027391
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\probe\\hotspot.xml",
+      "sha256": "aae42ed7fb8cccdd85ff2140cad2daeb21d163979fa4102e285648c4e57dc850",
+      "bytes": 12588458
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\probe\\probe.jfr",
+      "sha256": "efdfc2b38acd4bb425ea9355a3fe82a5b4406fbee4fa191a2c69f011a062a0ed",
+      "bytes": 1058414
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\probe\\hotspot.xml",
+      "sha256": "ef49beda4f44a36f06728b9fb4ef43f4e34c3226753101af22642f8038bc22a2",
+      "bytes": 12787866
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\probe\\probe.jfr",
+      "sha256": "e4abfe8367d88345f079d433396dc9334a87c455acb45af338969dce7177a845",
+      "bytes": 1046634
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\probe\\hotspot.xml",
+      "sha256": "d0241b7ffab5355f80bbd05b877bf5458fdb9e0102b680e4ad7ea6ba3f7ed469",
+      "bytes": 12780854
+    }
+  ],
+  "evidenceNormalizations": [
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\baseline\\layout.json",
+      "rawSha256": "d9f20b1b5067feaabd781ae7815b2e26723238b143e353fdfbca9b5c40dffca8",
+      "change": "Remove Java digit separators from the two constant query counts; measurements unchanged"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\plain-classes\\layout.json",
+      "rawSha256": "d9f20b1b5067feaabd781ae7815b2e26723238b143e353fdfbca9b5c40dffca8",
+      "change": "Remove Java digit separators from the two constant query counts; measurements unchanged"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\compact-defaults\\layout.json",
+      "rawSha256": "7b2ba69e90991a28e3cc30d415ffcc38658b509df675bd28bbf546a069505c73",
+      "change": "Remove Java digit separators from the two constant query counts; measurements unchanged"
+    },
+    {
+      "path": "E:\\Project\\NanoForged\\I18nHook\\benchmarks\\build\\table-layout-2026-11-15-01\\flat-table\\layout.json",
+      "rawSha256": "2a766abf396c5aadd66e4556a694aba7cd72252378d1b442e5986befa63609f8",
+      "change": "Remove Java digit separators from the two constant query counts; measurements unchanged"
+    }
+  ],
+  "recordingsAreSeparateFromTimingRuns": true
+}

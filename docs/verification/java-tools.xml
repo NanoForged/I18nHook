@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.nanoforged.i18nhook.tools.ToolchainTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-15T07:11:14.088Z" hostname="DESKTOP-8964TAN" time="1.616">
+  <properties/>
+  <testcase name="rewriteExecutesAndPreservesSideEffectsAndExceptions()" classname="io.github.nanoforged.i18nhook.tools.ToolchainTest" time="0.694"/>
+  <testcase name="deterministicCatalogAndCollisionDisambiguation()" classname="io.github.nanoforged.i18nhook.tools.ToolchainTest" time="0.063"/>
+  <testcase name="rejectsChangedInputsAndTamperedInstrumentation()" classname="io.github.nanoforged.i18nhook.tools.ToolchainTest" time="0.042"/>
+  <testcase name="reportsOversizedMethodWithSourceLocations()" classname="io.github.nanoforged.i18nhook.tools.ToolchainTest" time="0.491"/>
+  <testcase name="literalRecipeControlCharactersArePreserved()" classname="io.github.nanoforged.i18nhook.tools.ToolchainTest" time="0.052"/>
+  <testcase name="cliHelpAndRequiredOptionsUsePicocli()" classname="io.github.nanoforged.i18nhook.tools.ToolchainTest" time="0.154"/>
+  <testcase name="stablePrimaryAndIndependentOrdinals()" classname="io.github.nanoforged.i18nhook.tools.ToolchainTest" time="0.046"/>
+  <testcase name="reportsConcatSlotAndLocalLimitsAtTheUsageSite()" classname="io.github.nanoforged.i18nhook.tools.ToolchainTest" time="0.067"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

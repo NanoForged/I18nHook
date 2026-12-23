@@ -1,0 +1,7 @@
+event	count
+i18nhook.ExperimentPhase	3
+jdk.Compilation	855
+jdk.CompilationFailure	2
+jdk.CompilerInlining	8515
+jdk.Deoptimization	54
+jdk.ExecutionSample	637
